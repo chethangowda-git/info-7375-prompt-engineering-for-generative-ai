@@ -1,0 +1,883 @@
+{
+  "_scorer": "bayesian-role-scorer",
+  "_chapter": 11,
+  "generated": "2026-11-26",
+  "config": {
+    "weights": {
+      "sponsorship": 0.35,
+      "fit": 0.3,
+      "role_quality": 0
+    },
+    "apply_threshold": 0.3,
+    "consider_floor": 0.2,
+    "gate_zero": 0.05,
+    "soft_sponsorship_tiers": [
+      "likely",
+      "possible",
+      "unknown"
+    ]
+  },
+  "profile_needs_sponsorship": true,
+  "roles": [
+    {
+      "role_id": "22cc250f-b646-44dd-984b-f49b77687024",
+      "company": "analyticpartners",
+      "title": "Senior Manager of Sales Development",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+      "company": "analyticpartners",
+      "title": "Sr. Manager, Business Operations",
+      "composite": 0.181,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.181 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.02,
+            "weight": 0.3,
+            "contribution": 0.006,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.181,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.02·0.3) × 1 × 1 = 0.181"
+      }
+    },
+    {
+      "role_id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+      "company": "analyticpartners",
+      "title": "Support Business Analyst",
+      "composite": 0.205,
+      "recommendation": "Consider",
+      "machine_recommendation": "Consider",
+      "reason": "composite 0.205 in the Consider band [0.2, 0.3)",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.1,
+            "weight": 0.3,
+            "contribution": 0.03,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.205,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.1·0.3) × 1 × 1 = 0.205"
+      }
+    },
+    {
+      "role_id": "d909aa3f-5900-4984-af53-4b1817da7052",
+      "company": "analyticpartners",
+      "title": "Insights & Thought Leadership Manager",
+      "composite": 0.181,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.181 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.02,
+            "weight": 0.3,
+            "contribution": 0.006,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.181,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.02·0.3) × 1 × 1 = 0.181"
+      }
+    },
+    {
+      "role_id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+      "company": "analyticpartners",
+      "title": "Marketing Science Analyst",
+      "composite": 0.181,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.181 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.02,
+            "weight": 0.3,
+            "contribution": 0.006,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.181,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.02·0.3) × 1 × 1 = 0.181"
+      }
+    },
+    {
+      "role_id": "5986119",
+      "company": "hubspotjobs",
+      "title": "Senior Account Executive, Mid-Market -France",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "5986419",
+      "company": "hubspotjobs",
+      "title": "Senior Account Executive - Central & East Europe",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "5986428",
+      "company": "hubspotjobs",
+      "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "5986964",
+      "company": "hubspotjobs",
+      "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "5986983",
+      "company": "hubspotjobs",
+      "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "5990858",
+      "company": "hubspotjobs",
+      "title": "Corporate Account Executive (Based in Colombia)",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "6649361",
+      "company": "hubspotjobs",
+      "title": "Senior Account Executive, Mid-Market -France",
+      "composite": 0.181,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.181 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.02,
+            "weight": 0.3,
+            "contribution": 0.006,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.181,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.02·0.3) × 1 × 1 = 0.181"
+      }
+    },
+    {
+      "role_id": "8038109",
+      "company": "hubspotjobs",
+      "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "8073610",
+      "company": "hubspotjobs",
+      "title": "Senior Manager, Customer Trust Enablement",
+      "composite": 0.181,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.181 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.02,
+            "weight": 0.3,
+            "contribution": 0.006,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.181,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.02·0.3) × 1 × 1 = 0.181"
+      }
+    },
+    {
+      "role_id": "8112940",
+      "company": "hubspotjobs",
+      "title": "Principal Software Engineer",
+      "composite": 0.19,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.190 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.05,
+            "weight": 0.3,
+            "contribution": 0.015,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.19,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.05·0.3) × 1 × 1 = 0.190"
+      }
+    },
+    {
+      "role_id": "8208410",
+      "company": "hubspotjobs",
+      "title": "Senior AI Engineer",
+      "composite": 0.265,
+      "recommendation": "Consider",
+      "machine_recommendation": "Consider",
+      "reason": "composite 0.265 in the Consider band [0.2, 0.3)",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.3,
+            "weight": 0.3,
+            "contribution": 0.09,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.265,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.3·0.3) × 1 × 1 = 0.265"
+      }
+    },
+    {
+      "role_id": "8223364",
+      "company": "hubspotjobs",
+      "title": "Graduate Opportunity: Sales & Business Development Representative ",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "8243591",
+      "company": "hubspotjobs",
+      "title": "LATAM Sales Intern - January 2027",
+      "composite": 0.178,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.178 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.01,
+            "weight": 0.3,
+            "contribution": 0.003,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.178,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.01·0.3) × 1 × 1 = 0.178"
+      }
+    },
+    {
+      "role_id": "8346343",
+      "company": "hubspotjobs",
+      "title": "Global Category Specialist",
+      "composite": 0.181,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.181 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.02,
+            "weight": 0.3,
+            "contribution": 0.006,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.181,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.02·0.3) × 1 × 1 = 0.181"
+      }
+    },
+    {
+      "role_id": "8385611",
+      "company": "hubspotjobs",
+      "title": "Senior Solution Architect",
+      "composite": 0.19,
+      "recommendation": "Skip",
+      "machine_recommendation": "Skip",
+      "reason": "composite 0.190 < 0.2 — time is better spent elsewhere",
+      "override": null,
+      "trace": {
+        "votes": [
+          {
+            "factor": "sponsorship",
+            "value": 0.5,
+            "weight": 0.35,
+            "contribution": 0.175,
+            "source": "record"
+          },
+          {
+            "factor": "fit",
+            "value": 0.05,
+            "weight": 0.3,
+            "contribution": 0.015,
+            "source": "model-judgment"
+          }
+        ],
+        "vote_sum": 0.19,
+        "gates": [
+          {
+            "factor": "liveness",
+            "multiplier": 1,
+            "source": "record"
+          },
+          {
+            "factor": "timeline",
+            "multiplier": 1,
+            "source": "your-input"
+          }
+        ],
+        "gate_product": 1,
+        "arithmetic": "(0.5·0.35 + 0.05·0.3) × 1 × 1 = 0.190"
+      }
+    }
+  ]
+}

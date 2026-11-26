@@ -1,0 +1,17 @@
+{
+  "board": "atlassp",
+  "url": "https://boards-api.greenhouse.io/v1/boards/atlassp/jobs?content=true",
+  "run_at": "2026-11-26T03:43:43+00:00",
+  "attempts": [
+    {
+      "fetched_at": "2026-11-26T03:43:43+00:00",
+      "status_code": 200,
+      "body": {
+        "jobs": [],
+        "meta": {
+          "total": 0
+        }
+      }
+    }
+  ]
+}
