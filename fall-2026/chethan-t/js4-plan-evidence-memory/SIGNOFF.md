@@ -46,10 +46,10 @@ How:          Claude wrote every test and all the code. The tests were committed
               true then but not now. 3 of 87 is a small sample.
 Not checked:  1. The tests and the code have the same author (Claude). A shared misunderstanding of
                  PLAN.md would pass its own tests. No test was written by me.
-              2. "Gone" was not checked against a source outside the board's own API. The per-id 404
-                 and the absence from the list both come from Greenhouse (or Lever), so a change on
-                 the vendor's side would fool both. Only 3 of the 87 Day 2 closures were compared with
-                 the job pages (by hand, Dec 6; see How); the other 84 were not.
+              2. 'Gone' was checked against a source outside the board's API only for 3 of 87
+                 postings (by hand in a browser, Dec 6; see How). For the other 84, the per-id 404 and
+                 the absence from the list both come from Greenhouse (or Lever), so a change on the
+                 vendor's side would fool both.
               3. Only the version rule was mutation-tested. The pay, liveness and quote checks were not.
               4. The model step (claude -p, JS3 scorer) never ran on a real posting: 0 postings were
                  relevant on both days. Its only use was 2 calls in the injection demo.
@@ -90,4 +90,4 @@ Signed or withheld: Signed: Chethan Gowda GT, Dec 6 2026
 
 Claude wrote both the claims and the checks. If it also decided which checks count as independent, the same author would be grading its own work, the thing this assignment is meant to prevent.
 
-This run shows how easy the mistake is. On Day 2 the "gone" result is backed by two signals that agree: the posting's own 404, and its absence from the list. They look like two checks, but both come from the same vendor's API, so one change on Greenhouse's side would fool both. Only someone who decides what counts as a different source, and is accountable for the result, can say "these two agree, but they are not independent". That is me.
+This run shows how easy the mistake is. On Day 2 the "gone" result is backed by two signals that agree: the posting's own 404, and its absence from the list. They look like two checks, but both come from the same vendor's API, so one change on Greenhouse's side would fool both. My Dec 6 browser check was the independent source for 3 of them. Only someone who decides what counts as a different source, and is accountable for the result, can say "these two agree, but they are not independent". That is me.

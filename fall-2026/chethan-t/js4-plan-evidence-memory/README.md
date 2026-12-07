@@ -18,7 +18,7 @@ Read this file for the language, toolchain, exact commands, and what ran. The si
 - My JS3 agent (branch `js3-chethan-t`): `filter.py` v1.4 and `score/score.py` are **loaded by path, unchanged**, and their sha256 is recorded in every run. `fetch.py`, `policy.py` and `config/boards.json` are **copied unchanged** from JS3.
 - The Reallocation Engine's liveness check (`scripts/ats/liveness-core.mjs`: 404 and 410 mean gone) and run recipes.
 
-Build history: branch js4-chethan-t in https://github.com/chethangowda-git/the-reallocation-engine, commits d90eb17..edd39a8. The `js3-filter-tool-score/` folder next to this one is included because the agent loads JS3's `filter.py` and `score/score.py` from it; both files match the sha256 recorded in the runs (`b4b3d9da7674…`, `a25e018ae511…`).
+Build history: branch js4-chethan-t in https://github.com/chethangowda-git/the-reallocation-engine, commits d90eb17..7a459ce. The `js3-filter-tool-score/` folder next to this one is included because the agent loads JS3's `filter.py` and `score/score.py` from it; both files match the sha256 recorded in the runs (`b4b3d9da7674…`, `a25e018ae511…`).
 
 ## Language and toolchain
 
