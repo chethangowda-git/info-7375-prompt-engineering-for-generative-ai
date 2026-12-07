@@ -1,0 +1,2 @@
+{"t": "2026-11-26T16:57:52.546+00:00", "dir": "in", "line": "{\"jsonrpc\": \"2.0\", \"id\": 51, \"method\": \"tools/list\"}"}
+{"t": "2026-11-26T16:57:53.061+00:00", "dir": "out", "line": "{\"jsonrpc\":\"2.0\",\"id\":51,\"error\":{\"code\":-32602,\"message\":\"Invalid request parameters\",\"data\":\"\"}}"}

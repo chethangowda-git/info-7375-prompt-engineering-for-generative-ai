@@ -1,0 +1,2 @@
+{"at": "2026-11-27T08:00:56Z", "writer": "injection demo (PLANTED)", "attempt": "create", "expected": null, "found": null, "result": "accepted", "version_after": 0}
+{"at": "2026-11-27T08:00:56Z", "writer": "injection demo (PLANTED)", "attempt": "save", "expected": 0, "found": 0, "result": "accepted", "version_after": 1}

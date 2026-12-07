@@ -1,0 +1,7 @@
+{"at": "2026-11-27T07:58:58Z", "writer": "run 20261127T075858Z", "attempt": "create", "expected": null, "found": null, "result": "accepted", "version_after": 0}
+{"at": "2026-11-27T07:59:46Z", "writer": "run 20261127T075858Z watcher A", "attempt": "save", "expected": 0, "found": 0, "result": "accepted", "version_after": 1}
+{"at": "2026-11-27T07:59:46Z", "writer": "run 20261127T075858Z watcher B", "attempt": "save", "expected": 0, "found": 1, "result": "rejected", "version_after": 1}
+{"at": "2026-11-27T07:59:46Z", "writer": "run 20261127T075858Z watcher B", "attempt": "save", "expected": 1, "found": 1, "note": "merge after stale write", "result": "accepted", "version_after": 2}
+{"at": "2026-12-04T05:34:14Z", "writer": "run 20261204T053325Z watcher B", "attempt": "save", "expected": 2, "found": 2, "result": "accepted", "version_after": 3}
+{"at": "2026-12-04T05:34:14Z", "writer": "run 20261204T053325Z watcher A", "attempt": "save", "expected": 2, "found": 3, "result": "rejected", "version_after": 3}
+{"at": "2026-12-04T05:34:14Z", "writer": "run 20261204T053325Z watcher A", "attempt": "save", "expected": 3, "found": 3, "note": "merge after stale write", "result": "accepted", "version_after": 4}

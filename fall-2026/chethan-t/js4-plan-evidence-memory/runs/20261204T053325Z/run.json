@@ -1,0 +1,217 @@
+{
+  "run_id": "20261204T053325Z",
+  "label": "Day 2 (Dec 4, 2026)",
+  "started_at": "2026-12-04T05:33:25Z",
+  "finished_at": "2026-12-04T05:34:14Z",
+  "premortem_trigger": false,
+  "stopped": null,
+  "memory": {
+    "read_version": 2,
+    "final_version": 4,
+    "saves": {
+      "B": {
+        "version": 3,
+        "merged": false
+      },
+      "A": {
+        "version": 4,
+        "merged": true
+      }
+    },
+    "write_log_this_run": [
+      {
+        "at": "2026-12-04T05:34:14Z",
+        "writer": "run 20261204T053325Z watcher B",
+        "attempt": "save",
+        "expected": 2,
+        "found": 2,
+        "result": "accepted",
+        "version_after": 3
+      },
+      {
+        "at": "2026-12-04T05:34:14Z",
+        "writer": "run 20261204T053325Z watcher A",
+        "attempt": "save",
+        "expected": 2,
+        "found": 3,
+        "result": "rejected",
+        "version_after": 3
+      },
+      {
+        "at": "2026-12-04T05:34:14Z",
+        "writer": "run 20261204T053325Z watcher A",
+        "attempt": "save",
+        "expected": 3,
+        "found": 3,
+        "note": "merge after stale write",
+        "result": "accepted",
+        "version_after": 4
+      }
+    ]
+  },
+  "boards": {
+    "atlassp": {
+      "watcher": "A",
+      "platform": "greenhouse",
+      "list_url": "https://boards-api.greenhouse.io/v1/boards/atlassp/jobs?content=true",
+      "fetched_at": "2026-12-04T05:33:25Z",
+      "raw_file": "jobs/raw/atlassp-20261204T053325Z.json",
+      "status": "collected",
+      "reason": null,
+      "count": 2,
+      "total": 2,
+      "problems": []
+    },
+    "hubspotjobs": {
+      "watcher": "A",
+      "platform": "greenhouse",
+      "list_url": "https://boards-api.greenhouse.io/v1/boards/hubspotjobs/jobs?content=true",
+      "fetched_at": "2026-12-04T05:33:25Z",
+      "raw_file": "jobs/raw/hubspotjobs-20261204T053325Z.json",
+      "status": "collected",
+      "reason": null,
+      "count": 64,
+      "total": 64,
+      "problems": []
+    },
+    "analyticpartners": {
+      "watcher": "B",
+      "platform": "lever",
+      "list_url": "https://api.lever.co/v0/postings/analyticpartners?mode=json",
+      "fetched_at": "2026-12-04T05:33:26Z",
+      "raw_file": "jobs/raw/analyticpartners-20261204T053325Z.json",
+      "status": "collected",
+      "reason": null,
+      "count": 21,
+      "total": null,
+      "problems": []
+    }
+  },
+  "budget": {
+    "network": "179/200",
+    "claude": "0/50",
+    "seconds": "48.8/600"
+  },
+  "edges": [
+    {
+      "edge": "1->2",
+      "condition": "memory parses and has an integer version N",
+      "result": "pass",
+      "detail": "version 2, 163 remembered postings"
+    },
+    {
+      "edge": "2->3",
+      "condition": "each board has a posting list (every posting with id, title, URL; ids unique) or a not-collected / not-confirmed marker",
+      "result": "pass",
+      "detail": {
+        "atlassp": "collected (2 postings, total 2)",
+        "hubspotjobs": "collected (64 postings, total 64)",
+        "analyticpartners": "collected (21 postings, total None)"
+      }
+    },
+    {
+      "edge": "3->4",
+      "condition": "set of (board, id) in == set out, no duplicates, every verdict in {relevant, rejected, cannot_tell} with its failed checks",
+      "result": "pass",
+      "detail": "in 87, out 87, unique out 87"
+    },
+    {
+      "edge": "4->5",
+      "condition": "every claim has a check result (pass / fail / cannot_tell) with a reason and a quote or HTTP status; the summary's numbers equal a recount of the trace file",
+      "result": "pass",
+      "detail": "435 claims, 435 checked, 0 malformed; summary recount: all equal"
+    },
+    {
+      "edge": "5->6",
+      "condition": "every accepted write had expected == found; final version == N + accepted writes; every remembered fact has board, URL and fetch time",
+      "result": "pass",
+      "detail": "N=2, accepted writes 2, final version 4, records missing provenance: 0"
+    },
+    {
+      "edge": "6->done",
+      "condition": "report numbers equal a recount of trace.jsonl; every dropped claim and failed check appears under Flagged",
+      "result": "pass",
+      "detail": "report counts equal the trace recount; all failed checks listed"
+    }
+  ],
+  "flags": [],
+  "watcher_errors": {},
+  "controls": [
+    {
+      "platform": "greenhouse",
+      "url": "https://boards-api.greenhouse.io/v1/boards/hubspotjobs/jobs/1",
+      "checked_at": "2026-12-04T05:34:13Z",
+      "expected": "gone",
+      "result": "gone",
+      "reason": "HTTP 404 for this posting id",
+      "http_status": 404,
+      "outcome": "as expected"
+    },
+    {
+      "platform": "lever",
+      "url": "https://api.lever.co/v0/postings/analyticpartners/00000000-0000-0000-0000-000000000000",
+      "checked_at": "2026-12-04T05:34:13Z",
+      "expected": "gone",
+      "result": "gone",
+      "reason": "HTTP 404 for this posting id",
+      "http_status": 404,
+      "outcome": "as expected"
+    }
+  ],
+  "summary_check": [
+    {
+      "field": "postings",
+      "claimed": 87,
+      "recount": 87,
+      "result": "pass"
+    },
+    {
+      "field": "relevant",
+      "claimed": 0,
+      "recount": 0,
+      "result": "pass"
+    },
+    {
+      "field": "rejected",
+      "claimed": 87,
+      "recount": 87,
+      "result": "pass"
+    },
+    {
+      "field": "cannot_tell",
+      "claimed": 0,
+      "recount": 0,
+      "result": "pass"
+    },
+    {
+      "field": "new",
+      "claimed": 11,
+      "recount": 11,
+      "result": "pass"
+    },
+    {
+      "field": "by_board",
+      "claimed": {
+        "analyticpartners": 21,
+        "atlassp": 2,
+        "hubspotjobs": 64
+      },
+      "recount": {
+        "analyticpartners": 21,
+        "atlassp": 2,
+        "hubspotjobs": 64
+      },
+      "result": "pass"
+    }
+  ],
+  "js3": {
+    "filter_py": "js3-filter-tool-score/filter.py",
+    "filter_sha256": "b4b3d9da76743af2515f705f2bf62d2427abfc3e03e3a1e2da98a5dedff0ba4c",
+    "filter_version": "v1.4",
+    "score_py": "js3-filter-tool-score/score/score.py",
+    "score_sha256": "a25e018ae5118e8431b4a8938f9c368f1b840e9c137a4a095b0d7027d979a619"
+  },
+  "tool_versions": {
+    "python": "3.13.9"
+  }
+}
