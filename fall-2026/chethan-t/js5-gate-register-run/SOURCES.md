@@ -60,7 +60,7 @@ Raw board responses are saved in `jobs/raw/`, redacted before saving.
 | All gate code (`gate/`) | Claude Code (Claude Opus 5.5) | `55d092d`, `9662751`, `4acef2c` |
 | All gate tests, written before the gate code but by the same author | Claude Code | `87f95c9`, `9662751`, `cdc5102` |
 | The evaluation set's code, the demos, the controlled-failure run, the replay | Claude Code, from my instructions | `a8f89b3`, `9662751`, `733e122`, `58d0e4a` |
-| The claim graph and link check scripts | Claude Code | `evidence/check_claims.py`, `evidence/check_links.py` |
+| The claim graph, link check and mutation check scripts | Claude Code | `evidence/check_claims.py`, `evidence/check_links.py`, `evidence/mutation_check.py` |
 | Packet documents 01–08, the write-up of 09 and 10 around my text, FILTER_NOTES | Claude Code | `665dcdb`, `20eeadf`, `0337996`, `030cb14` |
 | The review: 17 findings | a fresh `claude -p` session, Claude Code 2.1.346, default model, Dec 14 | `review/REVIEW_RAW.md` (unedited), prompt in `review/REVIEW_PROMPT.txt` |
 | The check of each review finding | Claude Code | `review/CHECKS.txt`, `review/REVIEW.md` |

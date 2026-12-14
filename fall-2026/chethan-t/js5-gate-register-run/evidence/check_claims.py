@@ -179,11 +179,27 @@ def claims():
         f"{b3_line} ({b3_rec.read_text().splitlines()[0]})",
         b3_line.startswith("130 passed"),
         note="The Dec 12 claim had no saved output; this record was made on re-running.")
-    add("B4", "5 deliberate mutations of the gate were each caught by at least one test", "none (scratch copy, output not saved)",
-        "no record in the repository", False, "UNSUPPORTED", "Only the session and commit 55d092d's message say so. "
-        "To support it: re-run the mutations and save the output.")
-    add("B5", "The conformance check passed on 65 files", "none (output not saved)", "no record in the repository", False,
-        "UNSUPPORTED", "The folder has changed since, so re-running would check a different set of files.")
+    mut_rec = sorted((HERE / "evidence").glob("mutations-*.json"))
+    mut = json.loads(mut_rec[-1].read_text()) if mut_rec else None
+    names = ["expiry 25h", "attention 11", "no newer-run expiry", "no gone refusal", "SIMULATED allowed on REAL"]
+    add("B4", "5 deliberate mutations of the gate were each caught by at least one test",
+        f"{mut_rec[-1].name} (from evidence/mutation_check.py)" if mut_rec else "none",
+        (f"ran {mut['ran_at']}; baseline {mut['baseline']['summary']}; caught {mut['caught']}: "
+         + "; ".join(f"{m['mutation']} -> {len(m['failing_tests'])} failed" for m in mut["mutations"])) if mut else "no record",
+        bool(mut) and mut["baseline"]["exit"] == 0 and [m["mutation"] for m in mut["mutations"]] == names
+        and all(m["caught"] for m in mut["mutations"]),
+        note="The Dec 12 run (named in commit 55d092d) saved no output; this record was made by re-running the same 5 "
+             "mutations on Dec 14, on the gate as it is after the finding-1 fix, with a stored script.")
+    conf_rec = sorted((HERE / "evidence").glob("conformance-*.txt"))
+    conf = conf_rec[-1].read_text() if conf_rec else ""
+    m_n = re.search(r"conformance: (\d+) files", conf)
+    conf_ok = bool(m_n) and "all conform" in conf and conf.strip().endswith("exit 0")
+    add("B5", "The conformance check passed on 65 files", conf_rec[-1].name if conf_rec else "none",
+        f"{conf.splitlines()[0][4:24] if conf else 'no record'}: {m_n.group(1) if m_n else '?'} files, "
+        f"{'all conform' if conf_ok else 'not all conform'}", conf_ok,
+        "QUALIFIED" if conf_ok and m_n.group(1) != "65" else None,
+        f"Narrower: the Dec 12 run on 65 files saved no output. Re-run on Dec 14 on the whole folder: all "
+        f"{m_n.group(1) if m_n else '?'} files conform. The folder has grown since Dec 12, so this is not the same set of files.")
 
     # ---- Dec 14: after the review
     add("X1", "After the finding-1 fix, 132 tests pass", test_rec[-1].name if test_rec else "none",

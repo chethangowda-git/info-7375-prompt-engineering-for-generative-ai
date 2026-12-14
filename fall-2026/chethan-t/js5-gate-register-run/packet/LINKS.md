@@ -4,8 +4,8 @@
 
 This page shows that every link in the packet was opened and says what the packet claims it says. A link is a claim, so each one was checked for three things: the file exists, the named section exists, and the words that back the claim are in the file. Read it before trusting a link.
 
-- **128 links** to **63 distinct targets** were opened.
-- **128 passed, 0 failed.** No link failed.
+- **130 links** to **65 distinct targets** were opened.
+- **130 passed, 0 failed.** No link failed.
 - The JS1 link points to the course repository on GitHub; it was opened from the local copy of that branch, not from GitHub.
 
 ## Run record
@@ -85,7 +85,7 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/06-premortem.md | FILTER_NOTES.md | `../FILTER_NOTES.md` | “OPEN 1: check 3”; “OPEN 2: evaluation item 6” | ok |
 | packet/06-premortem.md | FILTER_NOTES.md | `../FILTER_NOTES.md` | “OPEN 1: check 3”; “OPEN 2: evaluation item 6” | ok |
 | packet/06-premortem.md | the run's proposal | `../runs/20261212T093632Z/proposal.md` | “/ Sr. Software Engineer / relevant / 0.1 /”; “Scores are a model judgment”; “b2c6a04c”; “d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97” | ok |
-| packet/07-evidence.md | evidence/CLAIMS.md | `../evidence/CLAIMS.md` | “25 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
+| packet/07-evidence.md | evidence/CLAIMS.md | `../evidence/CLAIMS.md` | “26 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
 | packet/07-evidence.md | evaluation/EVALUATION.md | `../evaluation/EVALUATION.md` | “Skip rate: 7/7”; “SYNTHETIC-6-from-5990250” | ok |
 | packet/07-evidence.md | runs/20261212T093632Z/report.md | `../runs/20261212T093632Z/report.md` | “# Run report” | ok |
 | packet/07-evidence.md | runs/20261212T093632Z/proposal.md | `../runs/20261212T093632Z/proposal.md` | “/ Sr. Software Engineer / relevant / 0.1 /”; “Scores are a model judgment”; “b2c6a04c”; “d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97” | ok |
@@ -93,10 +93,12 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/07-evidence.md | demos/changed-posting/RESULT.md | `../demos/changed-posting/RESULT.md` | “Before the change: **act**”; “After changing one title: **refuse**” | ok |
 | packet/07-evidence.md | evidence/tests-20261214T010612Z.txt | `../evidence/tests-20261214T010612Z.txt` | “130 passed” | ok |
 | packet/07-evidence.md | evidence/tests-20261214T014847Z.txt | `../evidence/tests-20261214T014847Z.txt` | “132 passed” | ok |
+| packet/07-evidence.md | evidence/mutations-20261214T031151Z.txt | `../evidence/mutations-20261214T031151Z.txt` | “caught: 5 of 5”; “baseline (no mutation): 132 passed” | ok |
+| packet/07-evidence.md | evidence/conformance-20261214T031223Z.txt | `../evidence/conformance-20261214T031223Z.txt` | “conformance: 92 files”; “all conform”; “exit 0” | ok |
 | packet/07-evidence.md | controlled-failure/REPLAY-after-fix.json | `../controlled-failure/REPLAY-after-fix.json` | “"replay_decision": "refuse"”; “REPLAY” | ok |
 | packet/07-evidence.md | logs/runs/fall-2026-chethangowda-git-1.md | `../../../../logs/runs/fall-2026-chethangowda-git-1.md` | “INFO 7375 JS5 gate” | ok |
 | packet/07-evidence.md | JS4 MATRIX.md | `../../js4-plan-evidence-memory/evidence/MATRIX.md` | “Location / remote”; “Work authorization / sponsorship” | ok |
-| packet/08-artifact.md | CLAIMS.md | `../evidence/CLAIMS.md` | “25 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
+| packet/08-artifact.md | CLAIMS.md | `../evidence/CLAIMS.md` | “26 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
 | packet/08-artifact.md | gate/core.py | `../gate/core.py` | “def approval_problems”; “def decide”; “ATTENTION = 10” | ok |
 | packet/08-artifact.md | gate/redact.py | `../gate/redact.py` | “Known limit”; “def redact(” | ok |
 | packet/08-artifact.md | gate/run.py | `../gate/run.py` | “def fetch_watcher”; “redact.redact(attempt["body"])” | ok |
@@ -120,7 +122,7 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/09-audit-note.md | SIGNOFF.md | `../SIGNOFF.md` | “Sign-off — Job-Search Agent 5”; “Cleared by:”; “Not checked:”; “Signed or withheld:” | ok |
 | packet/09-audit-note.md | REVIEW.md | `../review/REVIEW.md#chethans-predictions-found-or-missed` | “## Findings”; “Chethan's verdict (genuine / false positive)”; “/ False positive /”; “## Chethan's predictions: found or missed”; “**Missed as a finding.**”; “/ 1 / Chethan's one real approval cleared two filter-rejected postings” | ok |
 | packet/09-audit-note.md | The packet brief | `01-brief.md` | “# 1. Brief” | ok |
-| packet/09-audit-note.md | the claim graph | `../evidence/CLAIMS.md` | “25 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
+| packet/09-audit-note.md | the claim graph | `../evidence/CLAIMS.md` | “26 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
 | packet/09-audit-note.md | FRICTIONAL.md | `../FRICTIONAL.md` | “executed through Claude Code rather than my own terminal”; “The assignment text arrived last”; “I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it” | ok |
 | packet/09-audit-note.md | FILTER_NOTES.md | `../FILTER_NOTES.md` | “OPEN 1: check 3”; “OPEN 2: evaluation item 6” | ok |
 | packet/10-transfer-reflection.md | JS3 README | `../../js3-filter-tool-score/README.md` | “of 163 postings collected on 26 November 2026, the filter kept 0” | ok |
@@ -134,7 +136,7 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/10-transfer-reflection.md | EVALUATION.md | `../evaluation/EVALUATION.md` | “Skip rate: 7/7”; “SYNTHETIC-6-from-5990250” | ok |
 | packet/10-transfer-reflection.md | FILTER_NOTES.md | `../FILTER_NOTES.md` | “OPEN 1: check 3”; “OPEN 2: evaluation item 6” | ok |
 | packet/10-transfer-reflection.md | the liveness re-checks in the gate | `05-gates.md` | “# 5. Gates” | ok |
-| packet/10-transfer-reflection.md | the claim graph | `../evidence/CLAIMS.md` | “25 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
+| packet/10-transfer-reflection.md | the claim graph | `../evidence/CLAIMS.md` | “26 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
 | packet/10-transfer-reflection.md | the link check | `LINKS.md` | “# Packet link check”; “## All links” | ok |
 | packet/10-transfer-reflection.md | the proposal | `../runs/20261212T093632Z/proposal.md` | “/ Sr. Software Engineer / relevant / 0.1 /”; “Scores are a model judgment”; “b2c6a04c”; “d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97” | ok |
 | packet/10-transfer-reflection.md | JS4 sign-off | `../../js4-plan-evidence-memory/SIGNOFF.md` | “Signed: Chethan Gowda GT, Dec 6 2026”; “By hand (Dec 6, browser)”; “All 4 showed the job as gone”; “The live one closed after the Dec 4 run”; “both come from the same vendor's API” | ok |

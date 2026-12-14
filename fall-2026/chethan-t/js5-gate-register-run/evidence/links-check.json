@@ -862,7 +862,7 @@
     "target": "evidence/CLAIMS.md",
     "opened": "file on disk",
     "phrases": [
-      "25 claims are supported",
+      "26 claims are supported",
       "| R8 |",
       "Orphan claim removed"
     ],
@@ -961,6 +961,33 @@
   },
   {
     "doc": "packet/07-evidence.md",
+    "text": "evidence/mutations-20261214T031151Z.txt",
+    "link": "../evidence/mutations-20261214T031151Z.txt",
+    "target": "evidence/mutations-20261214T031151Z.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "caught: 5 of 5",
+      "baseline (no mutation): 132 passed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "evidence/conformance-20261214T031223Z.txt",
+    "link": "../evidence/conformance-20261214T031223Z.txt",
+    "target": "evidence/conformance-20261214T031223Z.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "conformance: 92 files",
+      "all conform",
+      "exit 0"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
     "text": "controlled-failure/REPLAY-after-fix.json",
     "link": "../controlled-failure/REPLAY-after-fix.json",
     "target": "controlled-failure/REPLAY-after-fix.json",
@@ -1004,7 +1031,7 @@
     "target": "evidence/CLAIMS.md",
     "opened": "file on disk",
     "phrases": [
-      "25 claims are supported",
+      "26 claims are supported",
       "| R8 |",
       "Orphan claim removed"
     ],
@@ -1333,7 +1360,7 @@
     "target": "evidence/CLAIMS.md",
     "opened": "file on disk",
     "phrases": [
-      "25 claims are supported",
+      "26 claims are supported",
       "| R8 |",
       "Orphan claim removed"
     ],
@@ -1526,7 +1553,7 @@
     "target": "evidence/CLAIMS.md",
     "opened": "file on disk",
     "phrases": [
-      "25 claims are supported",
+      "26 claims are supported",
       "| R8 |",
       "Orphan claim removed"
     ],

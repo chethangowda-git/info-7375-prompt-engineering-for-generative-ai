@@ -4,9 +4,9 @@
 
 This page checks every claim in Job-Search Agent 5's final report against the file that should prove it. A script re-reads each file and recomputes the number or fact, so a claim stands only if a record produces it. Read it before repeating any number from the report.
 
-- **25 claims are supported** by a record that gives the same value.
-- **3 are supported only in a narrower form** (the narrower wording is given).
-- **2 have no record** and are marked UNSUPPORTED.
+- **26 claims are supported** by a record that gives the same value.
+- **4 are supported only in a narrower form** (the narrower wording is given).
+- **0 have no record** and are marked UNSUPPORTED.
 - 0 claims disagree with their record.
 - **1 orphan claim was removed** from the report (shown struck through below).
 
@@ -48,9 +48,9 @@ Each row: claim → record (file and field) → value recomputed from that recor
 | B1 | The changed-posting demo acted, then refused the old approval (fingerprint mismatch) | `demos/changed-posting/result.json` | before act, after refuse: fingerprint mismatch: approval covers 1a… | **SUPPORTED** |
 | B2 | JS4's agent/ and config/ were copied unchanged (sha256 identical) | `recomputed now: sha256 of each file in both folders` | 16 of 16 identical | **SUPPORTED** |
 | B3 | 130 tests pass | `tests-20261214T010612Z.txt` | 130 passed in 2.67s (ran 2026-12-14T01:06:12Z: python3 -m pytest -q tests) | **SUPPORTED** |
-| B4 | 5 deliberate mutations of the gate were each caught by at least one test | `none (scratch copy, output not saved)` | no record in the repository | **UNSUPPORTED** |
-| B5 | The conformance check passed on 65 files | `none (output not saved)` | no record in the repository | **UNSUPPORTED** |
-| X1 | After the finding-1 fix, 132 tests pass | `tests-20261214T023757Z.txt` | 132 passed in 2.67s (ran 2026-12-14T02:37:57Z: python3 -m pytest -q tests) | **SUPPORTED** |
+| B4 | 5 deliberate mutations of the gate were each caught by at least one test | `mutations-20261214T031151Z.json (from evidence/mutation_check.py)` | ran 2026-12-14T03:11:51Z; baseline 132 passed in 2.75s; caught 5 of 5: expiry 25h -> 1 failed; attention 11 -> 1 failed; no newer-run expiry -> 2 failed; no gone refusal -> 2 failed; SIMULATED allowed on REAL -> 1 failed | **SUPPORTED** |
+| B5 | The conformance check passed on 65 files | `conformance-20261214T031223Z.txt` | 2026-12-14T03:12:23Z: 92 files, all conform | **QUALIFIED** |
+| X1 | After the finding-1 fix, 132 tests pass | `tests-20261214T031326Z.txt` | 132 passed in 2.71s (ran 2026-12-14T03:13:26Z: python3 -m pytest -q tests) | **SUPPORTED** |
 | X2 | gate.check on the recovery on Dec 14 refused because Chethan's approval had expired (0 network) | `state/decisions/SYNTHETIC-recovery-20261212T093632Z.jsonl (Dec 14 line)` | [('2026-12-14T01:42:47Z', 'refuse', '0/200', 'expired: approved 2026-12-12T1')] | **SUPPORTED** |
 | X3 | A labeled REPLAY of the Dec 12 decision with the fixed gate refused both postings as filter-rejected (2 network) | `controlled-failure/REPLAY-after-fix.json` | label starts 'REPLAY:'; clock 2026-12-12T10:32:13Z; original act; replay refuse; ['refuse', 'refuse']; network 2/200 | **SUPPORTED** |
 | X4 | The JS5 run-log entries were moved out of logs/RUN_LOG.md, which is back to its state before 9958368 | `git diff 9958368^ -- logs/RUN_LOG.md; logs/runs/fall-2026-chethangowda-git-1.md` | RUN_LOG.md diff empty: True; Dec 12 entries in the new file: 2 | **SUPPORTED** |
@@ -60,8 +60,7 @@ Each row: claim → record (file and field) → value recomputed from that recor
 - **R7 (QUALIFIED):** Only the run window is recorded; JS4's scorer stores no per-call time. Narrower wording: "the answer was received during run 20261212T093632Z (09:36:32Z–09:36:59Z, Dec 12)".
 - **R8 (QUALIFIED):** True only as of its liveness check during the run. The gate refused before any re-check (Chethan's refusal), so nothing shows it is live now. Narrower wording: "the one shortlisted posting was live at 09:36Z on Dec 12".
 - **D3 (QUALIFIED):** Supported by Chethan's own statement, not by a machine record.
-- **B4 (UNSUPPORTED):** Only the session and commit 55d092d's message say so. To support it: re-run the mutations and save the output.
-- **B5 (UNSUPPORTED):** The folder has changed since, so re-running would check a different set of files.
+- **B5 (QUALIFIED):** Narrower: the Dec 12 run on 65 files saved no output. Re-run on Dec 14 on the whole folder: all 92 files conform. The folder has grown since Dec 12, so this is not the same set of files.
 
 ## Orphan claim removed
 

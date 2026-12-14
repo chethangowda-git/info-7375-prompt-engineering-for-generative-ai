@@ -195,24 +195,24 @@
     {
       "id": "B4",
       "claim": "5 deliberate mutations of the gate were each caught by at least one test",
-      "record": "none (scratch copy, output not saved)",
-      "recomputed": "no record in the repository",
-      "status": "UNSUPPORTED",
-      "note": "Only the session and commit 55d092d's message say so. To support it: re-run the mutations and save the output."
+      "record": "mutations-20261214T031151Z.json (from evidence/mutation_check.py)",
+      "recomputed": "ran 2026-12-14T03:11:51Z; baseline 132 passed in 2.75s; caught 5 of 5: expiry 25h -> 1 failed; attention 11 -> 1 failed; no newer-run expiry -> 2 failed; no gone refusal -> 2 failed; SIMULATED allowed on REAL -> 1 failed",
+      "status": "SUPPORTED",
+      "note": "The Dec 12 run (named in commit 55d092d) saved no output; this record was made by re-running the same 5 mutations on Dec 14, on the gate as it is after the finding-1 fix, with a stored script."
     },
     {
       "id": "B5",
       "claim": "The conformance check passed on 65 files",
-      "record": "none (output not saved)",
-      "recomputed": "no record in the repository",
-      "status": "UNSUPPORTED",
-      "note": "The folder has changed since, so re-running would check a different set of files."
+      "record": "conformance-20261214T031223Z.txt",
+      "recomputed": "2026-12-14T03:12:23Z: 92 files, all conform",
+      "status": "QUALIFIED",
+      "note": "Narrower: the Dec 12 run on 65 files saved no output. Re-run on Dec 14 on the whole folder: all 92 files conform. The folder has grown since Dec 12, so this is not the same set of files."
     },
     {
       "id": "X1",
       "claim": "After the finding-1 fix, 132 tests pass",
-      "record": "tests-20261214T023757Z.txt",
-      "recomputed": "132 passed in 2.67s (ran 2026-12-14T02:37:57Z: python3 -m pytest -q tests)",
+      "record": "tests-20261214T031326Z.txt",
+      "recomputed": "132 passed in 2.71s (ran 2026-12-14T03:13:26Z: python3 -m pytest -q tests)",
       "status": "SUPPORTED",
       "note": "The two new tests' failures before the fix are recorded only in commit cdc5102's message, not in a saved output."
     },

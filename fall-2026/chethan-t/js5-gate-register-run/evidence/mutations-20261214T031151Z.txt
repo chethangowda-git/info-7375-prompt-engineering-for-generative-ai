@@ -1,0 +1,17 @@
+ran 2026-12-14T03:11:51Z: python3 evidence/mutation_check.py (gate/core.py mutated in a temporary copy; no network)
+baseline (no mutation): 132 passed in 2.75s
+
+CAUGHT  expiry 25h: 1 failed, 131 passed in 2.77s
+    failed: tests/test_gate_core.py::test_expires_24_hours_after_approval
+CAUGHT  attention 11: 1 failed, 131 passed in 2.77s
+    failed: tests/test_gate_core.py::test_queue_over_10_shows_top_10_by_score_and_defers_the_rest
+CAUGHT  no newer-run expiry: 2 failed, 130 passed in 2.99s
+    failed: tests/test_gate_core.py::test_next_run_expires_the_approval
+    failed: tests/test_gated_run_cli.py::test_a_newer_run_expires_the_approval
+CAUGHT  no gone refusal: 2 failed, 130 passed in 2.78s
+    failed: tests/test_gate_core.py::test_gone_posting_refuses_before_acting
+    failed: tests/test_gated_run_cli.py::test_check_refuses_when_an_approved_posting_is_gone
+CAUGHT  SIMULATED allowed on REAL: 1 failed, 131 passed in 2.78s
+    failed: tests/test_gate_core.py::test_simulated_approval_never_counts_on_a_real_proposal
+
+caught: 5 of 5

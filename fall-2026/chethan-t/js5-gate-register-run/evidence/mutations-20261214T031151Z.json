@@ -1,0 +1,75 @@
+{
+  "ran_at": "2026-12-14T03:11:51Z",
+  "command": "python3 evidence/mutation_check.py",
+  "python": "3.13.9",
+  "baseline": {
+    "exit": 0,
+    "summary": "132 passed in 2.75s",
+    "failed": []
+  },
+  "mutations": [
+    {
+      "mutation": "expiry 25h",
+      "file": "gate/core.py",
+      "replaced": "EXPIRY = timedelta(hours=24)",
+      "with": "EXPIRY = timedelta(hours=25)",
+      "exit": 1,
+      "summary": "1 failed, 131 passed in 2.77s",
+      "failing_tests": [
+        "tests/test_gate_core.py::test_expires_24_hours_after_approval"
+      ],
+      "caught": true
+    },
+    {
+      "mutation": "attention 11",
+      "file": "gate/core.py",
+      "replaced": "ATTENTION = 10 ",
+      "with": "ATTENTION = 11 ",
+      "exit": 1,
+      "summary": "1 failed, 131 passed in 2.77s",
+      "failing_tests": [
+        "tests/test_gate_core.py::test_queue_over_10_shows_top_10_by_score_and_defers_the_rest"
+      ],
+      "caught": true
+    },
+    {
+      "mutation": "no newer-run expiry",
+      "file": "gate/core.py",
+      "replaced": "    if newer_run:\n        bad.append(f\"expired: a newer run exists",
+      "with": "    if False:\n        bad.append(f\"expired: a newer run exists",
+      "exit": 1,
+      "summary": "2 failed, 130 passed in 2.99s",
+      "failing_tests": [
+        "tests/test_gate_core.py::test_next_run_expires_the_approval",
+        "tests/test_gated_run_cli.py::test_a_newer_run_expires_the_approval"
+      ],
+      "caught": true
+    },
+    {
+      "mutation": "no gone refusal",
+      "file": "gate/core.py",
+      "replaced": "        if r[\"result\"] == \"gone\":\n            refuse.append(f\"gone:",
+      "with": "        if False:\n            refuse.append(f\"gone:",
+      "exit": 1,
+      "summary": "2 failed, 130 passed in 2.78s",
+      "failing_tests": [
+        "tests/test_gate_core.py::test_gone_posting_refuses_before_acting",
+        "tests/test_gated_run_cli.py::test_check_refuses_when_an_approved_posting_is_gone"
+      ],
+      "caught": true
+    },
+    {
+      "mutation": "SIMULATED allowed on REAL",
+      "file": "gate/core.py",
+      "replaced": "    if approval.get(\"simulated\") and proposal.get(\"label\") != \"SYNTHETIC\":",
+      "with": "    if False:",
+      "exit": 1,
+      "summary": "1 failed, 131 passed in 2.78s",
+      "failing_tests": [
+        "tests/test_gate_core.py::test_simulated_approval_never_counts_on_a_real_proposal"
+      ],
+      "caught": true
+    }
+  ],
+  "caught": "5 of 5"
+}
