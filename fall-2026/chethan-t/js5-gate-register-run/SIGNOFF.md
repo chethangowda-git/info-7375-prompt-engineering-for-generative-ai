@@ -48,17 +48,21 @@ Checked:      An approval is bound to the proposal's fingerprint, scope and expi
               The real run removed 4 emails before saving.
               The evaluation set: 7 of 7 must-skip postings skipped, 0 fooled (evaluation/EVALUATION.md).
               132 tests pass (evidence/tests-20261214T014847Z.txt; the latest run,
-              evidence/tests-20261214T023757Z.txt, also shows 132).
+              evidence/tests-20261214T032434Z.txt, also shows 132).
 How:          Claude Code wrote every test and all the code. Some tests were committed before the code
               they test (87f95c9 before 55d092d; cdc5102 before 4acef2c), but Claude Code wrote both sides,
               so I never wrote a test before reading its code. test_demos.py was written before
               gate/demos.py but committed with it (9662751), so I don't count it as tests-first.
               By recomputation, with Claude Code's help: evidence/check_claims.py re-reads each record and
-              recomputes every number in the report (30 claims: 25 supported, 3 narrower, 2 with no
+              recomputes every number in the report (30 claims: 26 supported, 4 narrower, 0 with no
               record). evidence/check_links.py opened every packet link and checked the words behind it.
               Mutation check, run by Claude Code on Dec 12: at first two of the five breaks didn't apply
               because of an unescaped "(" in the search pattern. After re-running with literal
-              replacement, all 5 breaks each made at least one test fail. The output wasn't saved.
+              replacement, all 5 breaks each made at least one test fail. The Dec 12 output wasn't saved.
+              On Dec 14 Claude Code re-ran the same 5 breaks with a stored script (evidence/mutation_check.py):
+              5 of 5 caught, saved in evidence/mutations-20261214T031151Z.txt. The conformance check on the
+              whole folder was also re-run and saved on Dec 14: 92 files, all conform
+              (evidence/conformance-20261214T031223Z.txt).
               By my own judgment: I read the real proposal and refused it with my reason. I approved the
               recovery knowing both postings were rejected, to exercise the recovery path. I wrote 4
               predictions before the review and gave every verdict after it. The review itself was a
@@ -97,10 +101,11 @@ Not checked:  1. Finding 2, not fixed: the evaluation set has no posting that sh
                  wrote the code. No classmate or TA looked at this work.
               6. The finding-1 bug (the gate acting on rejected postings) passed all 130 tests that existed
                  at the time. Only the outside review caught it.
-              7. Three things left no saved output or script: the 5 mutation checks, the Dec 12
-                 conformance run on 65 files (claims B4 and B5, unsupported), and the Dec 14 replay, which
-                 ran as a Python snippet in the session. The replay's inputs and result are in
-                 controlled-failure/REPLAY-after-fix.json and can be read, but not re-run from the repo.
+              7. Only the Dec 14 replay has no script: it ran as a Python snippet in the session. The
+                 replay's inputs and result are in controlled-failure/REPLAY-after-fix.json and can be
+                 read, but not re-run from the repo. The Dec 12 mutation and conformance runs left no
+                 output; both were re-run and saved on Dec 14 (claim B4 supported; B5 holds only in a
+                 narrower form, 92 files instead of 65).
               8. Deferral and DSO escalation never ran on a real or evaluation posting, only in tests
                  (finding 8). The final re-check doesn't re-run the DSO and must-know checks (finding 14).
               9. Redaction removes names only after cue words. JS4's raw files in the repository are
