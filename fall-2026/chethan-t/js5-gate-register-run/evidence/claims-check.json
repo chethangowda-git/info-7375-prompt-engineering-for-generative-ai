@@ -211,8 +211,8 @@
     {
       "id": "X1",
       "claim": "After the finding-1 fix, 132 tests pass",
-      "record": "tests-20261214T031326Z.txt",
-      "recomputed": "132 passed in 2.71s (ran 2026-12-14T03:13:26Z: python3 -m pytest -q tests)",
+      "record": "tests-20261214T032434Z.txt",
+      "recomputed": "132 passed in 2.71s (ran 2026-12-14T03:24:34Z: python3 -m pytest -q tests)",
       "status": "SUPPORTED",
       "note": "The two new tests' failures before the fix are recorded only in commit cdc5102's message, not in a saved output."
     },

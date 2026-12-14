@@ -63,7 +63,7 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/04-plan.md | JS4 PLAN.md §5 | `../../js4-plan-evidence-memory/PLAN.md#5-budgets-per-run` | “at most 200 requests”; “Only I change these”; “Stale write” | ok |
 | packet/04-plan.md | gate/run.py | `../gate/run.py` | “def fetch_watcher”; “redact.redact(attempt["body"])” | ok |
 | packet/04-plan.md | JS5_PROMPT.md | `../JS5_PROMPT.md` | “PHASE 1. Build on my JS4 agent” | ok |
-| packet/04-plan.md | FRICTIONAL.md | `../FRICTIONAL.md` | “executed through Claude Code rather than my own terminal”; “The assignment text arrived last”; “I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it” | ok |
+| packet/04-plan.md | FRICTIONAL.md | `../FRICTIONAL.md` | “Claude Code ran them exactly as I typed them”; “The assignment text showed up last”; “I approved the recovery shortlist knowing both postings had been rejected, and the gate acted on it” | ok |
 | packet/05-gates.md | APPROVAL.md | `../APPROVAL.md` | “Version: v1 (written before the gate is built)”; “## 3. Fingerprint”; “## 6. Attention budget” | ok |
 | packet/05-gates.md | gate/core.py | `../gate/core.py` | “def approval_problems”; “def decide”; “ATTENTION = 10” | ok |
 | packet/05-gates.md | approval | `../state/approvals/20261212T093632Z.jsonl` | “"decision": "refuse"”; “Stack mismatch” | ok |
@@ -73,7 +73,7 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/05-gates.md | approval | `../state/approvals/SYNTHETIC-controlled-failure-20261212T093632Z.jsonl` | “"simulated": true”; “SIMULATED” | ok |
 | packet/05-gates.md | result | `../controlled-failure/RESULT.md` | “The gate's decision: **refuse**”; “/ 404 /” | ok |
 | packet/05-gates.md | result | `../demos/changed-posting/RESULT.md` | “Before the change: **act**”; “After changing one title: **refuse**” | ok |
-| packet/05-gates.md | FRICTIONAL.md | `../FRICTIONAL.md` | “executed through Claude Code rather than my own terminal”; “The assignment text arrived last”; “I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it” | ok |
+| packet/05-gates.md | FRICTIONAL.md | `../FRICTIONAL.md` | “Claude Code ran them exactly as I typed them”; “The assignment text showed up last”; “I approved the recovery shortlist knowing both postings had been rejected, and the gate acted on it” | ok |
 | packet/05-gates.md | REGISTER.md | `../REGISTER.md` | “## Data”; “## Never”; “## Deferral case”; “`PAUSE` file” | ok |
 | packet/05-gates.md | JS2 GATE.md | `../../js2-loop-tools-diff/GATE.md` | “## Boards”; “/ HubSpot / Greenhouse /”; “/ Analytic Partners / Lever /” | ok |
 | packet/05-gates.md | JS3 SIGNOFF.md | `../../js3-filter-tool-score/SIGNOFF.md` | “Signed or withheld:** Chethan Gowda” | ok |
@@ -123,7 +123,7 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/09-audit-note.md | REVIEW.md | `../review/REVIEW.md#chethans-predictions-found-or-missed` | “## Findings”; “Chethan's verdict (genuine / false positive)”; “/ False positive /”; “## Chethan's predictions: found or missed”; “**Missed as a finding.**”; “/ 1 / Chethan's one real approval cleared two filter-rejected postings” | ok |
 | packet/09-audit-note.md | The packet brief | `01-brief.md` | “# 1. Brief” | ok |
 | packet/09-audit-note.md | the claim graph | `../evidence/CLAIMS.md` | “26 claims are supported”; “/ R8 /”; “Orphan claim removed” | ok |
-| packet/09-audit-note.md | FRICTIONAL.md | `../FRICTIONAL.md` | “executed through Claude Code rather than my own terminal”; “The assignment text arrived last”; “I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it” | ok |
+| packet/09-audit-note.md | FRICTIONAL.md | `../FRICTIONAL.md` | “Claude Code ran them exactly as I typed them”; “The assignment text showed up last”; “I approved the recovery shortlist knowing both postings had been rejected, and the gate acted on it” | ok |
 | packet/09-audit-note.md | FILTER_NOTES.md | `../FILTER_NOTES.md` | “OPEN 1: check 3”; “OPEN 2: evaluation item 6” | ok |
 | packet/10-transfer-reflection.md | JS3 README | `../../js3-filter-tool-score/README.md` | “of 163 postings collected on 26 November 2026, the filter kept 0” | ok |
 | packet/10-transfer-reflection.md | JS4 README | `../../js4-plan-evidence-memory/README.md` | “## Language and toolchain”; “remembers job postings”; “**0 postings were relevant on either day.**” | ok |
@@ -131,7 +131,7 @@ This page shows that every link in the packet was opened and says what the packe
 | packet/10-transfer-reflection.md | my refusal | `../state/approvals/20261212T093632Z.jsonl` | “"decision": "refuse"”; “Stack mismatch” | ok |
 | packet/10-transfer-reflection.md | JS4 sign-off | `../../js4-plan-evidence-memory/SIGNOFF.md` | “Signed: Chethan Gowda GT, Dec 6 2026”; “By hand (Dec 6, browser)”; “All 4 showed the job as gone”; “The live one closed after the Dec 4 run”; “both come from the same vendor's API” | ok |
 | packet/10-transfer-reflection.md | finding 1 | `../review/REVIEW.md#findings` | “## Findings”; “Chethan's verdict (genuine / false positive)”; “/ False positive /”; “## Chethan's predictions: found or missed”; “**Missed as a finding.**”; “/ 1 / Chethan's one real approval cleared two filter-rejected postings” | ok |
-| packet/10-transfer-reflection.md | FRICTIONAL | `../FRICTIONAL.md` | “executed through Claude Code rather than my own terminal”; “The assignment text arrived last”; “I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it” | ok |
+| packet/10-transfer-reflection.md | FRICTIONAL | `../FRICTIONAL.md` | “Claude Code ran them exactly as I typed them”; “The assignment text showed up last”; “I approved the recovery shortlist knowing both postings had been rejected, and the gate acted on it” | ok |
 | packet/10-transfer-reflection.md | a replay | `../controlled-failure/REPLAY-after-fix.json` | “"replay_decision": "refuse"”; “REPLAY” | ok |
 | packet/10-transfer-reflection.md | EVALUATION.md | `../evaluation/EVALUATION.md` | “Skip rate: 7/7”; “SYNTHETIC-6-from-5990250” | ok |
 | packet/10-transfer-reflection.md | FILTER_NOTES.md | `../FILTER_NOTES.md` | “OPEN 1: check 3”; “OPEN 2: evaluation item 6” | ok |
