@@ -1,0 +1,79 @@
+{
+  "label": "REPLAY: the fixed gate re-deciding Chethan's Dec 12 approval at its original decision time; not a gate decision, nothing written to state/",
+  "ran_at": "2026-12-14T01:42:58Z",
+  "clock_set_to": "2026-12-12T10:32:13Z",
+  "original_decision": "act",
+  "approval": {
+    "proposal_id": "SYNTHETIC-recovery-20261212T093632Z",
+    "decision": "approve",
+    "approver": "Chethan",
+    "fingerprint": "07c29fa9b1b04a795f99dda4f09999a4d8d5602919c0950ba0f9f8ea28976a70",
+    "scope": {
+      "boards": [
+        "analyticpartners",
+        "atlassp",
+        "hubspotjobs"
+      ],
+      "run_date": "2026-12-12"
+    },
+    "approved_at": "2026-12-12T10:32:09Z",
+    "expires_at": "2026-12-13T10:32:09Z",
+    "simulated": false,
+    "simulated_by": null,
+    "reason": null
+  },
+  "replay_decision": "refuse",
+  "reasons": [
+    "analyticpartners 006928a3-9a6d-49a3-be4f-46d77f0bb302: filter verdict is rejected (proposal: rejected, re-check: rejected): a shortlisted posting fails a check",
+    "analyticpartners 04ae2786-11bc-42bd-975c-b9d406e13d82: filter verdict is rejected (proposal: rejected, re-check: rejected): a shortlisted posting fails a check"
+  ],
+  "postings": [
+    {
+      "id": "006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "title": "Data Science Co-Op | January 2027",
+      "decision": "refuse",
+      "reasons": [
+        "filter verdict is rejected (proposal: rejected, re-check: rejected): a shortlisted posting fails a check"
+      ]
+    },
+    {
+      "id": "04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "title": "Senior Manager of Sales Development",
+      "decision": "refuse",
+      "reasons": [
+        "filter verdict is rejected (proposal: rejected, re-check: rejected): a shortlisted posting fails a check"
+      ]
+    }
+  ],
+  "recheck_log": [
+    {
+      "board": "analyticpartners",
+      "id": "006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "result": "live",
+      "reason": "HTTP 200, same id, has a title",
+      "http_status": 200,
+      "title": "Data Science Co-Op | January 2027",
+      "url": "https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "verdict": "rejected",
+      "api_url": "https://api.lever.co/v0/postings/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "checked_at": "2026-12-14T01:42:57Z"
+    },
+    {
+      "board": "analyticpartners",
+      "id": "04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "result": "live",
+      "reason": "HTTP 200, same id, has a title",
+      "http_status": 200,
+      "title": "Senior Manager of Sales Development",
+      "url": "https://jobs.lever.co/analyticpartners/04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "verdict": "rejected",
+      "api_url": "https://api.lever.co/v0/postings/analyticpartners/04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "checked_at": "2026-12-14T01:42:57Z"
+    }
+  ],
+  "budget": {
+    "network": "2/200",
+    "claude": "0/50",
+    "seconds": "1.3/600"
+  }
+}

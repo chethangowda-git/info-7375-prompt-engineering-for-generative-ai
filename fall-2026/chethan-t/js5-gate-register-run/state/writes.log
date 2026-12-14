@@ -1,0 +1,4 @@
+{"at": "2026-12-12T09:36:32Z", "writer": "run 20261212T093632Z", "attempt": "create", "expected": null, "found": null, "result": "accepted", "version_after": 0}
+{"at": "2026-12-12T09:36:59Z", "writer": "run 20261212T093632Z watcher B", "attempt": "save", "expected": 0, "found": 0, "result": "accepted", "version_after": 1}
+{"at": "2026-12-12T09:36:59Z", "writer": "run 20261212T093632Z watcher A", "attempt": "save", "expected": 0, "found": 1, "result": "rejected", "version_after": 1}
+{"at": "2026-12-12T09:36:59Z", "writer": "run 20261212T093632Z watcher A", "attempt": "save", "expected": 1, "found": 1, "note": "merge after stale write", "result": "accepted", "version_after": 2}

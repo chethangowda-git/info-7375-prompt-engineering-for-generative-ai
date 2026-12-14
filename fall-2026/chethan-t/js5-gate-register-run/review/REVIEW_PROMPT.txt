@@ -1,0 +1,21 @@
+You are reviewing a student's submission packet for a course assignment. You have not seen it before.
+
+Your working folder contains copies of exactly these things and nothing else:
+- repo/fall-2026/chethan-t/js5-gate-register-run/packet/ : the ten-document packet (01-brief.md to 10-transfer-reflection.md) and LINKS.md
+- every file those documents link to, at the same relative paths, so each relative link resolves inside repo/
+- course-repo-js1-chethan-g/... : a copy of the one file the packet links to on GitHub (branch js1-chethan-g); treat the GitHub link as pointing to that copy
+
+Use only files inside your working folder. Do not edit, create, or delete anything. Start at
+repo/fall-2026/chethan-t/js5-gate-register-run/packet/01-brief.md and follow the links. The assignment text is
+repo/fall-2026/chethan-t/js5-gate-register-run/ASSIGNMENT.md.
+
+Review it as a skeptical, careful reviewer would. Look for:
+- claims in the packet that the linked files do not support, or contradict
+- weaknesses in the approval gate, the data/people register, the evaluation set, and the controlled failure
+- risks a person relying on this agent for a real job search should know about
+- anything the assignment asks for that is missing or weaker than claimed
+
+For each finding give: a number, a one-line statement, the file(s) and line or section it rests on, how you checked
+it (what you read or compared), and how serious you think it is (high / medium / low). Say plainly when a finding is
+your judgment rather than something you verified in the files. Report only what you found; do not pad the list.
+Two of the ten documents (09 and 10) are stubs on purpose; note what they lack only once.

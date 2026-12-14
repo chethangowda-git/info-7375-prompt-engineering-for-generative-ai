@@ -1,0 +1,3 @@
+HTTP Request: GET https://example.com/robots.txt "HTTP/1.1 404 Not Found"
+HTTP Request: GET https://example.com/ "HTTP/1.1 200 OK"
+Tool 'fetch' failed: 'Error executing tool fetch: Refused to fetch https://www.iana.org/robots.txt: www.iana.org is not one of the hosts this server is allowed to fetch from (--allowed-hosts).'

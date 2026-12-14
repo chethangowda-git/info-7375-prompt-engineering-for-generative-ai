@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and credentials — never commit
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+
+# Real personal data — JS3 uses the fictional persona Arjun Mehta only
+private/
+resume*
+*.resume.*
+*.pdf
+
+# Local caches and scratch (Claude CLI runs happen in a neutral folder outside the repo)
+cache/
+.cache/
+scratch/
+*.tmp

@@ -1,0 +1,40 @@
+{
+  "proposal_id": "SYNTHETIC-recovery-20261212T093632Z",
+  "label": "SYNTHETIC",
+  "run_id": "20261212T093632Z",
+  "built_at": "2026-12-12T09:37:58Z",
+  "scope": {
+    "boards": [
+      "analyticpartners",
+      "atlassp",
+      "hubspotjobs"
+    ],
+    "run_date": "2026-12-12"
+  },
+  "shortlist": [
+    {
+      "board": "analyticpartners",
+      "id": "006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "title": "Data Science Co-Op | January 2027",
+      "url": "https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "verdict": "rejected"
+    },
+    {
+      "board": "analyticpartners",
+      "id": "04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "title": "Senior Manager of Sales Development",
+      "url": "https://jobs.lever.co/analyticpartners/04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "verdict": "rejected"
+    }
+  ],
+  "deferred": [],
+  "escalate": [],
+  "counts": {
+    "postings": 2,
+    "shortlist": 2,
+    "deferred": 0,
+    "escalate": 0,
+    "skipped": 0
+  },
+  "fingerprint": "07c29fa9b1b04a795f99dda4f09999a4d8d5602919c0950ba0f9f8ea28976a70"
+}

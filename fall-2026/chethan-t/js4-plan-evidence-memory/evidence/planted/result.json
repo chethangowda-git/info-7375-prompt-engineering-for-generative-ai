@@ -1,0 +1,100 @@
+{
+  "planted": {
+    "source": "first 42 rows of runs/20261127T075858Z/trace.jsonl",
+    "checks": [
+      {
+        "field": "postings",
+        "claimed": 99,
+        "recount": 42,
+        "result": "fail"
+      },
+      {
+        "field": "relevant",
+        "claimed": 0,
+        "recount": 0,
+        "result": "pass"
+      },
+      {
+        "field": "rejected",
+        "claimed": 42,
+        "recount": 42,
+        "result": "pass"
+      },
+      {
+        "field": "cannot_tell",
+        "claimed": 0,
+        "recount": 0,
+        "result": "pass"
+      },
+      {
+        "field": "new",
+        "claimed": 42,
+        "recount": 42,
+        "result": "pass"
+      },
+      {
+        "field": "by_board",
+        "claimed": {
+          "analyticpartners": 22,
+          "hubspotjobs": 20
+        },
+        "recount": {
+          "analyticpartners": 22,
+          "hubspotjobs": 20
+        },
+        "result": "pass"
+      }
+    ],
+    "dropped": [
+      "postings"
+    ]
+  },
+  "real_day_run": {
+    "source": "runs/20261127T075858Z/summary.json vs trace.jsonl",
+    "checks": [
+      {
+        "field": "postings",
+        "claimed": 163,
+        "recount": 163,
+        "result": "pass"
+      },
+      {
+        "field": "relevant",
+        "claimed": 0,
+        "recount": 0,
+        "result": "pass"
+      },
+      {
+        "field": "rejected",
+        "claimed": 163,
+        "recount": 163,
+        "result": "pass"
+      },
+      {
+        "field": "cannot_tell",
+        "claimed": 0,
+        "recount": 0,
+        "result": "pass"
+      },
+      {
+        "field": "new",
+        "claimed": 163,
+        "recount": 163,
+        "result": "pass"
+      },
+      {
+        "field": "by_board",
+        "claimed": {
+          "analyticpartners": 22,
+          "hubspotjobs": 141
+        },
+        "recount": {
+          "analyticpartners": 22,
+          "hubspotjobs": 141
+        },
+        "result": "pass"
+      }
+    ],
+    "dropped": []
+  }
+}

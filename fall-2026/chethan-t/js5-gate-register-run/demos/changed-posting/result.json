@@ -1,0 +1,137 @@
+{
+  "label": "SYNTHETIC shortlist, SIMULATED approval",
+  "ran_at": "2026-12-12T09:36:03Z",
+  "approval": {
+    "proposal_id": "SYNTHETIC-changed-posting",
+    "decision": "approve",
+    "approver": "Chethan",
+    "fingerprint": "1a6ed8bf16689a87a3662e63279128bf031a5bf82d1c7d2ec86641dfc02a5c7a",
+    "scope": {
+      "boards": [
+        "analyticpartners",
+        "atlassp",
+        "hubspotjobs"
+      ],
+      "run_date": "2026-12-12"
+    },
+    "approved_at": "2026-12-12T09:36:03Z",
+    "expires_at": "2026-12-13T09:36:03Z",
+    "simulated": true,
+    "simulated_by": "Claude Code demo script (SIMULATED approval, not Chethan's)",
+    "reason": null
+  },
+  "before": {
+    "proposal": {
+      "proposal_id": "SYNTHETIC-changed-posting",
+      "label": "SYNTHETIC",
+      "run_id": "SYNTHETIC",
+      "built_at": "2026-12-12T09:36:03Z",
+      "scope": {
+        "boards": [
+          "analyticpartners",
+          "atlassp",
+          "hubspotjobs"
+        ],
+        "run_date": "2026-12-12"
+      },
+      "shortlist": [
+        {
+          "board": "hubspotjobs",
+          "id": "SYNTHETIC-1",
+          "title": "Software Engineer, Frontend",
+          "url": "https://example.invalid/jobs/1",
+          "verdict": "relevant"
+        },
+        {
+          "board": "hubspotjobs",
+          "id": "SYNTHETIC-2",
+          "title": "Software Engineer II",
+          "url": "https://example.invalid/jobs/2",
+          "verdict": "relevant"
+        },
+        {
+          "board": "hubspotjobs",
+          "id": "SYNTHETIC-3",
+          "title": "Full Stack Engineer",
+          "url": "https://example.invalid/jobs/3",
+          "verdict": "relevant"
+        }
+      ],
+      "deferred": [],
+      "escalate": [],
+      "counts": {
+        "postings": 3,
+        "shortlist": 3,
+        "deferred": 0,
+        "escalate": 0,
+        "skipped": 0
+      },
+      "fingerprint": "1a6ed8bf16689a87a3662e63279128bf031a5bf82d1c7d2ec86641dfc02a5c7a"
+    },
+    "fingerprint": "1a6ed8bf16689a87a3662e63279128bf031a5bf82d1c7d2ec86641dfc02a5c7a",
+    "decision": "act",
+    "reasons": [
+      "approval valid and every shortlisted posting re-checked live and unchanged"
+    ]
+  },
+  "change": {
+    "posting": "SYNTHETIC-2",
+    "field": "title",
+    "from": "Software Engineer II",
+    "to": "Software Engineer II (now: Account Executive)"
+  },
+  "after": {
+    "proposal": {
+      "proposal_id": "SYNTHETIC-changed-posting",
+      "label": "SYNTHETIC",
+      "run_id": "SYNTHETIC",
+      "built_at": "2026-12-12T09:36:03Z",
+      "scope": {
+        "boards": [
+          "analyticpartners",
+          "atlassp",
+          "hubspotjobs"
+        ],
+        "run_date": "2026-12-12"
+      },
+      "shortlist": [
+        {
+          "board": "hubspotjobs",
+          "id": "SYNTHETIC-1",
+          "title": "Software Engineer, Frontend",
+          "url": "https://example.invalid/jobs/1",
+          "verdict": "relevant"
+        },
+        {
+          "board": "hubspotjobs",
+          "id": "SYNTHETIC-2",
+          "title": "Software Engineer II (now: Account Executive)",
+          "url": "https://example.invalid/jobs/2",
+          "verdict": "relevant"
+        },
+        {
+          "board": "hubspotjobs",
+          "id": "SYNTHETIC-3",
+          "title": "Full Stack Engineer",
+          "url": "https://example.invalid/jobs/3",
+          "verdict": "relevant"
+        }
+      ],
+      "deferred": [],
+      "escalate": [],
+      "counts": {
+        "postings": 3,
+        "shortlist": 3,
+        "deferred": 0,
+        "escalate": 0,
+        "skipped": 0
+      },
+      "fingerprint": "a25f26e452daa706315c16e64b0893a1905cd7702a80be898239e47317a0c59b"
+    },
+    "fingerprint": "a25f26e452daa706315c16e64b0893a1905cd7702a80be898239e47317a0c59b",
+    "decision": "refuse",
+    "reasons": [
+      "fingerprint mismatch: approval covers 1a6ed8bf1668…, proposal is a25f26e452da…"
+    ]
+  }
+}

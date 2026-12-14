@@ -1,0 +1,23 @@
+{
+  "run_id": "20261212T093632Z",
+  "paused": false,
+  "redactions": {
+    "atlassp": {},
+    "hubspotjobs": {},
+    "analyticpartners": {
+      "email": 4
+    }
+  },
+  "proposal": {
+    "path": "state/proposals/20261212T093632Z.json",
+    "fingerprint": "d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97",
+    "counts": {
+      "postings": 77,
+      "shortlist": 1,
+      "deferred": 0,
+      "escalate": 0,
+      "skipped": 76
+    }
+  },
+  "note": "redaction counts only; the removed values are not stored anywhere"
+}

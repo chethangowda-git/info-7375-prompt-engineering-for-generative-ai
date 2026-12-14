@@ -1,0 +1,4 @@
+{"t": "2026-11-26T16:57:53.130+00:00", "dir": "in", "line": "{\"jsonrpc\": \"2.0\", \"id\": 61, \"method\": \"server/discover\"}"}
+{"t": "2026-11-26T16:57:53.144+00:00", "dir": "out", "line": "{\"jsonrpc\": \"2.0\", \"id\": 61, \"error\": {\"code\": -32601, \"message\": \"Method not found: server/discover\"}}"}
+{"t": "2026-11-26T16:57:53.144+00:00", "dir": "in", "line": "{\"jsonrpc\": \"2.0\", \"id\": 62, \"method\": \"ping\"}"}
+{"t": "2026-11-26T16:57:53.144+00:00", "dir": "out", "line": "{\"jsonrpc\": \"2.0\", \"id\": 62, \"result\": {}}"}

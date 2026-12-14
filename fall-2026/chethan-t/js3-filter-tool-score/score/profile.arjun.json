@@ -1,0 +1,5 @@
+{
+  "name": "Arjun Mehta (fictional persona)",
+  "authorization": "F-1 OPT, needs visa sponsorship",
+  "_note": "Read by scripts/score/role-scorer.mjs applyProfile(): this wording keeps the sponsorship weight at its inherited 0.35."
+}

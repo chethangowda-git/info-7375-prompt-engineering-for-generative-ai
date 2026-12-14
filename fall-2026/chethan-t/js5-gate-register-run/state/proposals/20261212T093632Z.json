@@ -1,0 +1,35 @@
+{
+  "proposal_id": "20261212T093632Z",
+  "label": "REAL",
+  "run_id": "20261212T093632Z",
+  "built_at": "2026-12-12T09:36:59Z",
+  "scope": {
+    "boards": [
+      "analyticpartners",
+      "atlassp",
+      "hubspotjobs"
+    ],
+    "run_date": "2026-12-12"
+  },
+  "shortlist": [
+    {
+      "board": "analyticpartners",
+      "id": "b2c6a04c-e8fe-4caf-ba40-0d4b3db809fb",
+      "title": "Sr. Software Engineer",
+      "url": "https://jobs.lever.co/analyticpartners/b2c6a04c-e8fe-4caf-ba40-0d4b3db809fb",
+      "verdict": "relevant",
+      "score": 0.1,
+      "score_label": "model judgment (claude -p fit, JS3 scorer B0)"
+    }
+  ],
+  "deferred": [],
+  "escalate": [],
+  "counts": {
+    "postings": 77,
+    "shortlist": 1,
+    "deferred": 0,
+    "escalate": 0,
+    "skipped": 76
+  },
+  "fingerprint": "d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97"
+}

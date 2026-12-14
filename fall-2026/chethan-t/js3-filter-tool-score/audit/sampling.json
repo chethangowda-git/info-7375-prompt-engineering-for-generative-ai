@@ -1,0 +1,54 @@
+{
+  "results_file": "results.json",
+  "results_sha256": "4f81d8fdfcc687a233e7425c45c7bb450c3e42dcdda5f4b7e456804ae52031c5",
+  "filter_version": "v1.1",
+  "filter_run_at": "2026-11-26T03:49:09+00:00",
+  "seed": 7375,
+  "random_rejects_requested": 30,
+  "kept_requested": 10,
+  "population": {
+    "rejected": 163,
+    "relevant": 0,
+    "closest_calls": 1
+  },
+  "rows": 31,
+  "groups": {
+    "random_rejects": [
+      "6887348",
+      "6879960",
+      "5985923",
+      "8316770",
+      "7973939",
+      "8038105",
+      "8118884",
+      "7120216",
+      "7292157",
+      "8354521",
+      "8378009",
+      "ef714c20-caca-40f4-8b54-b157759b434c",
+      "8161436",
+      "5983374",
+      "8040674",
+      "5986981",
+      "5986410",
+      "5986965",
+      "5990844",
+      "8153107",
+      "7741758",
+      "5983376",
+      "8038103",
+      "8038109",
+      "8256926",
+      "8355664",
+      "5986358",
+      "5990225",
+      "22cc250f-b646-44dd-984b-f49b77687024",
+      "5986119"
+    ],
+    "closest_calls": [
+      "006928a3-9a6d-49a3-be4f-46d77f0bb302"
+    ],
+    "random_kept": []
+  },
+  "method": "random.Random(seed).sample over rejects sorted by (board, id); then every reject with exactly one failed check; then random.Random(same rng).sample over relevant. Error rate uses the random_rejects group only."
+}

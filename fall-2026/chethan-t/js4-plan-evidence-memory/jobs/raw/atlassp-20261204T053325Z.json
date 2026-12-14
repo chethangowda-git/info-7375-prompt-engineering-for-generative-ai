@@ -1,0 +1,116 @@
+{
+  "board": "atlassp",
+  "url": "https://boards-api.greenhouse.io/v1/boards/atlassp/jobs?content=true",
+  "run_at": "2026-12-04T05:33:25Z",
+  "attempts": [
+    {
+      "fetched_at": "2026-12-04T05:33:25Z",
+      "status_code": 200,
+      "body": {
+        "jobs": [
+          {
+            "absolute_url": "https://job-boards.greenhouse.io/atlassp/jobs/5315225007",
+            "data_compliance": [
+              {
+                "type": "gdpr",
+                "requires_consent": false,
+                "requires_processing_consent": false,
+                "requires_retention_consent": false,
+                "retention_period": null,
+                "demographic_data_consent_applies": false
+              }
+            ],
+            "education": "education_optional",
+            "employment": "employment_optional",
+            "internal_job_id": 4717486007,
+            "location": {
+              "name": "New York, New York, United States"
+            },
+            "metadata": null,
+            "id": 5315225007,
+            "updated_at": "2026-12-03T09:01:59-05:00",
+            "requisition_id": "246",
+            "title": "Associate, Financial Reporting",
+            "company_name": "  ATLAS SP",
+            "first_published": "2026-12-02T22:36:16-05:00",
+            "language": "en",
+            "application_deadline": null,
+            "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About ATLAS SP Partners&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;ATLAS SP Partners is a global investment firm providing stable funding, financing, advisory and institutional products to market participants seeking innovative and bespoke structured credit and asset-backed solutions. Our experienced team works closely with clients to determine optimal approaches for capital optimization and goal achievement, leveraging a holistic suite of integrated capabilities – including asset and portfolio advisory, warehouse and acquisition financing, whole loan purchase and sale, and securitization and distribution. ATLAS is proud to build upon a legacy of client excellence, distinguished by certainty of execution, deep expertise, and comprehensive service across the asset management landscape.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Our Culture&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;ATLAS operates as “one team” where every individual makes an impact. We grow together, win together, and embrace change as a unified organization. Our commitment extends beyond advancing markets, and we strive to make a meaningful difference in our communities and for our clients. Our people are industry leaders, driven by a passion for client service, complex problem solving, and innovation. We foster professional and personal growth in a collaborative, inclusive environment, and are proud to build upon a legacy of excellence anchored in deep expertise and client service across the asset management landscape.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;div class=&quot;--bs-608 &quot;&gt;\n&lt;div class=&quot;-BL-642 &quot; data-automation-id=&quot;questionContent&quot;&gt;\n&lt;div id=&quot;QuestionId_ra83f7debff86469f8dc7579a344489f8&quot; class=&quot;-oP-654&quot;&gt;\n&lt;div class=&quot;-wt-655&quot; data-automation-id=&quot;questionTitle&quot;&gt;&lt;strong&gt;&lt;span class=&quot;text-format-content &quot;&gt;Position Overview&lt;/span&gt;&lt;/strong&gt;&lt;/div&gt;\n&lt;div class=&quot;-wt-655&quot; data-automation-id=&quot;questionTitle&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=&quot;-No-644 &quot;&gt;\n&lt;div class=&quot;-UX-665&quot;&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;We are seeking a motivated and detail-oriented Associate, Financial Reporting to support the preparation of consolidated financial statements, SEC filings, and other external reporting deliverables. The role will provide exposure to complex financial transactions, multi-entity consolidations, and the continued development of a robust financial reporting and internal control framework.&lt;br&gt;&lt;br&gt;Working closely with the VP, Financial Reporting, this role will collaborate with finance, accounting policy, legal, and external auditors to deliver accurate and timely financial reporting. The ideal candidate will bring a strong foundation in US GAAP, excellent analytical and communication skills, and a proactive approach to process improvements.&lt;/div&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;&lt;strong&gt;&lt;span class=&quot;text-format-content &quot;&gt;Primary Responsibilities&lt;/span&gt;&lt;/strong&gt;&lt;/div&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;div class=&quot;--bs-608 &quot;&gt;\n&lt;div class=&quot;-BL-642 &quot; data-automation-id=&quot;questionContent&quot;&gt;\n&lt;div class=&quot;-No-644 &quot;&gt;\n&lt;div class=&quot;-UX-665&quot;&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;SEC &amp;amp; Regulatory Reporting&lt;br&gt;• Assist in preparing quarterly and annual SEC filings, including Forms 10-Q and 10-K, and supporting financial disclosures.&lt;br&gt;• Prepare and maintain supporting schedules, disclosure checklists, financial statement tie-outs, and other reporting documentation.&lt;br&gt;• Support the execution and documentation of internal controls over financial reporting, including SOX-related activities.&lt;br&gt;• Coordinate with external auditors, including preparation of PBC schedules and timely resolution of audit requests.&lt;br&gt;• Monitor developments in US GAAP and SEC reporting requirements and assist in evaluating their impact on the company&#39;s financial statements.&lt;br&gt;&lt;br&gt;Financial Statement Preparation &amp;amp; Consolidation&lt;br&gt;• Prepare consolidated financial statements, related footnotes, and supporting schedules across multiple legal entities, subsidiaries, and investment vehicles. Assist with consolidation processes and intercompany eliminations.&lt;br&gt;• Perform reconciliations and analytical reviews to support the accuracy and completeness of balance sheet, income statement, cash flow, and equity reporting.&lt;br&gt;• Collaborate with Accounting Policy and other Finance teams to ensure complex transactions are appropriately reflected in financial statements and related disclosures.&lt;br&gt;• Drive process improvements, automation initiatives, and reporting efficiencies.&lt;/div&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;&lt;strong&gt;&lt;span class=&quot;text-format-content &quot;&gt;Qualification and Experience&lt;/span&gt;&lt;/strong&gt;&lt;/div&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;div class=&quot;-Il-699&quot;&gt;Required&lt;br&gt;• Bachelor’s degree in Accounting or Finance.&lt;br&gt;• 3–5 years of experience in public accounting and/or financial reporting, preferably within financial services, asset management, or a related industry.&lt;br&gt;• Strong analytical skills, attention to detail, and ability to manage multiple deliverables under tight deadlines.&lt;br&gt;• Excellent written and verbal communication skills.&lt;br&gt;• Collaborative, proactive, and solutions-oriented mindset.&lt;br&gt;• Ability to operate effectively in a fast-paced environment.&lt;br&gt;• Strong foundational knowledge of US GAAP and financial statement preparation and consolidation.&lt;br&gt;• Experience working with external auditors and internal controls/SOX environments.&lt;br&gt;• Financial reporting systems proficiency.&lt;br&gt;• Experience with financial statement consolidations, preferably involving complex legal entity structures.&lt;br&gt;&lt;br&gt;Preferred&lt;br&gt;• CPA strongly preferred.&lt;br&gt;• Experience within asset management, private credit, hedge funds, alternative investments, or financial services.&lt;br&gt;• SEC reporting experience, including preparation or audit of 10-Ks and 10-Qs.&lt;br&gt;• Fund reporting or investment vehicle reporting experience.&lt;br&gt;• Familiarity with Workiva, Oracle, or similar reporting platforms.&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Base Salary Range&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;$100,000 - $130,000&lt;/p&gt;\n&lt;p&gt;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif;&quot;&gt;The base salary range for this position is listed above. This position is also eligible for a discretionary annual bonus based on personal, team, and Firm performance. Compensation ranges are based on several factors including job function, level, and geographic location. Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed here.&lt;/span&gt;&lt;/p&gt;\n&lt;hr&gt;\n&lt;p style=&quot;color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; font-style: normal; font-weight: 400; letter-spacing: normal; text-align: start; word-spacing: 0px; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif;&quot;&gt;ATLAS SP is an equal opportunity employer. The firm and its affiliates do not discriminate in employment because of race, color, religion, gender, national origin, veteran status, disability, age, citizenship, marital or domestic/civil partnership status, sexual orientation, gender identity or expression or because of any other criteria prohibited under controlling federal, state or local law.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
+            "departments": [
+              {
+                "id": 4012442007,
+                "name": "Enterprise Solutions",
+                "child_ids": [],
+                "parent_id": null
+              }
+            ],
+            "offices": [
+              {
+                "id": 4011438007,
+                "name": "New York, New York",
+                "location": "New York, New York, United States",
+                "child_ids": [],
+                "parent_id": null
+              }
+            ],
+            "ai_disclaimer": null,
+            "include_ai_disclaimer": null,
+            "ai_opt_out_request_url": null
+          },
+          {
+            "absolute_url": "https://job-boards.greenhouse.io/atlassp/jobs/5303444007",
+            "data_compliance": [
+              {
+                "type": "gdpr",
+                "requires_consent": false,
+                "requires_processing_consent": false,
+                "requires_retention_consent": false,
+                "retention_period": null,
+                "demographic_data_consent_applies": false
+              }
+            ],
+            "education": "education_required",
+            "employment": "employment_optional",
+            "internal_job_id": 4711861007,
+            "location": {
+              "name": "New York, New York, United States"
+            },
+            "metadata": null,
+            "id": 5303444007,
+            "updated_at": "2026-11-30T09:04:25-05:00",
+            "requisition_id": "244",
+            "title": "Summer 2028 ASPire Origination Internship",
+            "company_name": "  ATLAS SP",
+            "first_published": "2026-11-30T08:51:05-05:00",
+            "language": "en",
+            "application_deadline": null,
+            "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About ATLAS SP Partners&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;ATLAS SP Partners is a global investment firm providing stable funding, financing, advisory and institutional products to market participants seeking innovative and bespoke structured credit and asset-backed solutions. Our experienced team works closely with clients to determine optimal approaches for capital optimization and goal achievement, leveraging a holistic suite of integrated capabilities – including asset and portfolio advisory, warehouse and acquisition financing, whole loan purchase and sale, and securitization and distribution. ATLAS is proud to build upon a legacy of client excellence, distinguished by certainty of execution, deep expertise, and comprehensive service across the asset management landscape.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Our Culture&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;ATLAS operates as “one team” where every individual makes an impact. We grow together, win together, and embrace change as a unified organization. Our commitment extends beyond advancing markets, and we strive to make a meaningful difference in our communities and for our clients. Our people are industry leaders, driven by a passion for client service, complex problem solving, and innovation. We foster professional and personal growth in a collaborative, inclusive environment, and are proud to build upon a legacy of excellence anchored in deep expertise and client service across the asset management landscape.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;&lt;u&gt;About the ASPire Internship&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The 10-week Summer 2028 ASPire Origination Internship offers hands-on experience supporting the identification and evaluation of structured credit and asset-backed finance opportunities. Interns work with the Origination team and colleagues across ATLAS SP to understand client objectives, assess market and asset information, and help develop financing solutions and client materials.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;u&gt;What You’ll Do&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Research prospective clients, sponsors, asset classes and market developments to help the team identify and understand potential financing and advisory opportunities.&lt;/li&gt;\n&lt;li&gt;Review and organize company, asset, portfolio and transaction information; summarize relevant facts, market context, client objectives and potential considerations for internal discussion.&lt;/li&gt;\n&lt;li&gt;Support the preparation of pitch materials, proposals, client presentations and meeting briefs, turning research and analysis into clear, well-organized takeaways.&lt;/li&gt;\n&lt;li&gt;Help evaluate possible transaction approaches across ATLAS SP’s capabilities, including warehouse and acquisition financing, whole-loan purchases and sales, and securitization and distribution.&lt;/li&gt;\n&lt;li&gt;Work with colleagues across the firm as opportunities progress, gaining exposure to pitching, structuring, negotiation, execution and closing while helping track follow-ups and deliverables.&lt;/li&gt;\n&lt;li&gt;Monitor relevant market activity and synthesize updates into concise insights for the team.&lt;/li&gt;\n&lt;li&gt;Manage multiple assignments and deadlines, ask thoughtful questions, and present findings to colleagues and senior leaders, including through internship capstone work.&lt;br&gt;&lt;br&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;u&gt;Program Experience&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;A 10-week, hands-on internship with a structured training curriculum and on-the-job learning from business leaders.&lt;/li&gt;\n&lt;li&gt;A robust mentor program gives direct access to senior-leader support before, during and after the summer program.&lt;/li&gt;\n&lt;li&gt;Opportunities to learn about all parts of ATLAS SP’s business and contribute to assignments alongside the Origination team.&lt;/li&gt;\n&lt;li&gt;Two capstone internship project presentations.&lt;/li&gt;\n&lt;li&gt;Community and team-building activities.&lt;/li&gt;\n&lt;li&gt;Access to learn from members of our Executive Committee, including our CEO.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;u&gt;What We’re Looking For&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Curiosity about finance, credit markets, structured credit or asset-backed finance, and an interest in understanding how businesses solve financing needs.&lt;/li&gt;\n&lt;li&gt;Strong research, analytical and problem-solving skills, including care in working with details and interpreting information.&lt;/li&gt;\n&lt;li&gt;Clear written and verbal communication, with the ability to organize findings and explain them to different audiences.&lt;/li&gt;\n&lt;li&gt;Good organization and follow-through; able to manage competing priorities in a fast-paced, changing environment.&lt;/li&gt;\n&lt;li&gt;A collaborative, proactive approach, sound judgment, and high standards for ethics and integrity.&lt;/li&gt;\n&lt;li&gt;Comfort working with spreadsheets and presentation materials; experience with Excel and PowerPoint is helpful.&lt;/li&gt;\n&lt;li&gt;Curiosity and comfort with AI and emerging tools, with the judgment to check outputs and use technology responsibly.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&lt;u&gt;Eligibility and Inclusion&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Currently enrolled in an accredited undergraduate program and on track to graduate in Winter 2028 or Spring 2029.&lt;/li&gt;\n&lt;li&gt;Available to work on site in New York for the full 10-week Summer 2028 program.&lt;/li&gt;\n&lt;li&gt;A focus in Finance, Economics, Business Management or a related field is helpful, but not required.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 10pt;&quot;&gt;&lt;strong&gt;&lt;span class=&quot;tvm-operation__underline&quot; style=&quot;margin: var(--artdeco-reset-base-margin-zero); padding: var(--artdeco-reset-base-padding-zero); border: var(--artdeco-reset-base-border-zero); vertical-align: var(--artdeco-reset-base-vertical-align-baseline);&quot;&gt;&lt;span style=&quot;margin: var(--artdeco-reset-base-margin-zero); padding: var(--artdeco-reset-base-padding-zero); border: var(--artdeco-reset-base-border-zero); vertical-align: var(--artdeco-reset-base-vertical-align-baseline);&quot;&gt;We are school agnostic and encourage students from all colleges and universities to apply. We consider candidates based on their skills, experiences, curiosity and potential—not the school they attend.&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p style=&quot;margin: var(--artdeco-reset-base-margin-zero); padding: var(--artdeco-reset-base-padding-zero); border: var(--artdeco-reset-base-border-zero); font-size: 14px; vertical-align: var(--artdeco-reset-base-vertical-align-baseline); font-weight: 400; line-height: var(--artdeco-reset-typography_getLineHeight); color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, &#39;Helvetica Neue&#39;, &#39;Fira Sans&#39;, Ubuntu, Oxygen, &#39;Oxygen Sans&#39;, Cantarell, &#39;Droid Sans&#39;, &#39;Apple Color Emoji&#39;, &#39;Segoe UI Emoji&#39;, &#39;Segoe UI Emoji&#39;, &#39;Segoe UI Symbol&#39;, &#39;Lucida Grande&#39;, Helvetica, Arial, sans-serif; font-style: normal; letter-spacing: normal; text-align: start; white-space: normal; word-spacing: 0px;&quot;&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 10pt;&quot;&gt;&lt;strong&gt;&lt;span class=&quot;tvm-operation__underline&quot; style=&quot;margin: var(--artdeco-reset-base-margin-zero); padding: var(--artdeco-reset-base-padding-zero); border: var(--artdeco-reset-base-border-zero); vertical-align: var(--artdeco-reset-base-vertical-align-baseline);&quot;&gt;Base Salary Range&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;border: var(--artdeco-reset-base-border-zero); font-size: 14px; vertical-align: var(--artdeco-reset-base-vertical-align-baseline); font-weight: 400; line-height: var(--artdeco-reset-typography_getLineHeight); color: rgba(0, 0, 0, 0.9); font-family: -apple-system, system-ui, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, &#39;Helvetica Neue&#39;, &#39;Fira Sans&#39;, Ubuntu, Oxygen, &#39;Oxygen Sans&#39;, Cantarell, &#39;Droid Sans&#39;, &#39;Apple Color Emoji&#39;, &#39;Segoe UI Emoji&#39;, &#39;Segoe UI Emoji&#39;, &#39;Segoe UI Symbol&#39;, &#39;Lucida Grande&#39;, Helvetica, Arial, sans-serif; font-style: normal; letter-spacing: normal; text-align: start; white-space: normal; word-spacing: 0px;&quot;&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 10pt;&quot;&gt;$100,000-110,000 (pro-rated based on duration of the summer internship program)&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif;&quot;&gt;The base salary range for this position is listed above. This position is also eligible for a discretionary annual bonus based on personal, team, and Firm performance. Compensation ranges are based on several factors including job function, level, and geographic location. Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed here.&lt;/span&gt;&lt;/p&gt;\n&lt;hr&gt;\n&lt;p style=&quot;color: rgb(34, 34, 34); font-family: Arial, Helvetica, sans-serif; font-size: small; font-style: normal; font-weight: 400; letter-spacing: normal; text-align: start; word-spacing: 0px; white-space: normal;&quot;&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif;&quot;&gt;ATLAS SP is an equal opportunity employer. The firm and its affiliates do not discriminate in employment because of race, color, religion, gender, national origin, veteran status, disability, age, citizenship, marital or domestic/civil partnership status, sexual orientation, gender identity or expression or because of any other criteria prohibited under controlling federal, state or local law.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
+            "departments": [
+              {
+                "id": 4012443007,
+                "name": "ASPire Interns & Analysts",
+                "child_ids": [],
+                "parent_id": null
+              }
+            ],
+            "offices": [
+              {
+                "id": 4011438007,
+                "name": "New York, New York",
+                "location": "New York, New York, United States",
+                "child_ids": [],
+                "parent_id": null
+              }
+            ],
+            "ai_disclaimer": null,
+            "include_ai_disclaimer": null,
+            "ai_opt_out_request_url": null
+          }
+        ],
+        "meta": {
+          "total": 2
+        }
+      }
+    }
+  ]
+}

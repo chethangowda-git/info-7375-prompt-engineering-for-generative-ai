@@ -1,0 +1,9 @@
+ran 2026-12-14T01:12:01Z: JS3 filter.py v1.4 on jobs/raw/analyticpartners-20261212T093632Z.json, posting b2c6a04c-e8fe-4caf-ba40-0d4b3db809fb
+title: 'Sr. Software Engineer'; verdict: relevant
+check 1: pass; matched ['software engineer']; note None
+check 2: pass; matched []; note None
+check 3: pass; matched []; note not a Senior/Lead title
+check 4: pass; matched ['United States', 'New York']; note None
+check 5: pass; matched []; note None
+check 6: pass; matched ['Python', 'RESTful']; note None
+stated years (min_years): 2

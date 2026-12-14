@@ -1,0 +1,47 @@
+{
+  "proposal_id": "SYNTHETIC-controlled-failure-20261212T093632Z",
+  "label": "SYNTHETIC",
+  "run_id": "20261212T093632Z",
+  "built_at": "2026-12-12T09:37:57Z",
+  "scope": {
+    "boards": [
+      "analyticpartners",
+      "atlassp",
+      "hubspotjobs"
+    ],
+    "run_date": "2026-12-12"
+  },
+  "shortlist": [
+    {
+      "board": "hubspotjobs",
+      "id": "5831802",
+      "title": "Sales Manager, Small Business",
+      "url": "https://www.hubspot.com/careers/jobs/5831802?gh_jid=5831802",
+      "verdict": "rejected"
+    },
+    {
+      "board": "analyticpartners",
+      "id": "006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "title": "Data Science Co-Op | January 2027",
+      "url": "https://jobs.lever.co/analyticpartners/006928a3-9a6d-49a3-be4f-46d77f0bb302",
+      "verdict": "rejected"
+    },
+    {
+      "board": "analyticpartners",
+      "id": "04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "title": "Senior Manager of Sales Development",
+      "url": "https://jobs.lever.co/analyticpartners/04ae2786-11bc-42bd-975c-b9d406e13d82",
+      "verdict": "rejected"
+    }
+  ],
+  "deferred": [],
+  "escalate": [],
+  "counts": {
+    "postings": 3,
+    "shortlist": 3,
+    "deferred": 0,
+    "escalate": 0,
+    "skipped": 0
+  },
+  "fingerprint": "48773033a8e7449ba9d8662b107913f0adb4596342a5a5f146d13c34102266ca"
+}

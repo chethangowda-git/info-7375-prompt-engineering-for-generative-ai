@@ -1,0 +1,442 @@
+[
+  {
+    "role_id": "22cc250f-b646-44dd-984b-f49b77687024",
+    "company": "analyticpartners",
+    "title": "Senior Manager of Sales Development",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+    "company": "analyticpartners",
+    "title": "Sr. Manager, Business Operations",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+    "company": "analyticpartners",
+    "title": "Support Business Analyst",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.05,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "d909aa3f-5900-4984-af53-4b1817da7052",
+    "company": "analyticpartners",
+    "title": "Insights & Thought Leadership Manager",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+    "company": "analyticpartners",
+    "title": "Marketing Science Analyst",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "5986119",
+    "company": "hubspotjobs",
+    "title": "Senior Account Executive, Mid-Market -France",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "5986419",
+    "company": "hubspotjobs",
+    "title": "Senior Account Executive - Central & East Europe",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "5986428",
+    "company": "hubspotjobs",
+    "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "5986964",
+    "company": "hubspotjobs",
+    "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "5986983",
+    "company": "hubspotjobs",
+    "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "5990858",
+    "company": "hubspotjobs",
+    "title": "Corporate Account Executive (Based in Colombia)",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "6649361",
+    "company": "hubspotjobs",
+    "title": "Senior Account Executive, Mid-Market -France",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8038109",
+    "company": "hubspotjobs",
+    "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8073610",
+    "company": "hubspotjobs",
+    "title": "Senior Manager, Customer Trust Enablement",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.02,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8112940",
+    "company": "hubspotjobs",
+    "title": "Principal Software Engineer",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.05,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8208410",
+    "company": "hubspotjobs",
+    "title": "Senior AI Engineer",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.3,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8223364",
+    "company": "hubspotjobs",
+    "title": "Graduate Opportunity: Sales & Business Development Representative ",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8243591",
+    "company": "hubspotjobs",
+    "title": "LATAM Sales Intern - January 2027",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8346343",
+    "company": "hubspotjobs",
+    "title": "Global Category Specialist",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.01,
+      "source": "model-judgment"
+    }
+  },
+  {
+    "role_id": "8385611",
+    "company": "hubspotjobs",
+    "title": "Senior Solution Architect",
+    "sponsorship": {
+      "p": 0.5,
+      "tier": "unknown",
+      "source": "record"
+    },
+    "liveness": {
+      "factor": 1.0,
+      "source": "record"
+    },
+    "timeline": {
+      "factor": 1.0,
+      "source": "your-input"
+    },
+    "fit": {
+      "p": 0.03,
+      "source": "model-judgment"
+    }
+  }
+]

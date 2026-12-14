@@ -1,0 +1,224 @@
+{
+  "run_id": "20261127T075858Z",
+  "label": "Day 1 (Nov 27, 2026)",
+  "started_at": "2026-11-27T07:58:58Z",
+  "finished_at": "2026-11-27T07:59:47Z",
+  "premortem_trigger": true,
+  "stopped": null,
+  "memory": {
+    "read_version": 0,
+    "final_version": 2,
+    "saves": {
+      "A": {
+        "version": 1,
+        "merged": false
+      },
+      "B": {
+        "version": 2,
+        "merged": true
+      }
+    },
+    "write_log_this_run": [
+      {
+        "at": "2026-11-27T07:58:58Z",
+        "writer": "run 20261127T075858Z",
+        "attempt": "create",
+        "expected": null,
+        "found": null,
+        "result": "accepted",
+        "version_after": 0
+      },
+      {
+        "at": "2026-11-27T07:59:46Z",
+        "writer": "run 20261127T075858Z watcher A",
+        "attempt": "save",
+        "expected": 0,
+        "found": 0,
+        "result": "accepted",
+        "version_after": 1
+      },
+      {
+        "at": "2026-11-27T07:59:46Z",
+        "writer": "run 20261127T075858Z watcher B",
+        "attempt": "save",
+        "expected": 0,
+        "found": 1,
+        "result": "rejected",
+        "version_after": 1
+      },
+      {
+        "at": "2026-11-27T07:59:46Z",
+        "writer": "run 20261127T075858Z watcher B",
+        "attempt": "save",
+        "expected": 1,
+        "found": 1,
+        "note": "merge after stale write",
+        "result": "accepted",
+        "version_after": 2
+      }
+    ]
+  },
+  "boards": {
+    "atlassp": {
+      "watcher": "A",
+      "platform": "greenhouse",
+      "list_url": "https://boards-api.greenhouse.io/v1/boards/atlassp/jobs?content=true",
+      "fetched_at": "2026-11-27T07:58:58Z",
+      "raw_file": "jobs/raw/atlassp-20261127T075858Z.json",
+      "status": "not_confirmed",
+      "reason": "HTTP 200 with no postings: not confirmed, not gone",
+      "count": 0,
+      "total": 0,
+      "problems": []
+    },
+    "hubspotjobs": {
+      "watcher": "A",
+      "platform": "greenhouse",
+      "list_url": "https://boards-api.greenhouse.io/v1/boards/hubspotjobs/jobs?content=true",
+      "fetched_at": "2026-11-27T07:58:58Z",
+      "raw_file": "jobs/raw/hubspotjobs-20261127T075858Z.json",
+      "status": "collected",
+      "reason": null,
+      "count": 141,
+      "total": 141,
+      "problems": []
+    },
+    "analyticpartners": {
+      "watcher": "B",
+      "platform": "lever",
+      "list_url": "https://api.lever.co/v0/postings/analyticpartners?mode=json",
+      "fetched_at": "2026-11-27T07:58:58Z",
+      "raw_file": "jobs/raw/analyticpartners-20261127T075858Z.json",
+      "status": "collected",
+      "reason": null,
+      "count": 22,
+      "total": null,
+      "problems": []
+    }
+  },
+  "budget": {
+    "network": "168/200",
+    "claude": "0/50",
+    "seconds": "49.0/600"
+  },
+  "edges": [
+    {
+      "edge": "1->2",
+      "condition": "memory parses and has an integer version N",
+      "result": "pass",
+      "detail": "version 0, 0 remembered postings"
+    },
+    {
+      "edge": "2->3",
+      "condition": "each board has a posting list (every posting with id, title, URL; ids unique) or a not-collected / not-confirmed marker",
+      "result": "pass",
+      "detail": {
+        "atlassp": "not_confirmed (0 postings, total 0)",
+        "hubspotjobs": "collected (141 postings, total 141)",
+        "analyticpartners": "collected (22 postings, total None)"
+      }
+    },
+    {
+      "edge": "3->4",
+      "condition": "set of (board, id) in == set out, no duplicates, every verdict in {relevant, rejected, cannot_tell} with its failed checks",
+      "result": "pass",
+      "detail": "in 163, out 163, unique out 163"
+    },
+    {
+      "edge": "4->5",
+      "condition": "every claim has a check result (pass / fail / cannot_tell) with a reason and a quote or HTTP status; the summary's numbers equal a recount of the trace file",
+      "result": "pass",
+      "detail": "815 claims, 815 checked, 0 malformed; summary recount: all equal"
+    },
+    {
+      "edge": "5->6",
+      "condition": "every accepted write had expected == found; final version == N + accepted writes; every remembered fact has board, URL and fetch time",
+      "result": "pass",
+      "detail": "N=0, accepted writes 2, final version 2, records missing provenance: 0"
+    },
+    {
+      "edge": "6->done",
+      "condition": "report numbers equal a recount of trace.jsonl; every dropped claim and failed check appears under Flagged",
+      "result": "pass",
+      "detail": "report counts equal the trace recount; all failed checks listed"
+    }
+  ],
+  "flags": [],
+  "watcher_errors": {},
+  "controls": [
+    {
+      "platform": "greenhouse",
+      "url": "https://boards-api.greenhouse.io/v1/boards/hubspotjobs/jobs/1",
+      "checked_at": "2026-11-27T07:59:46Z",
+      "expected": "gone",
+      "result": "gone",
+      "reason": "HTTP 404 for this posting id",
+      "http_status": 404,
+      "outcome": "as expected"
+    },
+    {
+      "platform": "lever",
+      "url": "https://api.lever.co/v0/postings/analyticpartners/00000000-0000-0000-0000-000000000000",
+      "checked_at": "2026-11-27T07:59:46Z",
+      "expected": "gone",
+      "result": "gone",
+      "reason": "HTTP 404 for this posting id",
+      "http_status": 404,
+      "outcome": "as expected"
+    }
+  ],
+  "summary_check": [
+    {
+      "field": "postings",
+      "claimed": 163,
+      "recount": 163,
+      "result": "pass"
+    },
+    {
+      "field": "relevant",
+      "claimed": 0,
+      "recount": 0,
+      "result": "pass"
+    },
+    {
+      "field": "rejected",
+      "claimed": 163,
+      "recount": 163,
+      "result": "pass"
+    },
+    {
+      "field": "cannot_tell",
+      "claimed": 0,
+      "recount": 0,
+      "result": "pass"
+    },
+    {
+      "field": "new",
+      "claimed": 163,
+      "recount": 163,
+      "result": "pass"
+    },
+    {
+      "field": "by_board",
+      "claimed": {
+        "analyticpartners": 22,
+        "hubspotjobs": 141
+      },
+      "recount": {
+        "analyticpartners": 22,
+        "hubspotjobs": 141
+      },
+      "result": "pass"
+    }
+  ],
+  "js3": {
+    "filter_py": "js3-filter-tool-score/filter.py",
+    "filter_sha256": "b4b3d9da76743af2515f705f2bf62d2427abfc3e03e3a1e2da98a5dedff0ba4c",
+    "filter_version": "v1.4",
+    "score_py": "js3-filter-tool-score/score/score.py",
+    "score_sha256": "a25e018ae5118e8431b4a8938f9c368f1b840e9c137a4a095b0d7027d979a619"
+  },
+  "tool_versions": {
+    "python": "3.13.9"
+  }
+}

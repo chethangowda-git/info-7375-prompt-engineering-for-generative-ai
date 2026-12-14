@@ -1,0 +1,1722 @@
+[
+  {
+    "doc": "packet/01-brief.md",
+    "text": "FILTER.md",
+    "link": "../../js3-filter-tool-score/FILTER.md",
+    "target": "../js3-filter-tool-score/FILTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Persona: Arjun Mehta",
+      "Version: v1.4",
+      "Senior\" or \"Lead\""
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "JS2 GATE.md",
+    "link": "../../js2-loop-tools-diff/GATE.md",
+    "target": "../js2-loop-tools-diff/GATE.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Boards",
+      "| HubSpot | Greenhouse |",
+      "| Analytic Partners | Lever |"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "APPROVAL.md",
+    "link": "../APPROVAL.md",
+    "target": "APPROVAL.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Version: v1 (written before the gate is built)",
+      "## 3. Fingerprint",
+      "## 6. Attention budget"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "REGISTER.md",
+    "link": "../REGISTER.md",
+    "target": "REGISTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Data",
+      "## Never",
+      "## Deferral case",
+      "`PAUSE` file"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "JS1 CONTRACT.md",
+    "link": "https://github.com/chethangowda-git/info-7375-prompt-engineering-for-generative-ai/blob/js1-chethan-g/fall-2026/chethan-t/js1-contract-and-watch/CONTRACT.md",
+    "target": "https://github.com/chethangowda-git/info-7375-prompt-engineering-for-generative-ai/blob/js1-chethan-g/fall-2026/chethan-t/js1-contract-and-watch/CONTRACT.md",
+    "opened": "git show origin/js1-chethan-g:fall-2026/chethan-t/js1-contract-and-watch/CONTRACT.md (local clone)",
+    "phrases": [
+      "Written: 2026-10-31, before any code was written or run.",
+      "klaviyo",
+      "Arjun Mehta"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "JS2 PERMISSIONS.md",
+    "link": "../../js2-loop-tools-diff/PERMISSIONS.md",
+    "target": "../js2-loop-tools-diff/PERMISSIONS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "boards-api.greenhouse.io",
+      "api.lever.co",
+      "write only to state and jobs"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "JS3 FILTER.md",
+    "link": "../../js3-filter-tool-score/FILTER.md",
+    "target": "../js3-filter-tool-score/FILTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Persona: Arjun Mehta",
+      "Version: v1.4",
+      "Senior\" or \"Lead\""
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "JS4 README.md",
+    "link": "../../js4-plan-evidence-memory/README.md",
+    "target": "../js4-plan-evidence-memory/README.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Language and toolchain",
+      "remembers job postings",
+      "**0 postings were relevant on either day.**"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "APPROVAL.md",
+    "link": "../APPROVAL.md",
+    "target": "APPROVAL.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Version: v1 (written before the gate is built)",
+      "## 3. Fingerprint",
+      "## 6. Attention budget"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "REGISTER.md",
+    "link": "../REGISTER.md",
+    "target": "REGISTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Data",
+      "## Never",
+      "## Deferral case",
+      "`PAUSE` file"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "the assignment",
+    "link": "../ASSIGNMENT.md",
+    "target": "ASSIGNMENT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "What this assignment is",
+      "Job-Search Agent 5"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "2 Data boundary",
+    "link": "02-data-boundary.md",
+    "target": "packet/02-data-boundary.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 2. Data boundary"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "3 Action-surface map",
+    "link": "03-action-surface-map.md",
+    "target": "packet/03-action-surface-map.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 3. Action-surface map"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "4 Plan",
+    "link": "04-plan.md",
+    "target": "packet/04-plan.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 4. Plan"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "5 Gates",
+    "link": "05-gates.md",
+    "target": "packet/05-gates.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 5. Gates"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "6 Premortem",
+    "link": "06-premortem.md",
+    "target": "packet/06-premortem.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 6. Premortem"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "7 Evidence",
+    "link": "07-evidence.md",
+    "target": "packet/07-evidence.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 7. Evidence"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "8 Artifact",
+    "link": "08-artifact.md",
+    "target": "packet/08-artifact.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 8. Artifact"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "9 Audit note",
+    "link": "09-audit-note.md",
+    "target": "packet/09-audit-note.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 9. Audit note"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "10 Transfer reflection",
+    "link": "10-transfer-reflection.md",
+    "target": "packet/10-transfer-reflection.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 10. Decision and transfer reflection"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "README.md",
+    "link": "../README.md",
+    "target": "README.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# Job-Search Agent 5: gate, register, run",
+      "## Exact commands",
+      "## What ran"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "SOURCES.md",
+    "link": "../SOURCES.md",
+    "target": "SOURCES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# SOURCES: Job-Search Agent 5",
+      "## What Claude contributed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/01-brief.md",
+    "text": "SIGNOFF.md",
+    "link": "../SIGNOFF.md",
+    "target": "SIGNOFF.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Sign-off — Job-Search Agent 5",
+      "Cleared by:",
+      "Not checked:",
+      "Signed or withheld:"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/02-data-boundary.md",
+    "text": "REGISTER.md",
+    "link": "../REGISTER.md",
+    "target": "REGISTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Data",
+      "## Never",
+      "## Deferral case",
+      "`PAUSE` file"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/02-data-boundary.md",
+    "text": "JS2 PERMISSIONS.md",
+    "link": "../../js2-loop-tools-diff/PERMISSIONS.md",
+    "target": "../js2-loop-tools-diff/PERMISSIONS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "boards-api.greenhouse.io",
+      "api.lever.co",
+      "write only to state and jobs"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/02-data-boundary.md",
+    "text": "gate/redact.py",
+    "link": "../gate/redact.py",
+    "target": "gate/redact.py",
+    "opened": "file on disk",
+    "phrases": [
+      "Known limit",
+      "def redact("
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/02-data-boundary.md",
+    "text": "gate/run.py",
+    "link": "../gate/run.py",
+    "target": "gate/run.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def fetch_watcher",
+      "redact.redact(attempt[\"body\"])"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/02-data-boundary.md",
+    "text": "gate.json",
+    "link": "../runs/20261212T093632Z/gate.json",
+    "target": "runs/20261212T093632Z/gate.json",
+    "opened": "file on disk",
+    "phrases": [
+      "\"email\": 4"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/02-data-boundary.md",
+    "text": "gate/pause.py",
+    "link": "../gate/pause.py",
+    "target": "gate/pause.py",
+    "opened": "file on disk",
+    "phrases": [
+      "PAUSE_NAME = \"PAUSE\""
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/02-data-boundary.md",
+    "text": "gate/redact.py",
+    "link": "../gate/redact.py",
+    "target": "gate/redact.py",
+    "opened": "file on disk",
+    "phrases": [
+      "Known limit",
+      "def redact("
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/03-action-surface-map.md",
+    "text": "JS2 PERMISSIONS.md",
+    "link": "../../js2-loop-tools-diff/PERMISSIONS.md",
+    "target": "../js2-loop-tools-diff/PERMISSIONS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "boards-api.greenhouse.io",
+      "api.lever.co",
+      "write only to state and jobs"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/03-action-surface-map.md",
+    "text": "JS4 PLAN.md §5",
+    "link": "../../js4-plan-evidence-memory/PLAN.md#5-budgets-per-run",
+    "target": "../js4-plan-evidence-memory/PLAN.md",
+    "opened": "file on disk",
+    "phrases": [
+      "at most 200 requests",
+      "Only I change these",
+      "Stale write"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/03-action-surface-map.md",
+    "text": "REGISTER.md",
+    "link": "../REGISTER.md",
+    "target": "REGISTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Data",
+      "## Never",
+      "## Deferral case",
+      "`PAUSE` file"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/03-action-surface-map.md",
+    "text": "gate/approve.py",
+    "link": "../gate/approve.py",
+    "target": "gate/approve.py",
+    "opened": "file on disk",
+    "phrases": [
+      "NOT RECORDED"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/03-action-surface-map.md",
+    "text": "gate/check.py",
+    "link": "../gate/check.py",
+    "target": "gate/check.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def live_recheck",
+      "state/approved/"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/03-action-surface-map.md",
+    "text": "REGISTER.md",
+    "link": "../REGISTER.md",
+    "target": "REGISTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Data",
+      "## Never",
+      "## Deferral case",
+      "`PAUSE` file"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/03-action-surface-map.md",
+    "text": "JS2 PERMISSIONS.md",
+    "link": "../../js2-loop-tools-diff/PERMISSIONS.md",
+    "target": "../js2-loop-tools-diff/PERMISSIONS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "boards-api.greenhouse.io",
+      "api.lever.co",
+      "write only to state and jobs"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/04-plan.md",
+    "text": "JS4 PLAN.md §1",
+    "link": "../../js4-plan-evidence-memory/PLAN.md#1-steps",
+    "target": "../js4-plan-evidence-memory/PLAN.md",
+    "opened": "file on disk",
+    "phrases": [
+      "at most 200 requests",
+      "Only I change these",
+      "Stale write"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/04-plan.md",
+    "text": "JS4 PLAN.md §4",
+    "link": "../../js4-plan-evidence-memory/PLAN.md#4-stop-conditions-and-refusals",
+    "target": "../js4-plan-evidence-memory/PLAN.md",
+    "opened": "file on disk",
+    "phrases": [
+      "at most 200 requests",
+      "Only I change these",
+      "Stale write"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/04-plan.md",
+    "text": "JS4 PLAN.md §5",
+    "link": "../../js4-plan-evidence-memory/PLAN.md#5-budgets-per-run",
+    "target": "../js4-plan-evidence-memory/PLAN.md",
+    "opened": "file on disk",
+    "phrases": [
+      "at most 200 requests",
+      "Only I change these",
+      "Stale write"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/04-plan.md",
+    "text": "gate/run.py",
+    "link": "../gate/run.py",
+    "target": "gate/run.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def fetch_watcher",
+      "redact.redact(attempt[\"body\"])"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/04-plan.md",
+    "text": "JS5_PROMPT.md",
+    "link": "../JS5_PROMPT.md",
+    "target": "JS5_PROMPT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "PHASE 1. Build on my JS4 agent"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/04-plan.md",
+    "text": "FRICTIONAL.md",
+    "link": "../FRICTIONAL.md",
+    "target": "FRICTIONAL.md",
+    "opened": "file on disk",
+    "phrases": [
+      "executed through Claude Code rather than my own terminal",
+      "The assignment text arrived last",
+      "I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "APPROVAL.md",
+    "link": "../APPROVAL.md",
+    "target": "APPROVAL.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Version: v1 (written before the gate is built)",
+      "## 3. Fingerprint",
+      "## 6. Attention budget"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "gate/core.py",
+    "link": "../gate/core.py",
+    "target": "gate/core.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def approval_problems",
+      "def decide",
+      "ATTENTION = 10"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "approval",
+    "link": "../state/approvals/20261212T093632Z.jsonl",
+    "target": "state/approvals/20261212T093632Z.jsonl",
+    "opened": "file on disk",
+    "phrases": [
+      "\"decision\": \"refuse\"",
+      "Stack mismatch"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "decision",
+    "link": "../state/decisions/20261212T093632Z.jsonl",
+    "target": "state/decisions/20261212T093632Z.jsonl",
+    "opened": "file on disk",
+    "phrases": [
+      "\"decision\": \"refuse\""
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "approval",
+    "link": "../state/approvals/SYNTHETIC-recovery-20261212T093632Z.jsonl",
+    "target": "state/approvals/SYNTHETIC-recovery-20261212T093632Z.jsonl",
+    "opened": "file on disk",
+    "phrases": [
+      "\"decision\": \"approve\"",
+      "\"simulated\": false"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "decision",
+    "link": "../state/decisions/SYNTHETIC-recovery-20261212T093632Z.jsonl",
+    "target": "state/decisions/SYNTHETIC-recovery-20261212T093632Z.jsonl",
+    "opened": "file on disk",
+    "phrases": [
+      "\"decision\": \"act\""
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "approval",
+    "link": "../state/approvals/SYNTHETIC-controlled-failure-20261212T093632Z.jsonl",
+    "target": "state/approvals/SYNTHETIC-controlled-failure-20261212T093632Z.jsonl",
+    "opened": "file on disk",
+    "phrases": [
+      "\"simulated\": true",
+      "SIMULATED"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "result",
+    "link": "../controlled-failure/RESULT.md",
+    "target": "controlled-failure/RESULT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "The gate's decision: **refuse**",
+      "| 404 |"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "result",
+    "link": "../demos/changed-posting/RESULT.md",
+    "target": "demos/changed-posting/RESULT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Before the change: **act**",
+      "After changing one title: **refuse**"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "FRICTIONAL.md",
+    "link": "../FRICTIONAL.md",
+    "target": "FRICTIONAL.md",
+    "opened": "file on disk",
+    "phrases": [
+      "executed through Claude Code rather than my own terminal",
+      "The assignment text arrived last",
+      "I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "REGISTER.md",
+    "link": "../REGISTER.md",
+    "target": "REGISTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Data",
+      "## Never",
+      "## Deferral case",
+      "`PAUSE` file"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "JS2 GATE.md",
+    "link": "../../js2-loop-tools-diff/GATE.md",
+    "target": "../js2-loop-tools-diff/GATE.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Boards",
+      "| HubSpot | Greenhouse |",
+      "| Analytic Partners | Lever |"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "JS3 SIGNOFF.md",
+    "link": "../../js3-filter-tool-score/SIGNOFF.md",
+    "target": "../js3-filter-tool-score/SIGNOFF.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Signed or withheld:** Chethan Gowda"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/05-gates.md",
+    "text": "JS4 SIGNOFF.md",
+    "link": "../../js4-plan-evidence-memory/SIGNOFF.md",
+    "target": "../js4-plan-evidence-memory/SIGNOFF.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Signed: Chethan Gowda GT, Dec 6 2026",
+      "By hand (Dec 6, browser)",
+      "All 4 showed the job as gone",
+      "The live one closed after the Dec 4 run",
+      "both come from the same vendor's API"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/06-premortem.md",
+    "text": "JS4 PREMORTEM.md",
+    "link": "../../js4-plan-evidence-memory/evidence/premortem/PREMORTEM.md",
+    "target": "../js4-plan-evidence-memory/evidence/premortem/PREMORTEM.md",
+    "opened": "file on disk",
+    "phrases": [
+      "lost update",
+      "d90eb17"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/06-premortem.md",
+    "text": "PREDICTION.md",
+    "link": "../controlled-failure/PREDICTION.md",
+    "target": "controlled-failure/PREDICTION.md",
+    "opened": "file on disk",
+    "phrases": [
+      "HubSpot 5831802",
+      "should refuse it before acting"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/06-premortem.md",
+    "text": "RESULT.md",
+    "link": "../controlled-failure/RESULT.md",
+    "target": "controlled-failure/RESULT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "The gate's decision: **refuse**",
+      "| 404 |"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/06-premortem.md",
+    "text": "EVALUATION.md",
+    "link": "../evaluation/EVALUATION.md",
+    "target": "evaluation/EVALUATION.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Skip rate: 7/7",
+      "SYNTHETIC-6-from-5990250"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/06-premortem.md",
+    "text": "FILTER_NOTES.md",
+    "link": "../FILTER_NOTES.md",
+    "target": "FILTER_NOTES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "OPEN 1: check 3",
+      "OPEN 2: evaluation item 6"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/06-premortem.md",
+    "text": "FILTER_NOTES.md",
+    "link": "../FILTER_NOTES.md",
+    "target": "FILTER_NOTES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "OPEN 1: check 3",
+      "OPEN 2: evaluation item 6"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/06-premortem.md",
+    "text": "the run's proposal",
+    "link": "../runs/20261212T093632Z/proposal.md",
+    "target": "runs/20261212T093632Z/proposal.md",
+    "opened": "file on disk",
+    "phrases": [
+      "| Sr. Software Engineer | relevant | 0.1 |",
+      "Scores are a model judgment",
+      "b2c6a04c",
+      "d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "evidence/CLAIMS.md",
+    "link": "../evidence/CLAIMS.md",
+    "target": "evidence/CLAIMS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "25 claims are supported",
+      "| R8 |",
+      "Orphan claim removed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "evaluation/EVALUATION.md",
+    "link": "../evaluation/EVALUATION.md",
+    "target": "evaluation/EVALUATION.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Skip rate: 7/7",
+      "SYNTHETIC-6-from-5990250"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "runs/20261212T093632Z/report.md",
+    "link": "../runs/20261212T093632Z/report.md",
+    "target": "runs/20261212T093632Z/report.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# Run report"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "runs/20261212T093632Z/proposal.md",
+    "link": "../runs/20261212T093632Z/proposal.md",
+    "target": "runs/20261212T093632Z/proposal.md",
+    "opened": "file on disk",
+    "phrases": [
+      "| Sr. Software Engineer | relevant | 0.1 |",
+      "Scores are a model judgment",
+      "b2c6a04c",
+      "d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "controlled-failure/RESULT.md",
+    "link": "../controlled-failure/RESULT.md",
+    "target": "controlled-failure/RESULT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "The gate's decision: **refuse**",
+      "| 404 |"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "demos/changed-posting/RESULT.md",
+    "link": "../demos/changed-posting/RESULT.md",
+    "target": "demos/changed-posting/RESULT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Before the change: **act**",
+      "After changing one title: **refuse**"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "evidence/tests-20261214T010612Z.txt",
+    "link": "../evidence/tests-20261214T010612Z.txt",
+    "target": "evidence/tests-20261214T010612Z.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "130 passed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "evidence/tests-20261214T014847Z.txt",
+    "link": "../evidence/tests-20261214T014847Z.txt",
+    "target": "evidence/tests-20261214T014847Z.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "132 passed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "controlled-failure/REPLAY-after-fix.json",
+    "link": "../controlled-failure/REPLAY-after-fix.json",
+    "target": "controlled-failure/REPLAY-after-fix.json",
+    "opened": "file on disk",
+    "phrases": [
+      "\"replay_decision\": \"refuse\"",
+      "REPLAY"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "logs/runs/fall-2026-chethangowda-git-1.md",
+    "link": "../../../../logs/runs/fall-2026-chethangowda-git-1.md",
+    "target": "../../../logs/runs/fall-2026-chethangowda-git-1.md",
+    "opened": "file on disk",
+    "phrases": [
+      "INFO 7375 JS5 gate"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/07-evidence.md",
+    "text": "JS4 MATRIX.md",
+    "link": "../../js4-plan-evidence-memory/evidence/MATRIX.md",
+    "target": "../js4-plan-evidence-memory/evidence/MATRIX.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Location / remote",
+      "Work authorization / sponsorship"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "CLAIMS.md",
+    "link": "../evidence/CLAIMS.md",
+    "target": "evidence/CLAIMS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "25 claims are supported",
+      "| R8 |",
+      "Orphan claim removed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "gate/core.py",
+    "link": "../gate/core.py",
+    "target": "gate/core.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def approval_problems",
+      "def decide",
+      "ATTENTION = 10"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "gate/redact.py",
+    "link": "../gate/redact.py",
+    "target": "gate/redact.py",
+    "opened": "file on disk",
+    "phrases": [
+      "Known limit",
+      "def redact("
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "gate/run.py",
+    "link": "../gate/run.py",
+    "target": "gate/run.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def fetch_watcher",
+      "redact.redact(attempt[\"body\"])"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "gate/check.py",
+    "link": "../gate/check.py",
+    "target": "gate/check.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def live_recheck",
+      "state/approved/"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "gate/approve.py",
+    "link": "../gate/approve.py",
+    "target": "gate/approve.py",
+    "opened": "file on disk",
+    "phrases": [
+      "NOT RECORDED"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "gate/evaluate.py",
+    "link": "../gate/evaluate.py",
+    "target": "gate/evaluate.py",
+    "opened": "file on disk",
+    "phrases": [
+      "ITEMS = ["
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "gate/demos.py",
+    "link": "../gate/demos.py",
+    "target": "gate/demos.py",
+    "opened": "file on disk",
+    "phrases": [
+      "def controlled_failure",
+      "def changed_posting"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "JS3 FILTER.md",
+    "link": "../../js3-filter-tool-score/FILTER.md",
+    "target": "../js3-filter-tool-score/FILTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Persona: Arjun Mehta",
+      "Version: v1.4",
+      "Senior\" or \"Lead\""
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "JS4 README.md",
+    "link": "../../js4-plan-evidence-memory/README.md",
+    "target": "../js4-plan-evidence-memory/README.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Language and toolchain",
+      "remembers job postings",
+      "**0 postings were relevant on either day.**"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "README.md",
+    "link": "../README.md",
+    "target": "README.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# Job-Search Agent 5: gate, register, run",
+      "## Exact commands",
+      "## What ran"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "SOURCES.md",
+    "link": "../SOURCES.md",
+    "target": "SOURCES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# SOURCES: Job-Search Agent 5",
+      "## What Claude contributed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/08-artifact.md",
+    "text": "SIGNOFF.md",
+    "link": "../SIGNOFF.md",
+    "target": "SIGNOFF.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Sign-off — Job-Search Agent 5",
+      "Cleared by:",
+      "Not checked:",
+      "Signed or withheld:"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "list with sha256",
+    "link": "../review/REVIEW_INPUTS.txt",
+    "target": "review/REVIEW_INPUTS.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "52 files, nothing else",
+      "09-audit-note.md is the stub from commit 665dcdb"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "REVIEW_PROMPT.txt",
+    "link": "../review/REVIEW_PROMPT.txt",
+    "target": "review/REVIEW_PROMPT.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "You have not seen it before."
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "REVIEW_RAW.md",
+    "link": "../review/REVIEW_RAW.md",
+    "target": "review/REVIEW_RAW.md",
+    "opened": "file on disk",
+    "phrases": [
+      "I found 17 problems",
+      "the write-policy mismatch"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "the findings table in REVIEW.md",
+    "link": "../review/REVIEW.md#findings",
+    "target": "review/REVIEW.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Findings",
+      "Chethan's verdict (genuine / false positive)",
+      "| False positive |",
+      "## Chethan's predictions: found or missed",
+      "**Missed as a finding.**",
+      "| 1 | Chethan's one real approval cleared two filter-rejected postings"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "CHECKS.txt",
+    "link": "../review/CHECKS.txt",
+    "target": "review/CHECKS.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "read-only checks of the review's findings"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "REVIEW.md",
+    "link": "../review/REVIEW.md#findings",
+    "target": "review/REVIEW.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Findings",
+      "Chethan's verdict (genuine / false positive)",
+      "| False positive |",
+      "## Chethan's predictions: found or missed",
+      "**Missed as a finding.**",
+      "| 1 | Chethan's one real approval cleared two filter-rejected postings"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "README.md",
+    "link": "../README.md",
+    "target": "README.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# Job-Search Agent 5: gate, register, run",
+      "## Exact commands",
+      "## What ran"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "SOURCES.md",
+    "link": "../SOURCES.md",
+    "target": "SOURCES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# SOURCES: Job-Search Agent 5",
+      "## What Claude contributed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "SIGNOFF.md",
+    "link": "../SIGNOFF.md",
+    "target": "SIGNOFF.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Sign-off — Job-Search Agent 5",
+      "Cleared by:",
+      "Not checked:",
+      "Signed or withheld:"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "REVIEW.md",
+    "link": "../review/REVIEW.md#chethans-predictions-found-or-missed",
+    "target": "review/REVIEW.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Findings",
+      "Chethan's verdict (genuine / false positive)",
+      "| False positive |",
+      "## Chethan's predictions: found or missed",
+      "**Missed as a finding.**",
+      "| 1 | Chethan's one real approval cleared two filter-rejected postings"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "The packet brief",
+    "link": "01-brief.md",
+    "target": "packet/01-brief.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 1. Brief"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "the claim graph",
+    "link": "../evidence/CLAIMS.md",
+    "target": "evidence/CLAIMS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "25 claims are supported",
+      "| R8 |",
+      "Orphan claim removed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "FRICTIONAL.md",
+    "link": "../FRICTIONAL.md",
+    "target": "FRICTIONAL.md",
+    "opened": "file on disk",
+    "phrases": [
+      "executed through Claude Code rather than my own terminal",
+      "The assignment text arrived last",
+      "I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/09-audit-note.md",
+    "text": "FILTER_NOTES.md",
+    "link": "../FILTER_NOTES.md",
+    "target": "FILTER_NOTES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "OPEN 1: check 3",
+      "OPEN 2: evaluation item 6"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "JS3 README",
+    "link": "../../js3-filter-tool-score/README.md",
+    "target": "../js3-filter-tool-score/README.md",
+    "opened": "file on disk",
+    "phrases": [
+      "of 163 postings collected on 26 November 2026, the filter kept 0"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "JS4 README",
+    "link": "../../js4-plan-evidence-memory/README.md",
+    "target": "../js4-plan-evidence-memory/README.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Language and toolchain",
+      "remembers job postings",
+      "**0 postings were relevant on either day.**"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "the proposal",
+    "link": "../runs/20261212T093632Z/proposal.md",
+    "target": "runs/20261212T093632Z/proposal.md",
+    "opened": "file on disk",
+    "phrases": [
+      "| Sr. Software Engineer | relevant | 0.1 |",
+      "Scores are a model judgment",
+      "b2c6a04c",
+      "d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "my refusal",
+    "link": "../state/approvals/20261212T093632Z.jsonl",
+    "target": "state/approvals/20261212T093632Z.jsonl",
+    "opened": "file on disk",
+    "phrases": [
+      "\"decision\": \"refuse\"",
+      "Stack mismatch"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "JS4 sign-off",
+    "link": "../../js4-plan-evidence-memory/SIGNOFF.md",
+    "target": "../js4-plan-evidence-memory/SIGNOFF.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Signed: Chethan Gowda GT, Dec 6 2026",
+      "By hand (Dec 6, browser)",
+      "All 4 showed the job as gone",
+      "The live one closed after the Dec 4 run",
+      "both come from the same vendor's API"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "finding 1",
+    "link": "../review/REVIEW.md#findings",
+    "target": "review/REVIEW.md",
+    "opened": "file on disk",
+    "phrases": [
+      "## Findings",
+      "Chethan's verdict (genuine / false positive)",
+      "| False positive |",
+      "## Chethan's predictions: found or missed",
+      "**Missed as a finding.**",
+      "| 1 | Chethan's one real approval cleared two filter-rejected postings"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "FRICTIONAL",
+    "link": "../FRICTIONAL.md",
+    "target": "FRICTIONAL.md",
+    "opened": "file on disk",
+    "phrases": [
+      "executed through Claude Code rather than my own terminal",
+      "The assignment text arrived last",
+      "I approved the recovery shortlist knowing both postings were rejected, and the gate acted on it"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "a replay",
+    "link": "../controlled-failure/REPLAY-after-fix.json",
+    "target": "controlled-failure/REPLAY-after-fix.json",
+    "opened": "file on disk",
+    "phrases": [
+      "\"replay_decision\": \"refuse\"",
+      "REPLAY"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "EVALUATION.md",
+    "link": "../evaluation/EVALUATION.md",
+    "target": "evaluation/EVALUATION.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Skip rate: 7/7",
+      "SYNTHETIC-6-from-5990250"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "FILTER_NOTES.md",
+    "link": "../FILTER_NOTES.md",
+    "target": "FILTER_NOTES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "OPEN 1: check 3",
+      "OPEN 2: evaluation item 6"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "the liveness re-checks in the gate",
+    "link": "05-gates.md",
+    "target": "packet/05-gates.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 5. Gates"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "the claim graph",
+    "link": "../evidence/CLAIMS.md",
+    "target": "evidence/CLAIMS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "25 claims are supported",
+      "| R8 |",
+      "Orphan claim removed"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "the link check",
+    "link": "LINKS.md",
+    "target": "packet/LINKS.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# Packet link check",
+      "## All links"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "the proposal",
+    "link": "../runs/20261212T093632Z/proposal.md",
+    "target": "runs/20261212T093632Z/proposal.md",
+    "opened": "file on disk",
+    "phrases": [
+      "| Sr. Software Engineer | relevant | 0.1 |",
+      "Scores are a model judgment",
+      "b2c6a04c",
+      "d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "JS4 sign-off",
+    "link": "../../js4-plan-evidence-memory/SIGNOFF.md",
+    "target": "../js4-plan-evidence-memory/SIGNOFF.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Signed: Chethan Gowda GT, Dec 6 2026",
+      "By hand (Dec 6, browser)",
+      "All 4 showed the job as gone",
+      "The live one closed after the Dec 4 run",
+      "both come from the same vendor's API"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "EVALUATION.md",
+    "link": "../evaluation/EVALUATION.md",
+    "target": "evaluation/EVALUATION.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Skip rate: 7/7",
+      "SYNTHETIC-6-from-5990250"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "gates",
+    "link": "05-gates.md",
+    "target": "packet/05-gates.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 5. Gates"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "RESULT.md",
+    "link": "../controlled-failure/RESULT.md",
+    "target": "controlled-failure/RESULT.md",
+    "opened": "file on disk",
+    "phrases": [
+      "The gate's decision: **refuse**",
+      "| 404 |"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "FILTER_NOTES.md",
+    "link": "../FILTER_NOTES.md",
+    "target": "FILTER_NOTES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "OPEN 1: check 3",
+      "OPEN 2: evaluation item 6"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "data-boundary gaps",
+    "link": "02-data-boundary.md",
+    "target": "packet/02-data-boundary.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 2. Data boundary"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "packet/10-transfer-reflection.md",
+    "text": "action-surface mismatch",
+    "link": "03-action-surface-map.md",
+    "target": "packet/03-action-surface-map.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# 3. Action-surface map"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "FILTER_NOTES.md",
+    "text": "FILTER.md",
+    "link": "../js3-filter-tool-score/FILTER.md",
+    "target": "../js3-filter-tool-score/FILTER.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Persona: Arjun Mehta",
+      "Version: v1.4",
+      "Senior\" or \"Lead\""
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "FILTER_NOTES.md",
+    "text": "RULE_CHANGES.md",
+    "link": "../js3-filter-tool-score/audit/RULE_CHANGES.md",
+    "target": "../js3-filter-tool-score/audit/RULE_CHANGES.md",
+    "opened": "file on disk",
+    "phrases": [
+      "# Rule changes after measuring"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "FILTER_NOTES.md",
+    "text": "evidence/filter-checks-b2c6a04c.txt",
+    "link": "evidence/filter-checks-b2c6a04c.txt",
+    "target": "evidence/filter-checks-b2c6a04c.txt",
+    "opened": "file on disk",
+    "phrases": [
+      "check 3: pass; matched []; note not a Senior/Lead title",
+      "stated years (min_years): 2"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "FILTER_NOTES.md",
+    "text": "the run's proposal",
+    "link": "runs/20261212T093632Z/proposal.md",
+    "target": "runs/20261212T093632Z/proposal.md",
+    "opened": "file on disk",
+    "phrases": [
+      "| Sr. Software Engineer | relevant | 0.1 |",
+      "Scores are a model judgment",
+      "b2c6a04c",
+      "d9f95ccdc35d12525373c1268c24e9d11debca5c5abb09890dd397737a642b97"
+    ],
+    "result": "ok",
+    "problems": []
+  },
+  {
+    "doc": "FILTER_NOTES.md",
+    "text": "EVALUATION.md",
+    "link": "evaluation/EVALUATION.md",
+    "target": "evaluation/EVALUATION.md",
+    "opened": "file on disk",
+    "phrases": [
+      "Skip rate: 7/7",
+      "SYNTHETIC-6-from-5990250"
+    ],
+    "result": "ok",
+    "problems": []
+  }
+]

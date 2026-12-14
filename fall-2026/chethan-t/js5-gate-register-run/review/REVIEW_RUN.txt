@@ -1,0 +1,7 @@
+cwd: /private/var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/js5-review-neutral
+claude: 2.1.346 (Claude Code)
+command: claude -p --tools Read,Glob,Grep --allowedTools Read,Glob,Grep --strict-mcp-config --setting-sources project --disable-slash-commands --no-session-persistence < review/REVIEW_PROMPT.txt
+started: 2026-12-14T01:24:11Z
+finished: 2026-12-14T01:28:42Z
+exit: 0
+stderr bytes:      211

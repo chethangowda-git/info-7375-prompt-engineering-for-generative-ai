@@ -1,0 +1,1226 @@
+[
+  {
+    "config": "B0",
+    "prompt": "P1",
+    "context": "posting",
+    "filter_gate": false,
+    "relevant_if": [
+      "Apply",
+      "Consider"
+    ],
+    "change": "baseline",
+    "n": 20,
+    "positives": 1,
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "tn": 18,
+    "accuracy": 0.95,
+    "all_negative_accuracy": 0.95,
+    "precision": 0.5,
+    "recall": 1.0,
+    "claude_errors": 0,
+    "postings": [
+      {
+        "id": "22cc250f-b646-44dd-984b-f49b77687024",
+        "title": "Senior Manager of Sales Development",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+        "title": "Sr. Manager, Business Operations",
+        "gold": "not_relevant",
+        "fit": 0.03,
+        "composite": 0.184,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+        "title": "Support Business Analyst",
+        "gold": "not_relevant",
+        "fit": 0.2,
+        "composite": 0.235,
+        "recommendation": "Consider",
+        "predicted_relevant": true
+      },
+      {
+        "id": "d909aa3f-5900-4984-af53-4b1817da7052",
+        "title": "Insights & Thought Leadership Manager",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+        "title": "Marketing Science Analyst",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986119",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986419",
+        "title": "Senior Account Executive - Central & East Europe",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986428",
+        "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986964",
+        "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986983",
+        "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5990858",
+        "title": "Corporate Account Executive (Based in Colombia)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "6649361",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8038109",
+        "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8073610",
+        "title": "Senior Manager, Customer Trust Enablement",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8112940",
+        "title": "Principal Software Engineer",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8208410",
+        "title": "Senior AI Engineer",
+        "gold": "relevant",
+        "fit": 0.12,
+        "composite": 0.211,
+        "recommendation": "Consider",
+        "predicted_relevant": true
+      },
+      {
+        "id": "8223364",
+        "title": "Graduate Opportunity: Sales & Business Development Representative ",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8243591",
+        "title": "LATAM Sales Intern - January 2027",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8346343",
+        "title": "Global Category Specialist",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8385611",
+        "title": "Senior Solution Architect",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      }
+    ]
+  },
+  {
+    "config": "B0-repeat",
+    "prompt": "P1",
+    "context": "posting",
+    "filter_gate": false,
+    "relevant_if": [
+      "Apply",
+      "Consider"
+    ],
+    "change": "none: same as B0, re-run to measure run-to-run noise",
+    "n": 20,
+    "positives": 1,
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "tn": 18,
+    "accuracy": 0.95,
+    "all_negative_accuracy": 0.95,
+    "precision": 0.5,
+    "recall": 1.0,
+    "claude_errors": 0,
+    "postings": [
+      {
+        "id": "22cc250f-b646-44dd-984b-f49b77687024",
+        "title": "Senior Manager of Sales Development",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+        "title": "Sr. Manager, Business Operations",
+        "gold": "not_relevant",
+        "fit": 0.03,
+        "composite": 0.184,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+        "title": "Support Business Analyst",
+        "gold": "not_relevant",
+        "fit": 0.2,
+        "composite": 0.235,
+        "recommendation": "Consider",
+        "predicted_relevant": true
+      },
+      {
+        "id": "d909aa3f-5900-4984-af53-4b1817da7052",
+        "title": "Insights & Thought Leadership Manager",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+        "title": "Marketing Science Analyst",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986119",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986419",
+        "title": "Senior Account Executive - Central & East Europe",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986428",
+        "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986964",
+        "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986983",
+        "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5990858",
+        "title": "Corporate Account Executive (Based in Colombia)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "6649361",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8038109",
+        "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8073610",
+        "title": "Senior Manager, Customer Trust Enablement",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8112940",
+        "title": "Principal Software Engineer",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8208410",
+        "title": "Senior AI Engineer",
+        "gold": "relevant",
+        "fit": 0.15,
+        "composite": 0.22,
+        "recommendation": "Consider",
+        "predicted_relevant": true
+      },
+      {
+        "id": "8223364",
+        "title": "Graduate Opportunity: Sales & Business Development Representative ",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8243591",
+        "title": "LATAM Sales Intern - January 2027",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8346343",
+        "title": "Global Category Specialist",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8385611",
+        "title": "Senior Solution Architect",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      }
+    ]
+  },
+  {
+    "config": "C1",
+    "prompt": "P2",
+    "context": "posting",
+    "filter_gate": false,
+    "relevant_if": [
+      "Apply",
+      "Consider"
+    ],
+    "change": "prompt: P1 -> P2 (evidence rules and fit caps)",
+    "n": 20,
+    "positives": 1,
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "tn": 18,
+    "accuracy": 0.95,
+    "all_negative_accuracy": 0.95,
+    "precision": 0.5,
+    "recall": 1.0,
+    "claude_errors": 0,
+    "postings": [
+      {
+        "id": "22cc250f-b646-44dd-984b-f49b77687024",
+        "title": "Senior Manager of Sales Development",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+        "title": "Sr. Manager, Business Operations",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+        "title": "Support Business Analyst",
+        "gold": "not_relevant",
+        "fit": 0.1,
+        "composite": 0.205,
+        "recommendation": "Consider",
+        "predicted_relevant": true
+      },
+      {
+        "id": "d909aa3f-5900-4984-af53-4b1817da7052",
+        "title": "Insights & Thought Leadership Manager",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+        "title": "Marketing Science Analyst",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986119",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986419",
+        "title": "Senior Account Executive - Central & East Europe",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986428",
+        "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986964",
+        "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986983",
+        "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5990858",
+        "title": "Corporate Account Executive (Based in Colombia)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "6649361",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8038109",
+        "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8073610",
+        "title": "Senior Manager, Customer Trust Enablement",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8112940",
+        "title": "Principal Software Engineer",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8208410",
+        "title": "Senior AI Engineer",
+        "gold": "relevant",
+        "fit": 0.3,
+        "composite": 0.265,
+        "recommendation": "Consider",
+        "predicted_relevant": true
+      },
+      {
+        "id": "8223364",
+        "title": "Graduate Opportunity: Sales & Business Development Representative ",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8243591",
+        "title": "LATAM Sales Intern - January 2027",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8346343",
+        "title": "Global Category Specialist",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8385611",
+        "title": "Senior Solution Architect",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      }
+    ]
+  },
+  {
+    "config": "C2",
+    "prompt": "P2",
+    "context": "posting+filter",
+    "filter_gate": false,
+    "relevant_if": [
+      "Apply",
+      "Consider"
+    ],
+    "change": "context: also give Claude the filter's verdict, failed checks, and matched words",
+    "n": 20,
+    "positives": 1,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 19,
+    "accuracy": 1.0,
+    "all_negative_accuracy": 0.95,
+    "precision": 1.0,
+    "recall": 1.0,
+    "claude_errors": 0,
+    "postings": [
+      {
+        "id": "22cc250f-b646-44dd-984b-f49b77687024",
+        "title": "Senior Manager of Sales Development",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+        "title": "Sr. Manager, Business Operations",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+        "title": "Support Business Analyst",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "d909aa3f-5900-4984-af53-4b1817da7052",
+        "title": "Insights & Thought Leadership Manager",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+        "title": "Marketing Science Analyst",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986119",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986419",
+        "title": "Senior Account Executive - Central & East Europe",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986428",
+        "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986964",
+        "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986983",
+        "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5990858",
+        "title": "Corporate Account Executive (Based in Colombia)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "6649361",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8038109",
+        "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8073610",
+        "title": "Senior Manager, Customer Trust Enablement",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8112940",
+        "title": "Principal Software Engineer",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8208410",
+        "title": "Senior AI Engineer",
+        "gold": "relevant",
+        "fit": 0.3,
+        "composite": 0.265,
+        "recommendation": "Consider",
+        "predicted_relevant": true
+      },
+      {
+        "id": "8223364",
+        "title": "Graduate Opportunity: Sales & Business Development Representative ",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8243591",
+        "title": "LATAM Sales Intern - January 2027",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8346343",
+        "title": "Global Category Specialist",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8385611",
+        "title": "Senior Solution Architect",
+        "gold": "not_relevant",
+        "fit": 0.03,
+        "composite": 0.184,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      }
+    ]
+  },
+  {
+    "config": "C3",
+    "prompt": "P2",
+    "context": "posting+filter",
+    "filter_gate": false,
+    "relevant_if": [
+      "Apply"
+    ],
+    "fits_from": "C2",
+    "change": "setting: predict relevant only for Apply (was Apply or Consider)",
+    "n": 20,
+    "positives": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "tn": 19,
+    "accuracy": 0.95,
+    "all_negative_accuracy": 0.95,
+    "precision": null,
+    "recall": 0.0,
+    "claude_errors": 0,
+    "postings": [
+      {
+        "id": "22cc250f-b646-44dd-984b-f49b77687024",
+        "title": "Senior Manager of Sales Development",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+        "title": "Sr. Manager, Business Operations",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+        "title": "Support Business Analyst",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "d909aa3f-5900-4984-af53-4b1817da7052",
+        "title": "Insights & Thought Leadership Manager",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+        "title": "Marketing Science Analyst",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986119",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986419",
+        "title": "Senior Account Executive - Central & East Europe",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986428",
+        "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986964",
+        "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986983",
+        "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5990858",
+        "title": "Corporate Account Executive (Based in Colombia)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "6649361",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8038109",
+        "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8073610",
+        "title": "Senior Manager, Customer Trust Enablement",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8112940",
+        "title": "Principal Software Engineer",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8208410",
+        "title": "Senior AI Engineer",
+        "gold": "relevant",
+        "fit": 0.3,
+        "composite": 0.265,
+        "recommendation": "Consider",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8223364",
+        "title": "Graduate Opportunity: Sales & Business Development Representative ",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8243591",
+        "title": "LATAM Sales Intern - January 2027",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8346343",
+        "title": "Global Category Specialist",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8385611",
+        "title": "Senior Solution Architect",
+        "gold": "not_relevant",
+        "fit": 0.03,
+        "composite": 0.184,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      }
+    ]
+  },
+  {
+    "config": "C4",
+    "prompt": "P2",
+    "context": "posting+filter",
+    "filter_gate": true,
+    "relevant_if": [
+      "Apply"
+    ],
+    "fits_from": "C2",
+    "change": "filter file: FILTER.md v1.3 as a hard gate (filter-rejected -> Skip)",
+    "n": 20,
+    "positives": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "tn": 19,
+    "accuracy": 0.95,
+    "all_negative_accuracy": 0.95,
+    "precision": null,
+    "recall": 0.0,
+    "claude_errors": 0,
+    "postings": [
+      {
+        "id": "22cc250f-b646-44dd-984b-f49b77687024",
+        "title": "Senior Manager of Sales Development",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "3776c5b0-ea31-421e-aabb-d3fe576e27e7",
+        "title": "Sr. Manager, Business Operations",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "9bab7461-bf18-476c-93e8-d391d7f1b9f4",
+        "title": "Support Business Analyst",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "d909aa3f-5900-4984-af53-4b1817da7052",
+        "title": "Insights & Thought Leadership Manager",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "fd53075c-7078-4ed0-9ae8-c03bbb84b531",
+        "title": "Marketing Science Analyst",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986119",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986419",
+        "title": "Senior Account Executive - Central & East Europe",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986428",
+        "title": "Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986964",
+        "title": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5986983",
+        "title": "\tVertriebsmitarbeiter/in | Sales Manager - SMB, DACH (Remote)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "5990858",
+        "title": "Corporate Account Executive (Based in Colombia)",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "6649361",
+        "title": "Senior Account Executive, Mid-Market -France",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8038109",
+        "title": "Business Development Representative - Benelux/Nordics Markets English Speaking",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8073610",
+        "title": "Senior Manager, Customer Trust Enablement",
+        "gold": "not_relevant",
+        "fit": 0.02,
+        "composite": 0.181,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8112940",
+        "title": "Principal Software Engineer",
+        "gold": "not_relevant",
+        "fit": 0.05,
+        "composite": 0.19,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8208410",
+        "title": "Senior AI Engineer",
+        "gold": "relevant",
+        "fit": 0.3,
+        "composite": 0.265,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8223364",
+        "title": "Graduate Opportunity: Sales & Business Development Representative ",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8243591",
+        "title": "LATAM Sales Intern - January 2027",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8346343",
+        "title": "Global Category Specialist",
+        "gold": "not_relevant",
+        "fit": 0.01,
+        "composite": 0.178,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      },
+      {
+        "id": "8385611",
+        "title": "Senior Solution Architect",
+        "gold": "not_relevant",
+        "fit": 0.03,
+        "composite": 0.184,
+        "recommendation": "Skip",
+        "predicted_relevant": false
+      }
+    ]
+  }
+]

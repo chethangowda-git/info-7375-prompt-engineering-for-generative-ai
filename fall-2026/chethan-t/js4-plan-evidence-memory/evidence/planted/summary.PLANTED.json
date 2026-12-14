@@ -1,0 +1,12 @@
+{
+  "postings": 99,
+  "relevant": 0,
+  "rejected": 42,
+  "cannot_tell": 0,
+  "new": 42,
+  "by_board": {
+    "analyticpartners": 22,
+    "hubspotjobs": 20
+  },
+  "_label": "PLANTED: postings set to 99 by hand; the trace has 42 rows"
+}

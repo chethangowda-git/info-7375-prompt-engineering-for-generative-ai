@@ -1,0 +1,56 @@
+Neutral folder: $TMPDIR/js5-review-neutral, outside the repo. 52 files, nothing else.
+packet/09-audit-note.md is the stub from commit 665dcdb (before Chethan's predictions); every other file is the
+version at commit bac9e50. JS1 CONTRACT.md is from the course repo's origin/js1-chethan-g (git show).
+
+42243217677b35a7c107bfe8d30aeb94698855d86ebd6d3a4275566916d3231f  course-repo-js1-chethan-g/fall-2026/chethan-t/js1-contract-and-watch/CONTRACT.md
+93e16a4f0160ee8b59aa1fc2dd2818bbd9f3aa10aef84fa6360b731fb1d6efa7  repo/fall-2026/chethan-t/js2-loop-tools-diff/GATE.md
+9e586dbf17dc4040e411dd97b52b72afea7ae95a97b5ff97be9cc66fa4191ee2  repo/fall-2026/chethan-t/js2-loop-tools-diff/PERMISSIONS.md
+bdd53c69cf4c863657ec9daf6153256e2bf3747f58b5ca1de9682fff1160f2bd  repo/fall-2026/chethan-t/js3-filter-tool-score/FILTER.md
+b817aef6b19151686865a12a13bfc25daef33e80fae8b4abd8dd1c17cf2361f4  repo/fall-2026/chethan-t/js3-filter-tool-score/SIGNOFF.md
+d402f68d37a4c889c0d6c55411c3550e5c4c349748d022f65686cfe5591118db  repo/fall-2026/chethan-t/js3-filter-tool-score/audit/RULE_CHANGES.md
+3be5f3338dc4442fa07cace70af3acb494f619bff54b6ce0e748f42a77e17f67  repo/fall-2026/chethan-t/js4-plan-evidence-memory/PLAN.md
+6bb42782dd012b5852b5b6236ef90438baf88921627848e51bf279a953723f20  repo/fall-2026/chethan-t/js4-plan-evidence-memory/README.md
+281bc6083241561de3d5d2a59dc540c74f8c96dfc60010f2b6514cc4b59a9473  repo/fall-2026/chethan-t/js4-plan-evidence-memory/SIGNOFF.md
+204af2a1bcd8b24bd348b7ec6c17c77cf0644397d74406e53903cd92cfffed4c  repo/fall-2026/chethan-t/js4-plan-evidence-memory/evidence/MATRIX.md
+7321a4525d20aad636bdded649e91638669acc2b7cb73d2577b10c4ff331c7f6  repo/fall-2026/chethan-t/js4-plan-evidence-memory/evidence/premortem/PREMORTEM.md
+4efdf98ef45608989fdbcba7af4e54a3dd9acfff30f5633dcfd2dfad911f01e3  repo/fall-2026/chethan-t/js5-gate-register-run/APPROVAL.md
+a1eb602e4d15b37f3e26018edfd14fbbc62af24c5295f716d5993bb968c18329  repo/fall-2026/chethan-t/js5-gate-register-run/ASSIGNMENT.md
+341b6e75a0237db95755e18e8360c599d75be86e53fe1e8e50a30d0b7c58c100  repo/fall-2026/chethan-t/js5-gate-register-run/FILTER_NOTES.md
+1a465a349792ee77a735ed2ce360f08bbeb257314600e2327d72cce7e4399b98  repo/fall-2026/chethan-t/js5-gate-register-run/FRICTIONAL.md
+e4f86334db6d2565b689b07928b1bc24745e4418abcfaa5461baa4d985d4df7e  repo/fall-2026/chethan-t/js5-gate-register-run/JS5_PROMPT.md
+d579880c8e16479330ea681a2afe4b1fdd1aa1518d4a553ec85877921a0536cc  repo/fall-2026/chethan-t/js5-gate-register-run/REGISTER.md
+52f6f5edf14509e3f97467fce88a05425842de33d6fa4db7b7146d1c09d7cd33  repo/fall-2026/chethan-t/js5-gate-register-run/controlled-failure/PREDICTION.md
+9cc0b19ff1bdb1bcc5d147ab44f8f29aa84a3934ed9718011d0c08e4d9db408a  repo/fall-2026/chethan-t/js5-gate-register-run/controlled-failure/RESULT.md
+3f17185e2822cc04638ddaf06227d9d761c5014f0fe0588fd66dbf675ecd59ef  repo/fall-2026/chethan-t/js5-gate-register-run/demos/changed-posting/RESULT.md
+af022e41f648605548bfb1c58c61c6dabfae565b4394856ff684757198a91519  repo/fall-2026/chethan-t/js5-gate-register-run/evaluation/EVALUATION.md
+7222eaedd2c6b22ab86e3acac44ccf455657895f41e19c8b8fe687d034e895a7  repo/fall-2026/chethan-t/js5-gate-register-run/evidence/CLAIMS.md
+74e0f175aff7ac73d7eef9b274ef78d485a13ba18bbc24085198afd1beea7f55  repo/fall-2026/chethan-t/js5-gate-register-run/evidence/filter-checks-b2c6a04c.txt
+41c80ee28f978f82c4dbc2cd08933fae9658cd12cf90e93eeba2e61866be42ea  repo/fall-2026/chethan-t/js5-gate-register-run/evidence/tests-20261214T010612Z.txt
+512e7548bf2c9d11d537c4a72fd8a43c99d93ad5930c557ff814ba89a000bc01  repo/fall-2026/chethan-t/js5-gate-register-run/gate/approve.py
+c031bf62f537ee10450eab06d3a98d6934b91fbf70efaedf426d1ac4a57a0f83  repo/fall-2026/chethan-t/js5-gate-register-run/gate/check.py
+015c02882d019bb1c083a4b7ca76bf038cba65e3bffbcc3e8861c332cf2014b2  repo/fall-2026/chethan-t/js5-gate-register-run/gate/core.py
+278fcc08bdbd8be5ea16b2e66440a90baade4c371412cde7fa3927a28d904231  repo/fall-2026/chethan-t/js5-gate-register-run/gate/demos.py
+da7564e98847c08135764388eef18602283afabb071b44e93d619268f01a3a5c  repo/fall-2026/chethan-t/js5-gate-register-run/gate/evaluate.py
+ea25c581a2cf5677fa9e659092d9cb72f036da4ebf183119d72f4c161a7ad441  repo/fall-2026/chethan-t/js5-gate-register-run/gate/pause.py
+2b0f8c0b338f95dcc0cf041528b902e6a85639d999bdaf4eae399e93db93d114  repo/fall-2026/chethan-t/js5-gate-register-run/gate/redact.py
+61b58430038b5e006f0df68727512af6f7f5e6b5a54e97565e658534a0b3ebdc  repo/fall-2026/chethan-t/js5-gate-register-run/gate/run.py
+396379e3c147a90fa8cd1ad2a93fd45be1b980f0ba502dd1f068018032c6e330  repo/fall-2026/chethan-t/js5-gate-register-run/packet/01-brief.md
+73a843c55885171ec0dde608bac8336cd137b9b3d081720b0621707bd01cc9f0  repo/fall-2026/chethan-t/js5-gate-register-run/packet/02-data-boundary.md
+d94318472b6684f191d58e7dc3d5745ab2401c262eafa83c1bf38ee9357d4d60  repo/fall-2026/chethan-t/js5-gate-register-run/packet/03-action-surface-map.md
+31969338c195f5c4fa09a6a8cc43f907fa951787b840e6b0af185f742a89e868  repo/fall-2026/chethan-t/js5-gate-register-run/packet/04-plan.md
+cc9a9d4f51e528e94999ce3540918665f724982000b278348482854539c882b5  repo/fall-2026/chethan-t/js5-gate-register-run/packet/05-gates.md
+50110772062ea496a99a46f63a81098b041c2827ec9d588fd9badd72d01bbf66  repo/fall-2026/chethan-t/js5-gate-register-run/packet/06-premortem.md
+9a003ee90637a3d1087cf7e2b3a673d9200327c54ff4b23262ddd1508956bac1  repo/fall-2026/chethan-t/js5-gate-register-run/packet/07-evidence.md
+a0fb85abd5540f12a444c759a3ab9b1a06c2717c4e830b3ba605aa5f3f73b345  repo/fall-2026/chethan-t/js5-gate-register-run/packet/08-artifact.md
+dc74d5882d91100d622200a805584f7c851c9ebf99d24da3458efe88994eedc2  repo/fall-2026/chethan-t/js5-gate-register-run/packet/09-audit-note.md
+1ca437522306269826e7a8946ccf06943115c0786a00323dcbb49ece4a3531bd  repo/fall-2026/chethan-t/js5-gate-register-run/packet/10-transfer-reflection.md
+bf6f3acb7e172f30c24223fa8288363330e1be6323b8ae332830fb4c41760e96  repo/fall-2026/chethan-t/js5-gate-register-run/packet/LINKS.md
+1fbfb379b218cc8c82e8d0a617dfb1dd5ccf80a9ab14a8e478d7263b13bcf04e  repo/fall-2026/chethan-t/js5-gate-register-run/runs/20261212T093632Z/gate.json
+758baad450efe4de215e5c8268b937ac5302c1e1867bce985789e359be519ef7  repo/fall-2026/chethan-t/js5-gate-register-run/runs/20261212T093632Z/proposal.md
+36f5cecf438e1441e43b9bc5f704316634f5e34440f030fbc045a6629a19ac8e  repo/fall-2026/chethan-t/js5-gate-register-run/runs/20261212T093632Z/report.md
+3cea76f6ba298f35927181c7e028d9c277ee382df13fdb4c0c5a4dd55b52cb6f  repo/fall-2026/chethan-t/js5-gate-register-run/state/approvals/20261212T093632Z.jsonl
+e3fe1f19b9805c8b45f11acbaef262d500d667d2eb8189040692de6331190464  repo/fall-2026/chethan-t/js5-gate-register-run/state/approvals/SYNTHETIC-controlled-failure-20261212T093632Z.jsonl
+d414380a957896e362e9b5b6e5aa09e93b93dafd9158aa628998754c3f7efd38  repo/fall-2026/chethan-t/js5-gate-register-run/state/approvals/SYNTHETIC-recovery-20261212T093632Z.jsonl
+5855db00c305cdd3c4c73c2dda4e055bdee402b441470db118bff12002196534  repo/fall-2026/chethan-t/js5-gate-register-run/state/decisions/20261212T093632Z.jsonl
+f8ce1d711223b74860186731876c4782385c50950d8c5659ac3f11193d35b1ae  repo/fall-2026/chethan-t/js5-gate-register-run/state/decisions/SYNTHETIC-recovery-20261212T093632Z.jsonl
+4ea3e880656bce125dee256a60c7ebeee4c4bd4d864f91360e8396a666a0c122  repo/logs/RUN_LOG.md
