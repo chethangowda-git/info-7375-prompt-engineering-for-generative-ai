@@ -1,0 +1,73 @@
+{
+  "runId": "10-rename-neworder-currency",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "property-renamed:NewOrder:currency->currencyCode",
+      "kind": "property-renamed",
+      "class": "fix",
+      "oldName": "currency",
+      "newName": "currencyCode",
+      "schema": "NewOrder",
+      "target": "property",
+      "detail": "NewOrder.currency renamed to currencyCode (x-renamed-from)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "property-renamed:NewOrder:currency->currencyCode",
+      "file": "src/api/types.ts",
+      "line": 49,
+      "text": "  currency: string;"
+    },
+    {
+      "changeId": "property-renamed:NewOrder:currency->currencyCode",
+      "file": "src/lib/orders.ts",
+      "line": 11,
+      "text": "    currency,"
+    }
+  ],
+  "attempts": {
+    "src/api/types.ts:49:property-renamed:NewOrder:currency->currencyCode": 1,
+    "src/lib/orders.ts:11:property-renamed:NewOrder:currency->currencyCode": 1
+  },
+  "outcomes": [
+    {
+      "changeId": "property-renamed:NewOrder:currency->currencyCode",
+      "file": "src/api/types.ts",
+      "line": 49,
+      "text": "  currency: string;",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "property-renamed:NewOrder:currency->currencyCode",
+      "file": "src/lib/orders.ts",
+      "line": 11,
+      "text": "    currency,",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    }
+  ],
+  "budgetUsed": {
+    "modelCalls": 2,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": true,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\n 9 pass\n 0 fail\n 23 expect() calls\nRan 9 tests across 1 file. [24.00ms]"
+    }
+  },
+  "status": "ready",
+  "diffSha256": "eddbb76c464598caf48219b68f0f54088c2de9c3d901a7f16b81614c5d405e9e",
+  "decision": "defer"
+}

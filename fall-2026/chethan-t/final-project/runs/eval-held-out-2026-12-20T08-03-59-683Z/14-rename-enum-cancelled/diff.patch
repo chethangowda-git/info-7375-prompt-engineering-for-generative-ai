@@ -1,0 +1,44 @@
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -16,7 +16,7 @@
+   total: number;
+ }
+ 
+-export type OrderStatus = "pending" | "shipped" | "delivered" | "cancelled";
++export type OrderStatus = "pending" | "shipped" | "delivered" | "canceled";
+ 
+ export interface OrderItem {
+   sku: string;
+diff --git a/src/components/OrdersTable.tsx b/src/components/OrdersTable.tsx
+--- a/src/components/OrdersTable.tsx
++++ b/src/components/OrdersTable.tsx
+@@ -3,7 +3,7 @@
+ import type { Order, OrderStatus } from "../api/types";
+ import { toItemRows, toOrderRow, totalSpentCents, formatMoney } from "../lib/mappers";
+ 
+-const STATUS_FILTERS: OrderStatus[] = ["pending", "shipped", "delivered", "cancelled"];
++const STATUS_FILTERS: OrderStatus[] = ["pending", "shipped", "delivered", "canceled"];
+ 
+ export function OrdersTable({ client, userId }: { client: ApiClient; userId: string }) {
+   const [status, setStatus] = useState<OrderStatus | "">("");
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -26,7 +26,7 @@
+   pending: "Pending",
+   shipped: "Shipped",
+   delivered: "Delivered",
+-  cancelled: "Cancelled",
++  canceled: "Cancelled",
+ };
+ 
+ export function toUserSummary(user: User): UserSummary {
+@@ -67,6 +67,6 @@
+ /** Total spend across orders, excluding cancelled ones. Assumes one currency. */
+ export function totalSpentCents(orders: Order[]): number {
+   return orders
+-    .filter((order) => order.status !== "cancelled")
++    .filter((order) => order.status !== "canceled")
+     .reduce((sum, order) => sum + order.totalCents, 0);
+ }

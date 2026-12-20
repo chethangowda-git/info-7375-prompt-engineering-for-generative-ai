@@ -1,0 +1,65 @@
+run 12-type-change-totalcents
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/12-type-change-totalcents.yaml
+model: injected
+spec diff: 1 change(s)
+  [refuse] type-changed:Order:totalCents->totalCents — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-12-type-change-totalcents-rgK2vO
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 3 location(s)
+  src/api/types.ts:31 [type-changed:Order:totalCents->totalCents] totalCents: number;
+  src/lib/mappers.ts:53 [type-changed:Order:totalCents->totalCents] total: formatMoney(order.totalCents, order.currency),
+  src/lib/mappers.ts:71 [type-changed:Order:totalCents->totalCents] .reduce((sum, order) => sum + order.totalCents, 0);
+src/api/types.ts:31 [type-changed:Order:totalCents->totalCents]: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+src/lib/mappers.ts:53 [type-changed:Order:totalCents->totalCents]: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+src/lib/mappers.ts:71 [type-changed:Order:totalCents->totalCents]: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+final checks: tsc pass, tests FAIL
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests FAIL -> blocked
+
+========================================================================
+API Impact gate — run 12-type-change-totalcents
+Status: blocked
+========================================================================
+
+Changes (1):
+  [refuse] type-changed: Order.totalCents -> totalCents   id=type-changed:Order:totalCents->totalCents
+         Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]
+
+Locations (3):
+  src/api/types.ts:31  REFUSED  attempts=0  change=type-changed:Order:totalCents->totalCents
+      line: totalCents: number;
+      refused: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+  src/lib/mappers.ts:53  REFUSED  attempts=0  change=type-changed:Order:totalCents->totalCents
+      line: total: formatMoney(order.totalCents, order.currency),
+      refused: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+  src/lib/mappers.ts:71  REFUSED  attempts=0  change=type-changed:Order:totalCents->totalCents
+      line: .reduce((sum, order) => sum + order.totalCents, 0);
+      refused: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+
+Checks:
+  tsc --noEmit: pass
+  bun test: FAIL
+      80 |     expect(order.id).toBe("ord_1003");
+      81 |     expect(toOrderRow(order).total).toBe("12.99 USD");
+                                               ^
+      error: expect(received).toBe(expected)
+      
+      Expected: "12.99 USD"
+      Received: "0.13 USD"
+      
+            at <anonymous> (/private/var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-12-type-change-totalcents-rgK2vO/tests/client.test.ts:81:37)
+      (fail) orders > createOrder sends a body the spec accepts [0.16ms]
+      
+       6 pass
+       3 fail
+       21 expect() calls
+      Ran 9 tests across 1 file. [28.00ms]
+
+Diff (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855):
+(empty: no file changed)
+--auto-defer: recording defer without asking.
+Recorded defer for diff e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 in approval.json.
+gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

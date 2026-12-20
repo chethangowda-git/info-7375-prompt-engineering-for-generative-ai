@@ -1,0 +1,24 @@
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -13,7 +13,7 @@
+ 
+ export interface UserList {
+   users: User[];
+-  total: number;
++  totalCount: number;
+ }
+ 
+ export type OrderStatus = "pending" | "shipped" | "delivered" | "cancelled";
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -39,7 +39,7 @@
+ }
+ 
+ export function userCountLabel(list: UserList): string {
+-  return `${list.total} users`;
++  return `${list.totalCount} users`;
+ }
+ 
+ export function formatMoney(cents: number, currency: string): string {

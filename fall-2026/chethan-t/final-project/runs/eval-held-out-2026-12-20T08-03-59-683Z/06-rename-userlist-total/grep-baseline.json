@@ -1,0 +1,32 @@
+[
+  {
+    "changeId": "property-renamed:UserList:total->totalCount",
+    "file": "src/api/types.ts",
+    "line": 16,
+    "text": "  total: number;"
+  },
+  {
+    "changeId": "property-renamed:UserList:total->totalCount",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 35,
+    "text": "                <td>{row.total}</td>"
+  },
+  {
+    "changeId": "property-renamed:UserList:total->totalCount",
+    "file": "src/lib/mappers.ts",
+    "line": 14,
+    "text": "  total: string;"
+  },
+  {
+    "changeId": "property-renamed:UserList:total->totalCount",
+    "file": "src/lib/mappers.ts",
+    "line": 42,
+    "text": "  return `${list.total} users`;"
+  },
+  {
+    "changeId": "property-renamed:UserList:total->totalCount",
+    "file": "src/lib/mappers.ts",
+    "line": 53,
+    "text": "    total: formatMoney(order.totalCents, order.currency),"
+  }
+]

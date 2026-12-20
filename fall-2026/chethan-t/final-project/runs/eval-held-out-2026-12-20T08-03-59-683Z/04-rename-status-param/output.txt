@@ -1,0 +1,52 @@
+run 04-rename-status-param
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/04-rename-status-param.yaml
+model: injected
+spec diff: 1 change(s)
+  [fix] parameter-renamed:GET /users/{userId}/orders:status->orderStatus — GET /users/{userId}/orders: query parameter status renamed to orderStatus (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-04-rename-status-param-1Qvn9n
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 1 location(s)
+  src/api/client.ts:55 [parameter-renamed:GET /users/{userId}/orders:status->orderStatus] const query = options.status ? `?status=${encodeURIComponent(options.status)}` : "";
+src/api/client.ts:55 [parameter-renamed:GET /users/{userId}/orders:status->orderStatus]: attempt 1: applied "      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : \"\";" -> "      const query = options.status ? `?orderStatus=${encodeURIComponent(options.status)}` : \"\";"
+src/api/client.ts:55 [parameter-renamed:GET /users/{userId}/orders:status->orderStatus]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 04-rename-status-param
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] parameter-renamed: status -> orderStatus   id=parameter-renamed:GET /users/{userId}/orders:status->orderStatus
+         GET /users/{userId}/orders: query parameter status renamed to orderStatus (x-renamed-from)
+
+Locations (1):
+  src/api/client.ts:55  FIXED  attempts=1  change=parameter-renamed:GET /users/{userId}/orders:status->orderStatus
+      line: const query = options.status ? `?status=${encodeURIComponent(options.status)}` : "";
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 882ec830d2d8e0966720325d2eb9e498eab60ed84591d1adea3c27952b124783):
+diff --git a/src/api/client.ts b/src/api/client.ts
+--- a/src/api/client.ts
++++ b/src/api/client.ts
+@@ -52,7 +52,7 @@
+       return request<User>(`/users/${encodeURIComponent(userId)}`);
+     },
+     listUserOrders(userId, options = {}) {
+-      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : "";
++      const query = options.status ? `?orderStatus=${encodeURIComponent(options.status)}` : "";
+       return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);
+     },
+     createOrder(order) {
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff 882ec830d2d8e0966720325d2eb9e498eab60ed84591d1adea3c27952b124783 in approval.json.
+gate: defer (diff SHA-256 882ec830d2d8e0966720325d2eb9e498eab60ed84591d1adea3c27952b124783)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

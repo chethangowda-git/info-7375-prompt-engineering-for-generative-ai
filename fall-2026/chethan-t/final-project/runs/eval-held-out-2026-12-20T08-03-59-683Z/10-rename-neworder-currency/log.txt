@@ -1,0 +1,21 @@
+2026-12-20T08:04:35.190Z run 10-rename-neworder-currency
+2026-12-20T08:04:35.190Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T08:04:35.190Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T08:04:35.190Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/10-rename-neworder-currency.yaml
+2026-12-20T08:04:35.190Z model: injected
+2026-12-20T08:04:35.194Z spec diff: 1 change(s)
+2026-12-20T08:04:35.194Z   [fix] property-renamed:NewOrder:currency->currencyCode — NewOrder.currency renamed to currencyCode (x-renamed-from)
+2026-12-20T08:04:35.202Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-10-rename-neworder-currency-i92TxH
+2026-12-20T08:04:35.203Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T08:04:35.410Z scanner: 2 location(s)
+2026-12-20T08:04:35.410Z   src/api/types.ts:49 [property-renamed:NewOrder:currency->currencyCode] currency: string;
+2026-12-20T08:04:35.410Z   src/lib/orders.ts:11 [property-renamed:NewOrder:currency->currencyCode] currency,
+2026-12-20T08:04:38.124Z src/api/types.ts:49 [property-renamed:NewOrder:currency->currencyCode]: attempt 1: applied "  currency: string;" -> "  currencyCode: string;"
+2026-12-20T08:04:38.236Z src/api/types.ts:49 [property-renamed:NewOrder:currency->currencyCode]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T08:04:41.909Z src/lib/orders.ts:11 [property-renamed:NewOrder:currency->currencyCode]: attempt 1: applied "    currency," -> "    currencyCode: currency,"
+2026-12-20T08:04:42.030Z src/lib/orders.ts:11 [property-renamed:NewOrder:currency->currencyCode]: tsc after edit: pass
+2026-12-20T08:04:42.150Z final checks: tsc pass, tests pass
+2026-12-20T08:04:42.319Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T08:04:42.319Z gate: defer (diff SHA-256 eddbb76c464598caf48219b68f0f54088c2de9c3d901a7f16b81614c5d405e9e)
+2026-12-20T08:04:42.320Z deferred: run stopped; log and state kept
+2026-12-20T08:04:42.321Z scratch copy removed (run ended without --keep)

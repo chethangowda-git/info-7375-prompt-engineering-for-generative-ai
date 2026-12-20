@@ -1,0 +1,21 @@
+2026-12-20T08:04:42.325Z run 12-type-change-totalcents
+2026-12-20T08:04:42.325Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T08:04:42.325Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T08:04:42.325Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/12-type-change-totalcents.yaml
+2026-12-20T08:04:42.325Z model: injected
+2026-12-20T08:04:42.328Z spec diff: 1 change(s)
+2026-12-20T08:04:42.328Z   [refuse] type-changed:Order:totalCents->totalCents — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]
+2026-12-20T08:04:42.331Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-12-type-change-totalcents-rgK2vO
+2026-12-20T08:04:42.331Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T08:04:42.503Z scanner: 3 location(s)
+2026-12-20T08:04:42.503Z   src/api/types.ts:31 [type-changed:Order:totalCents->totalCents] totalCents: number;
+2026-12-20T08:04:42.503Z   src/lib/mappers.ts:53 [type-changed:Order:totalCents->totalCents] total: formatMoney(order.totalCents, order.currency),
+2026-12-20T08:04:42.503Z   src/lib/mappers.ts:71 [type-changed:Order:totalCents->totalCents] .reduce((sum, order) => sum + order.totalCents, 0);
+2026-12-20T08:04:42.503Z src/api/types.ts:31 [type-changed:Order:totalCents->totalCents]: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+2026-12-20T08:04:42.503Z src/lib/mappers.ts:53 [type-changed:Order:totalCents->totalCents]: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+2026-12-20T08:04:42.503Z src/lib/mappers.ts:71 [type-changed:Order:totalCents->totalCents]: refused by rule (R5.1): type-changed — Order.totalCents: type ["integer",null,null] -> ["string","decimal",null]; needs a product decision
+2026-12-20T08:04:42.639Z final checks: tsc pass, tests FAIL
+2026-12-20T08:04:42.813Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests FAIL -> blocked
+2026-12-20T08:04:42.813Z gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+2026-12-20T08:04:42.813Z deferred: run stopped; log and state kept
+2026-12-20T08:04:42.814Z scratch copy removed (run ended without --keep)

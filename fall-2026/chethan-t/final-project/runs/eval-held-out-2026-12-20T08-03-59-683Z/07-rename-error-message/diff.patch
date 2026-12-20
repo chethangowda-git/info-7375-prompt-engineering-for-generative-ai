@@ -1,0 +1,22 @@
+diff --git a/src/api/client.ts b/src/api/client.ts
+--- a/src/api/client.ts
++++ b/src/api/client.ts
+@@ -15,7 +15,7 @@
+   readonly code: string;
+ 
+   constructor(status: number, body: ApiErrorBody) {
+-    super(body.message);
++    super(body.detail);
+     this.name = "ApiError";
+     this.status = status;
+     this.code = body.code;
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -52,5 +52,5 @@
+ 
+ export interface ApiErrorBody {
+   code: string;
+-  message: string;
++  detail: string;
+ }

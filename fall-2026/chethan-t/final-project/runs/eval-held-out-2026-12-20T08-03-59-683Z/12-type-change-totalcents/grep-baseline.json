@@ -1,0 +1,20 @@
+[
+  {
+    "changeId": "type-changed:Order:totalCents->totalCents",
+    "file": "src/api/types.ts",
+    "line": 31,
+    "text": "  totalCents: number;"
+  },
+  {
+    "changeId": "type-changed:Order:totalCents->totalCents",
+    "file": "src/lib/mappers.ts",
+    "line": 53,
+    "text": "    total: formatMoney(order.totalCents, order.currency),"
+  },
+  {
+    "changeId": "type-changed:Order:totalCents->totalCents",
+    "file": "src/lib/mappers.ts",
+    "line": 71,
+    "text": "    .reduce((sum, order) => sum + order.totalCents, 0);"
+  }
+]

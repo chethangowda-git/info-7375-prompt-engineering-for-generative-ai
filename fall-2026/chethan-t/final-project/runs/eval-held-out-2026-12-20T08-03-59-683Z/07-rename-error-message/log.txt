@@ -1,0 +1,22 @@
+2026-12-20T08:04:21.956Z run 07-rename-error-message
+2026-12-20T08:04:21.956Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T08:04:21.956Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T08:04:21.956Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/07-rename-error-message.yaml
+2026-12-20T08:04:21.956Z model: injected
+2026-12-20T08:04:21.960Z spec diff: 1 change(s)
+2026-12-20T08:04:21.960Z   [fix] property-renamed:Error:message->detail — Error.message renamed to detail (x-renamed-from)
+2026-12-20T08:04:21.963Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-07-rename-error-message-MOiqgL
+2026-12-20T08:04:21.963Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T08:04:22.154Z scanner: 2 location(s)
+2026-12-20T08:04:22.154Z   src/api/client.ts:18 [property-renamed:Error:message->detail] super(body.message);
+2026-12-20T08:04:22.155Z   src/api/types.ts:55 [property-renamed:Error:message->detail] message: string;
+2026-12-20T08:04:24.462Z src/api/client.ts:18 [property-renamed:Error:message->detail]: attempt 1: applied "    super(body.message);" -> "    super(body.detail);"
+2026-12-20T08:04:24.581Z src/api/client.ts:18 [property-renamed:Error:message->detail]: tsc after edit: fail (1 error(s) on this location)
+2026-12-20T08:04:31.228Z src/api/client.ts:18 [property-renamed:Error:message->detail]: attempt 2: model refused: Line 18 already uses the renamed field (body.detail), which is correct for the new spec. The TS2339 error comes from the ApiErrorBody type, which still declares 'message' instead of 'detail'. That type definition is not on this line. Reverting to body.message would compile but read a field the backend no longer sends, and casting body would hide the stale type. The fix belongs in the ApiErrorBody declaration (or the generated types), not on line 18.
+2026-12-20T08:04:34.741Z src/api/types.ts:55 [property-renamed:Error:message->detail]: attempt 1: applied "  message: string;" -> "  detail: string;"
+2026-12-20T08:04:34.856Z src/api/types.ts:55 [property-renamed:Error:message->detail]: tsc after edit: pass
+2026-12-20T08:04:34.988Z final checks: tsc pass, tests pass
+2026-12-20T08:04:35.185Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T08:04:35.186Z gate: defer (diff SHA-256 4d8313df438f7df2c5320ddb160d834706c7f38b8a72d88d6601ca6cc05470b6)
+2026-12-20T08:04:35.186Z deferred: run stopped; log and state kept
+2026-12-20T08:04:35.187Z scratch copy removed (run ended without --keep)

@@ -1,0 +1,56 @@
+{
+  "runId": "04-rename-status-param",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+      "kind": "parameter-renamed",
+      "class": "fix",
+      "oldName": "status",
+      "newName": "orderStatus",
+      "target": "parameter",
+      "detail": "GET /users/{userId}/orders: query parameter status renamed to orderStatus (x-renamed-from)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+      "file": "src/api/client.ts",
+      "line": 55,
+      "text": "      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : \"\";"
+    }
+  ],
+  "attempts": {
+    "src/api/client.ts:55:parameter-renamed:GET /users/{userId}/orders:status->orderStatus": 1
+  },
+  "outcomes": [
+    {
+      "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+      "file": "src/api/client.ts",
+      "line": 55,
+      "text": "      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : \"\";",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    }
+  ],
+  "budgetUsed": {
+    "modelCalls": 1,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": true,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\n 9 pass\n 0 fail\n 23 expect() calls\nRan 9 tests across 1 file. [24.00ms]"
+    }
+  },
+  "status": "ready",
+  "diffSha256": "882ec830d2d8e0966720325d2eb9e498eab60ed84591d1adea3c27952b124783",
+  "decision": "defer"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/api/types.ts",
+    "line": 32,
+    "text": "  currency: string;"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/api/types.ts",
+    "line": 49,
+    "text": "  currency: string;"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/lib/mappers.ts",
+    "line": 45,
+    "text": "export function formatMoney(cents: number, currency: string): string {"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/lib/mappers.ts",
+    "line": 46,
+    "text": "  return `${(cents / 100).toFixed(2)} ${currency}`;"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/lib/mappers.ts",
+    "line": 53,
+    "text": "    total: formatMoney(order.totalCents, order.currency),"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/lib/mappers.ts",
+    "line": 63,
+    "text": "    unitPrice: formatMoney(item.unitPriceCents, order.currency),"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/lib/mappers.ts",
+    "line": 67,
+    "text": "/** Total spend across orders, excluding cancelled ones. Assumes one currency. */"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/lib/orders.ts",
+    "line": 6,
+    "text": "  currency: string,"
+  },
+  {
+    "changeId": "property-renamed:NewOrder:currency->currencyCode",
+    "file": "src/lib/orders.ts",
+    "line": 11,
+    "text": "    currency,"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "runId": "02-rename-order-totalcents",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "property-renamed:Order:totalCents->totalAmountCents",
+      "kind": "property-renamed",
+      "class": "fix",
+      "oldName": "totalCents",
+      "newName": "totalAmountCents",
+      "schema": "Order",
+      "target": "property",
+      "detail": "Order.totalCents renamed to totalAmountCents (x-renamed-from)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "property-renamed:Order:totalCents->totalAmountCents",
+      "file": "src/api/types.ts",
+      "line": 31,
+      "text": "  totalCents: number;"
+    },
+    {
+      "changeId": "property-renamed:Order:totalCents->totalAmountCents",
+      "file": "src/lib/mappers.ts",
+      "line": 53,
+      "text": "    total: formatMoney(order.totalCents, order.currency),"
+    },
+    {
+      "changeId": "property-renamed:Order:totalCents->totalAmountCents",
+      "file": "src/lib/mappers.ts",
+      "line": 71,
+      "text": "    .reduce((sum, order) => sum + order.totalCents, 0);"
+    }
+  ],
+  "attempts": {
+    "src/api/types.ts:31:property-renamed:Order:totalCents->totalAmountCents": 1,
+    "src/lib/mappers.ts:53:property-renamed:Order:totalCents->totalAmountCents": 1,
+    "src/lib/mappers.ts:71:property-renamed:Order:totalCents->totalAmountCents": 1
+  },
+  "outcomes": [
+    {
+      "changeId": "property-renamed:Order:totalCents->totalAmountCents",
+      "file": "src/api/types.ts",
+      "line": 31,
+      "text": "  totalCents: number;",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "property-renamed:Order:totalCents->totalAmountCents",
+      "file": "src/lib/mappers.ts",
+      "line": 53,
+      "text": "    total: formatMoney(order.totalCents, order.currency),",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "property-renamed:Order:totalCents->totalAmountCents",
+      "file": "src/lib/mappers.ts",
+      "line": 71,
+      "text": "    .reduce((sum, order) => sum + order.totalCents, 0);",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    }
+  ],
+  "budgetUsed": {
+    "modelCalls": 3,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": true,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\n 9 pass\n 0 fail\n 23 expect() calls\nRan 9 tests across 1 file. [45.00ms]"
+    }
+  },
+  "status": "ready",
+  "diffSha256": "99ad3d88929f78130ea1d6e19d592a8e34dd8a9c22759b8dfe398a0bc1dcaba6",
+  "decision": "defer"
+}

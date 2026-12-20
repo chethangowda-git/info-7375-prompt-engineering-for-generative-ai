@@ -1,0 +1,69 @@
+run 10-rename-neworder-currency
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/10-rename-neworder-currency.yaml
+model: injected
+spec diff: 1 change(s)
+  [fix] property-renamed:NewOrder:currency->currencyCode — NewOrder.currency renamed to currencyCode (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-10-rename-neworder-currency-i92TxH
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 2 location(s)
+  src/api/types.ts:49 [property-renamed:NewOrder:currency->currencyCode] currency: string;
+  src/lib/orders.ts:11 [property-renamed:NewOrder:currency->currencyCode] currency,
+src/api/types.ts:49 [property-renamed:NewOrder:currency->currencyCode]: attempt 1: applied "  currency: string;" -> "  currencyCode: string;"
+src/api/types.ts:49 [property-renamed:NewOrder:currency->currencyCode]: tsc after edit: fail (0 error(s) on this location)
+src/lib/orders.ts:11 [property-renamed:NewOrder:currency->currencyCode]: attempt 1: applied "    currency," -> "    currencyCode: currency,"
+src/lib/orders.ts:11 [property-renamed:NewOrder:currency->currencyCode]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 10-rename-neworder-currency
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] property-renamed: NewOrder.currency -> currencyCode   id=property-renamed:NewOrder:currency->currencyCode
+         NewOrder.currency renamed to currencyCode (x-renamed-from)
+
+Locations (2):
+  src/api/types.ts:49  FIXED  attempts=1  change=property-renamed:NewOrder:currency->currencyCode
+      line: currency: string;
+  src/lib/orders.ts:11  FIXED  attempts=1  change=property-renamed:NewOrder:currency->currencyCode
+      line: currency,
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 eddbb76c464598caf48219b68f0f54088c2de9c3d901a7f16b81614c5d405e9e):
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -46,7 +46,7 @@
+ 
+ export interface NewOrder {
+   userId: string;
+-  currency: string;
++  currencyCode: string;
+   items: NewOrderItem[];
+ }
+ 
+diff --git a/src/lib/orders.ts b/src/lib/orders.ts
+--- a/src/lib/orders.ts
++++ b/src/lib/orders.ts
+@@ -8,7 +8,7 @@
+ ): NewOrder {
+   return {
+     userId,
+-    currency,
++    currencyCode: currency,
+     items: items.map((item) => ({ sku: item.sku, quantity: item.quantity })),
+   };
+ }
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff eddbb76c464598caf48219b68f0f54088c2de9c3d901a7f16b81614c5d405e9e in approval.json.
+gate: defer (diff SHA-256 eddbb76c464598caf48219b68f0f54088c2de9c3d901a7f16b81614c5d405e9e)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

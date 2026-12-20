@@ -1,0 +1,24 @@
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -46,7 +46,7 @@
+ 
+ export interface NewOrder {
+   userId: string;
+-  currency: string;
++  currencyCode: string;
+   items: NewOrderItem[];
+ }
+ 
+diff --git a/src/lib/orders.ts b/src/lib/orders.ts
+--- a/src/lib/orders.ts
++++ b/src/lib/orders.ts
+@@ -8,7 +8,7 @@
+ ): NewOrder {
+   return {
+     userId,
+-    currency,
++    currencyCode: currency,
+     items: items.map((item) => ({ sku: item.sku, quantity: item.quantity })),
+   };
+ }

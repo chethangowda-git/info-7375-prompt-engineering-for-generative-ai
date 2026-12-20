@@ -1,0 +1,81 @@
+run 02-rename-order-totalcents
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/02-rename-order-totalcents.yaml
+model: injected
+spec diff: 1 change(s)
+  [fix] property-renamed:Order:totalCents->totalAmountCents — Order.totalCents renamed to totalAmountCents (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-02-rename-order-totalcents-PU1sgH
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 3 location(s)
+  src/api/types.ts:31 [property-renamed:Order:totalCents->totalAmountCents] totalCents: number;
+  src/lib/mappers.ts:53 [property-renamed:Order:totalCents->totalAmountCents] total: formatMoney(order.totalCents, order.currency),
+  src/lib/mappers.ts:71 [property-renamed:Order:totalCents->totalAmountCents] .reduce((sum, order) => sum + order.totalCents, 0);
+src/api/types.ts:31 [property-renamed:Order:totalCents->totalAmountCents]: attempt 1: applied "  totalCents: number;" -> "  totalAmountCents: number;"
+src/api/types.ts:31 [property-renamed:Order:totalCents->totalAmountCents]: tsc after edit: fail (0 error(s) on this location)
+src/lib/mappers.ts:53 [property-renamed:Order:totalCents->totalAmountCents]: attempt 1: applied "    total: formatMoney(order.totalCents, order.currency)," -> "    total: formatMoney(order.totalAmountCents, order.currency),"
+src/lib/mappers.ts:53 [property-renamed:Order:totalCents->totalAmountCents]: tsc after edit: fail (0 error(s) on this location)
+src/lib/mappers.ts:71 [property-renamed:Order:totalCents->totalAmountCents]: attempt 1: applied "    .reduce((sum, order) => sum + order.totalCents, 0);" -> "    .reduce((sum, order) => sum + order.totalAmountCents, 0);"
+src/lib/mappers.ts:71 [property-renamed:Order:totalCents->totalAmountCents]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 02-rename-order-totalcents
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] property-renamed: Order.totalCents -> totalAmountCents   id=property-renamed:Order:totalCents->totalAmountCents
+         Order.totalCents renamed to totalAmountCents (x-renamed-from)
+
+Locations (3):
+  src/api/types.ts:31  FIXED  attempts=1  change=property-renamed:Order:totalCents->totalAmountCents
+      line: totalCents: number;
+  src/lib/mappers.ts:53  FIXED  attempts=1  change=property-renamed:Order:totalCents->totalAmountCents
+      line: total: formatMoney(order.totalCents, order.currency),
+  src/lib/mappers.ts:71  FIXED  attempts=1  change=property-renamed:Order:totalCents->totalAmountCents
+      line: .reduce((sum, order) => sum + order.totalCents, 0);
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 99ad3d88929f78130ea1d6e19d592a8e34dd8a9c22759b8dfe398a0bc1dcaba6):
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -28,7 +28,7 @@
+   id: string;
+   userId: string;
+   status: OrderStatus;
+-  totalCents: number;
++  totalAmountCents: number;
+   currency: string;
+   placedAt: string;
+   items: OrderItem[];
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -50,7 +50,7 @@
+   return {
+     id: order.id,
+     statusLabel: STATUS_LABELS[order.status],
+-    total: formatMoney(order.totalCents, order.currency),
++    total: formatMoney(order.totalAmountCents, order.currency),
+     itemCount: order.items.reduce((sum, item) => sum + item.quantity, 0),
+     placedOn: order.placedAt.slice(0, 10),
+   };
+@@ -68,5 +68,5 @@
+ export function totalSpentCents(orders: Order[]): number {
+   return orders
+     .filter((order) => order.status !== "cancelled")
+-    .reduce((sum, order) => sum + order.totalCents, 0);
++    .reduce((sum, order) => sum + order.totalAmountCents, 0);
+ }
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff 99ad3d88929f78130ea1d6e19d592a8e34dd8a9c22759b8dfe398a0bc1dcaba6 in approval.json.
+gate: defer (diff SHA-256 99ad3d88929f78130ea1d6e19d592a8e34dd8a9c22759b8dfe398a0bc1dcaba6)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

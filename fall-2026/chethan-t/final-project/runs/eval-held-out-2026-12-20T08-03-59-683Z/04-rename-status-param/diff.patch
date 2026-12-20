@@ -1,0 +1,12 @@
+diff --git a/src/api/client.ts b/src/api/client.ts
+--- a/src/api/client.ts
++++ b/src/api/client.ts
+@@ -52,7 +52,7 @@
+       return request<User>(`/users/${encodeURIComponent(userId)}`);
+     },
+     listUserOrders(userId, options = {}) {
+-      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : "";
++      const query = options.status ? `?orderStatus=${encodeURIComponent(options.status)}` : "";
+       return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);
+     },
+     createOrder(order) {

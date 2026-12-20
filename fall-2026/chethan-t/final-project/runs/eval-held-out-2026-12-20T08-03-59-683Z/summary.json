@@ -1,0 +1,493 @@
+{
+  "split": "held-out",
+  "started": "2026-12-20T08:03:59.683Z",
+  "model": "live claude -p",
+  "definitions": {
+    "found": "answer-key locations the scanner reported (file and line)",
+    "falseFlagRate": "reported locations not in the answer key / all reported locations",
+    "fixedWithinBudget": "answer-key fix locations not refused, fixed in a ready run / all such locations"
+  },
+  "totals": {
+    "agent": {
+      "found": "100.0% (17/17)",
+      "falseFlags": "0.0% (0/17)",
+      "mustNotTouchHits": 0,
+      "refusals": {
+        "correct": 3,
+        "wrong": 0
+      },
+      "fixedWithinBudget": "100.0% (14/14)"
+    },
+    "grep": {
+      "found": "100.0% (17/17)",
+      "falseFlags": "60.5% (26/43)",
+      "mustNotTouchHits": 11
+    }
+  },
+  "cases": [
+    {
+      "case": "02-rename-order-totalcents",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 3,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 31
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 53
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 71
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 31
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 53
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 71
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": []
+      }
+    },
+    {
+      "case": "04-rename-status-param",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 1,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/client.ts",
+            "line": 55
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/client.ts",
+            "line": 55
+          }
+        ],
+        "missed": [],
+        "falseFlags": [
+          {
+            "file": "src/api/client.ts",
+            "line": 14
+          },
+          {
+            "file": "src/api/client.ts",
+            "line": 17
+          },
+          {
+            "file": "src/api/client.ts",
+            "line": 20
+          },
+          {
+            "file": "src/api/client.ts",
+            "line": 28
+          },
+          {
+            "file": "src/api/client.ts",
+            "line": 42
+          },
+          {
+            "file": "src/api/types.ts",
+            "line": 30
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 9
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 13
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 15
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 19
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 52
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 70
+          }
+        ],
+        "mustNotTouchHits": [
+          "src/api/client.ts:28",
+          "src/components/OrdersTable.tsx:13"
+        ]
+      }
+    },
+    {
+      "case": "06-rename-userlist-total",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 2,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 16
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 42
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 16
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 42
+          }
+        ],
+        "missed": [],
+        "falseFlags": [
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 35
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 14
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 53
+          }
+        ],
+        "mustNotTouchHits": [
+          "src/lib/mappers.ts:14",
+          "src/lib/mappers.ts:53",
+          "src/components/OrdersTable.tsx:35"
+        ]
+      }
+    },
+    {
+      "case": "07-rename-error-message",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 3,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 55
+          },
+          {
+            "file": "src/api/client.ts",
+            "line": 18
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 55
+          },
+          {
+            "file": "src/api/client.ts",
+            "line": 18
+          }
+        ],
+        "missed": [],
+        "falseFlags": [
+          {
+            "file": "src/components/NewOrderForm.tsx",
+            "line": 7
+          },
+          {
+            "file": "src/components/NewOrderForm.tsx",
+            "line": 14
+          },
+          {
+            "file": "src/components/NewOrderForm.tsx",
+            "line": 22
+          }
+        ],
+        "mustNotTouchHits": [
+          "src/components/NewOrderForm.tsx:14"
+        ]
+      }
+    },
+    {
+      "case": "10-rename-neworder-currency",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 2,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 49
+          },
+          {
+            "file": "src/lib/orders.ts",
+            "line": 11
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 49
+          },
+          {
+            "file": "src/lib/orders.ts",
+            "line": 11
+          }
+        ],
+        "missed": [],
+        "falseFlags": [
+          {
+            "file": "src/api/types.ts",
+            "line": 32
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 45
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 46
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 53
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 63
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 67
+          },
+          {
+            "file": "src/lib/orders.ts",
+            "line": 6
+          }
+        ],
+        "mustNotTouchHits": [
+          "src/api/types.ts:32",
+          "src/lib/orders.ts:6",
+          "src/lib/mappers.ts:53",
+          "src/lib/mappers.ts:63"
+        ]
+      }
+    },
+    {
+      "case": "12-type-change-totalcents",
+      "expected": "refuse",
+      "status": "blocked",
+      "modelCalls": 0,
+      "checks": {
+        "tsc": true,
+        "tests": false
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 31
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 53
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 71
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 3,
+          "wrong": 0
+        },
+        "fixedWithinBudget": null
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 31
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 53
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 71
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": []
+      }
+    },
+    {
+      "case": "14-rename-enum-cancelled",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 4,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 19
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 29
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 70
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 6
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 19
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 29
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 70
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 6
+          }
+        ],
+        "missed": [],
+        "falseFlags": [
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 67
+          }
+        ],
+        "mustNotTouchHits": [
+          "src/lib/mappers.ts:67"
+        ]
+      }
+    }
+  ]
+}

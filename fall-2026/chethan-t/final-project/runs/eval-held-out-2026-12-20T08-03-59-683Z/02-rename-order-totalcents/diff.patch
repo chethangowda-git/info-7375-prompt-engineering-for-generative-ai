@@ -1,0 +1,31 @@
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -28,7 +28,7 @@
+   id: string;
+   userId: string;
+   status: OrderStatus;
+-  totalCents: number;
++  totalAmountCents: number;
+   currency: string;
+   placedAt: string;
+   items: OrderItem[];
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -50,7 +50,7 @@
+   return {
+     id: order.id,
+     statusLabel: STATUS_LABELS[order.status],
+-    total: formatMoney(order.totalCents, order.currency),
++    total: formatMoney(order.totalAmountCents, order.currency),
+     itemCount: order.items.reduce((sum, item) => sum + item.quantity, 0),
+     placedOn: order.placedAt.slice(0, 10),
+   };
+@@ -68,5 +68,5 @@
+ export function totalSpentCents(orders: Order[]): number {
+   return orders
+     .filter((order) => order.status !== "cancelled")
+-    .reduce((sum, order) => sum + order.totalCents, 0);
++    .reduce((sum, order) => sum + order.totalAmountCents, 0);
+ }

@@ -1,0 +1,80 @@
+[
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/api/client.ts",
+    "line": 14,
+    "text": "  readonly status: number;"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/api/client.ts",
+    "line": 17,
+    "text": "  constructor(status: number, body: ApiErrorBody) {"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/api/client.ts",
+    "line": 20,
+    "text": "    this.status = status;"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/api/client.ts",
+    "line": 28,
+    "text": "  listUserOrders(userId: string, options?: { status?: OrderStatus }): Promise<OrderList>;"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/api/client.ts",
+    "line": 42,
+    "text": "      throw new ApiError(response.status, body as ApiErrorBody);"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/api/client.ts",
+    "line": 55,
+    "text": "      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : \"\";"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/api/types.ts",
+    "line": 30,
+    "text": "  status: OrderStatus;"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 9,
+    "text": "  const [status, setStatus] = useState<OrderStatus | \"\">(\"\");"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 13,
+    "text": "    const options = status ? { status } : {};"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 15,
+    "text": "  }, [client, userId, status]);"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 19,
+    "text": "      <select value={status} onChange={(e) => setStatus(e.target.value as OrderStatus | \"\")}>"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/lib/mappers.ts",
+    "line": 52,
+    "text": "    statusLabel: STATUS_LABELS[order.status],"
+  },
+  {
+    "changeId": "parameter-renamed:GET /users/{userId}/orders:status->orderStatus",
+    "file": "src/lib/mappers.ts",
+    "line": 70,
+    "text": "    .filter((order) => order.status !== \"cancelled\")"
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "runId": "14-rename-enum-cancelled",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "kind": "enum-value-renamed",
+      "class": "fix",
+      "oldName": "cancelled",
+      "newName": "canceled",
+      "schema": "OrderStatus",
+      "target": "enum",
+      "detail": "OrderStatus: enum value \"cancelled\" renamed to \"canceled\" (x-enum-renames)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/api/types.ts",
+      "line": 19,
+      "text": "export type OrderStatus = \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\";"
+    },
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/components/OrdersTable.tsx",
+      "line": 6,
+      "text": "const STATUS_FILTERS: OrderStatus[] = [\"pending\", \"shipped\", \"delivered\", \"cancelled\"];"
+    },
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/lib/mappers.ts",
+      "line": 29,
+      "text": "  cancelled: \"Cancelled\","
+    },
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/lib/mappers.ts",
+      "line": 70,
+      "text": "    .filter((order) => order.status !== \"cancelled\")"
+    }
+  ],
+  "attempts": {
+    "src/api/types.ts:19:enum-value-renamed:OrderStatus:cancelled->canceled": 1,
+    "src/components/OrdersTable.tsx:6:enum-value-renamed:OrderStatus:cancelled->canceled": 1,
+    "src/lib/mappers.ts:29:enum-value-renamed:OrderStatus:cancelled->canceled": 1,
+    "src/lib/mappers.ts:70:enum-value-renamed:OrderStatus:cancelled->canceled": 1
+  },
+  "outcomes": [
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/api/types.ts",
+      "line": 19,
+      "text": "export type OrderStatus = \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\";",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/components/OrdersTable.tsx",
+      "line": 6,
+      "text": "const STATUS_FILTERS: OrderStatus[] = [\"pending\", \"shipped\", \"delivered\", \"cancelled\"];",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/lib/mappers.ts",
+      "line": 29,
+      "text": "  cancelled: \"Cancelled\",",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+      "file": "src/lib/mappers.ts",
+      "line": 70,
+      "text": "    .filter((order) => order.status !== \"cancelled\")",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    }
+  ],
+  "budgetUsed": {
+    "modelCalls": 4,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": true,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\n 9 pass\n 0 fail\n 23 expect() calls\nRan 9 tests across 1 file. [30.00ms]"
+    }
+  },
+  "status": "ready",
+  "diffSha256": "6303c3d2abd57446f882011d88194f25eb22063c98c3ee5b27807a0fcb8278d9",
+  "decision": "defer"
+}

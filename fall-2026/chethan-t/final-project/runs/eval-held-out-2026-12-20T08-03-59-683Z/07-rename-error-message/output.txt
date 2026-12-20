@@ -1,0 +1,68 @@
+run 07-rename-error-message
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/07-rename-error-message.yaml
+model: injected
+spec diff: 1 change(s)
+  [fix] property-renamed:Error:message->detail — Error.message renamed to detail (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-07-rename-error-message-MOiqgL
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 2 location(s)
+  src/api/client.ts:18 [property-renamed:Error:message->detail] super(body.message);
+  src/api/types.ts:55 [property-renamed:Error:message->detail] message: string;
+src/api/client.ts:18 [property-renamed:Error:message->detail]: attempt 1: applied "    super(body.message);" -> "    super(body.detail);"
+src/api/client.ts:18 [property-renamed:Error:message->detail]: tsc after edit: fail (1 error(s) on this location)
+src/api/client.ts:18 [property-renamed:Error:message->detail]: attempt 2: model refused: Line 18 already uses the renamed field (body.detail), which is correct for the new spec. The TS2339 error comes from the ApiErrorBody type, which still declares 'message' instead of 'detail'. That type definition is not on this line. Reverting to body.message would compile but read a field the backend no longer sends, and casting body would hide the stale type. The fix belongs in the ApiErrorBody declaration (or the generated types), not on line 18.
+src/api/types.ts:55 [property-renamed:Error:message->detail]: attempt 1: applied "  message: string;" -> "  detail: string;"
+src/api/types.ts:55 [property-renamed:Error:message->detail]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 07-rename-error-message
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] property-renamed: Error.message -> detail   id=property-renamed:Error:message->detail
+         Error.message renamed to detail (x-renamed-from)
+
+Locations (2):
+  src/api/client.ts:18  FIXED  attempts=2  change=property-renamed:Error:message->detail
+      line: super(body.message);
+  src/api/types.ts:55  FIXED  attempts=1  change=property-renamed:Error:message->detail
+      line: message: string;
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 4d8313df438f7df2c5320ddb160d834706c7f38b8a72d88d6601ca6cc05470b6):
+diff --git a/src/api/client.ts b/src/api/client.ts
+--- a/src/api/client.ts
++++ b/src/api/client.ts
+@@ -15,7 +15,7 @@
+   readonly code: string;
+ 
+   constructor(status: number, body: ApiErrorBody) {
+-    super(body.message);
++    super(body.detail);
+     this.name = "ApiError";
+     this.status = status;
+     this.code = body.code;
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -52,5 +52,5 @@
+ 
+ export interface ApiErrorBody {
+   code: string;
+-  message: string;
++  detail: string;
+ }
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff 4d8313df438f7df2c5320ddb160d834706c7f38b8a72d88d6601ca6cc05470b6 in approval.json.
+gate: defer (diff SHA-256 4d8313df438f7df2c5320ddb160d834706c7f38b8a72d88d6601ca6cc05470b6)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

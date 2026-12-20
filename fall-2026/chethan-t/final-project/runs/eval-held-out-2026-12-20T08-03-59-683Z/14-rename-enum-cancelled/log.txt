@@ -1,0 +1,27 @@
+2026-12-20T08:04:42.817Z run 14-rename-enum-cancelled
+2026-12-20T08:04:42.817Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T08:04:42.817Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T08:04:42.817Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/14-rename-enum-cancelled.yaml
+2026-12-20T08:04:42.817Z model: injected
+2026-12-20T08:04:42.822Z spec diff: 1 change(s)
+2026-12-20T08:04:42.823Z   [fix] enum-value-renamed:OrderStatus:cancelled->canceled — OrderStatus: enum value "cancelled" renamed to "canceled" (x-enum-renames)
+2026-12-20T08:04:42.826Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-14-rename-enum-cancelled-XrSY1c
+2026-12-20T08:04:42.826Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T08:04:43.001Z scanner: 4 location(s)
+2026-12-20T08:04:43.001Z   src/api/types.ts:19 [enum-value-renamed:OrderStatus:cancelled->canceled] export type OrderStatus = "pending" | "shipped" | "delivered" | "cancelled";
+2026-12-20T08:04:43.001Z   src/components/OrdersTable.tsx:6 [enum-value-renamed:OrderStatus:cancelled->canceled] const STATUS_FILTERS: OrderStatus[] = ["pending", "shipped", "delivered", "cancelled"];
+2026-12-20T08:04:43.001Z   src/lib/mappers.ts:29 [enum-value-renamed:OrderStatus:cancelled->canceled] cancelled: "Cancelled",
+2026-12-20T08:04:43.001Z   src/lib/mappers.ts:70 [enum-value-renamed:OrderStatus:cancelled->canceled] .filter((order) => order.status !== "cancelled")
+2026-12-20T08:04:46.236Z src/api/types.ts:19 [enum-value-renamed:OrderStatus:cancelled->canceled]: attempt 1: applied "export type OrderStatus = \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\";" -> "export type OrderStatus = \"pending\" | \"shipped\" | \"delivered\" | \"canceled\";"
+2026-12-20T08:04:46.356Z src/api/types.ts:19 [enum-value-renamed:OrderStatus:cancelled->canceled]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T08:04:49.536Z src/components/OrdersTable.tsx:6 [enum-value-renamed:OrderStatus:cancelled->canceled]: attempt 1: applied "const STATUS_FILTERS: OrderStatus[] = [\"pending\", \"shipped\", \"delivered\", \"cancelled\"];" -> "const STATUS_FILTERS: OrderStatus[] = [\"pending\", \"shipped\", \"delivered\", \"canceled\"];"
+2026-12-20T08:04:49.650Z src/components/OrdersTable.tsx:6 [enum-value-renamed:OrderStatus:cancelled->canceled]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T08:04:53.117Z src/lib/mappers.ts:29 [enum-value-renamed:OrderStatus:cancelled->canceled]: attempt 1: applied "  cancelled: \"Cancelled\"," -> "  canceled: \"Cancelled\","
+2026-12-20T08:04:53.233Z src/lib/mappers.ts:29 [enum-value-renamed:OrderStatus:cancelled->canceled]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T08:04:56.098Z src/lib/mappers.ts:70 [enum-value-renamed:OrderStatus:cancelled->canceled]: attempt 1: applied "    .filter((order) => order.status !== \"cancelled\")" -> "    .filter((order) => order.status !== \"canceled\")"
+2026-12-20T08:04:56.209Z src/lib/mappers.ts:70 [enum-value-renamed:OrderStatus:cancelled->canceled]: tsc after edit: pass
+2026-12-20T08:04:56.334Z final checks: tsc pass, tests pass
+2026-12-20T08:04:56.524Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T08:04:56.524Z gate: defer (diff SHA-256 6303c3d2abd57446f882011d88194f25eb22063c98c3ee5b27807a0fcb8278d9)
+2026-12-20T08:04:56.524Z deferred: run stopped; log and state kept
+2026-12-20T08:04:56.526Z scratch copy removed (run ended without --keep)

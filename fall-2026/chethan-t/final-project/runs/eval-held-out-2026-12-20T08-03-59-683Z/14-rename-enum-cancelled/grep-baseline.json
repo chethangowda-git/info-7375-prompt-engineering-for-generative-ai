@@ -1,0 +1,32 @@
+[
+  {
+    "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+    "file": "src/api/types.ts",
+    "line": 19,
+    "text": "export type OrderStatus = \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\";"
+  },
+  {
+    "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 6,
+    "text": "const STATUS_FILTERS: OrderStatus[] = [\"pending\", \"shipped\", \"delivered\", \"cancelled\"];"
+  },
+  {
+    "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+    "file": "src/lib/mappers.ts",
+    "line": 29,
+    "text": "  cancelled: \"Cancelled\","
+  },
+  {
+    "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+    "file": "src/lib/mappers.ts",
+    "line": 67,
+    "text": "/** Total spend across orders, excluding cancelled ones. Assumes one currency. */"
+  },
+  {
+    "changeId": "enum-value-renamed:OrderStatus:cancelled->canceled",
+    "file": "src/lib/mappers.ts",
+    "line": 70,
+    "text": "    .filter((order) => order.status !== \"cancelled\")"
+  }
+]

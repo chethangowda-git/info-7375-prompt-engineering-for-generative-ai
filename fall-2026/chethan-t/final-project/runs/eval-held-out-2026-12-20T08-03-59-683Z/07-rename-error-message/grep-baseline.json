@@ -1,0 +1,32 @@
+[
+  {
+    "changeId": "property-renamed:Error:message->detail",
+    "file": "src/api/client.ts",
+    "line": 18,
+    "text": "    super(body.message);"
+  },
+  {
+    "changeId": "property-renamed:Error:message->detail",
+    "file": "src/api/types.ts",
+    "line": 55,
+    "text": "  message: string;"
+  },
+  {
+    "changeId": "property-renamed:Error:message->detail",
+    "file": "src/components/NewOrderForm.tsx",
+    "line": 7,
+    "text": "  const [message, setMessage] = useState(\"\");"
+  },
+  {
+    "changeId": "property-renamed:Error:message->detail",
+    "file": "src/components/NewOrderForm.tsx",
+    "line": 14,
+    "text": "      setMessage(err instanceof Error ? err.message : \"Something went wrong\");"
+  },
+  {
+    "changeId": "property-renamed:Error:message->detail",
+    "file": "src/components/NewOrderForm.tsx",
+    "line": 22,
+    "text": "      <p>{message}</p>"
+  }
+]

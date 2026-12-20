@@ -1,0 +1,18 @@
+2026-12-20T08:04:10.263Z run 04-rename-status-param
+2026-12-20T08:04:10.263Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T08:04:10.263Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T08:04:10.263Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/held-out/04-rename-status-param.yaml
+2026-12-20T08:04:10.263Z model: injected
+2026-12-20T08:04:10.267Z spec diff: 1 change(s)
+2026-12-20T08:04:10.267Z   [fix] parameter-renamed:GET /users/{userId}/orders:status->orderStatus — GET /users/{userId}/orders: query parameter status renamed to orderStatus (x-renamed-from)
+2026-12-20T08:04:10.272Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-04-rename-status-param-1Qvn9n
+2026-12-20T08:04:10.272Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T08:04:10.425Z scanner: 1 location(s)
+2026-12-20T08:04:10.425Z   src/api/client.ts:55 [parameter-renamed:GET /users/{userId}/orders:status->orderStatus] const query = options.status ? `?status=${encodeURIComponent(options.status)}` : "";
+2026-12-20T08:04:14.606Z src/api/client.ts:55 [parameter-renamed:GET /users/{userId}/orders:status->orderStatus]: attempt 1: applied "      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : \"\";" -> "      const query = options.status ? `?orderStatus=${encodeURIComponent(options.status)}` : \"\";"
+2026-12-20T08:04:14.729Z src/api/client.ts:55 [parameter-renamed:GET /users/{userId}/orders:status->orderStatus]: tsc after edit: pass
+2026-12-20T08:04:14.845Z final checks: tsc pass, tests pass
+2026-12-20T08:04:14.998Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T08:04:14.998Z gate: defer (diff SHA-256 882ec830d2d8e0966720325d2eb9e498eab60ed84591d1adea3c27952b124783)
+2026-12-20T08:04:14.998Z deferred: run stopped; log and state kept
+2026-12-20T08:04:15.000Z scratch copy removed (run ended without --keep)
