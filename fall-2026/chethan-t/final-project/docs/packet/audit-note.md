@@ -9,3 +9,58 @@ predictions of the weaknesses a critique will find.
 - Each split was run live once; variation in the model's answers is untested.
 - The scanner is untested on destructuring, dynamic property access and similar patterns.
 - The app is small and SYNTHETIC; results may not hold on real codebases.
+
+## Findings judged by the owner
+
+Written 2026-12-20T09:29:07Z, after reading `runs/review/review-2026-12-20T09-21-52Z.md` and before any fix.
+Judgments and actions are the owner's. Finding IDs are the reviewer's.
+
+### Genuine, to be fixed in code
+
+| ID | Finding (reviewer's summary) | Action |
+|---|---|---|
+| H2 | A multi-line `after` is accepted, so edits can land outside scanner-confirmed lines | Fix in code: `after` must be one line (amendment A2) |
+| H3 | Refuse-class changes with no scan target leave the run `ready` and approvable | Fix in code: any refuse-class change makes the run partial and is shown at the gate (A2) |
+| H5 | A refusal after a location was fixed is dropped (held-out 07) | Fix in code: record it and show it at the gate (A2) |
+| M5 | The gate does not need a human (`echo approve \|` works) | Fix in code: approve requires an interactive terminal; tests inject input (A2) |
+| M11 | Live eval runs are logged as `model: injected` | Fix in code: logs say "live" for live runs (A2) |
+
+### Genuine, to be fixed in docs
+
+| ID | Finding (reviewer's summary) | Action |
+|---|---|---|
+| H1 | README "Not run" list is out of date (held-out, sandbox-init, PR did run) | Update README to match the run folders |
+| H4 | Held-out case 07 depends on amendment A1, which came from its file name | Report held-out with and without case 07; mark 07 as contaminated |
+| H6 | The "beat grep on found breaks" criterion was not met (tie) and not reported | State in the evidence that the criterion was NOT met |
+| H7 | SOURCES.md, evidence.md, STRANGER-RUN.md are cited but missing | Write SOURCES.md and evidence.md; mark the stranger run as not done |
+| M2 | Citation and "zero edits outside confirmed lines" thresholds are not measured by the eval | Report how they were checked, and what was not measured |
+| M4 | The PR run has no console output or PR URL in its run folder | Save the owner's terminal output and the PR URL in the run folder |
+| M7 | Replay does not check prompts; README replay claims have no saved folders | Describe replay's limit; tie README claims to saved evidence |
+| M9 | The premortem's live drift case (dev 08) never happened in a live run | Say so in the evidence |
+| L2 | `blocked` is also used when checks pass but fix locations remain | Document the meaning in the docs |
+| L6 | `--run-id` is used but not in CONTRACT §1 | Document it |
+
+### Genuine, reported as known limits
+
+| ID | Finding (reviewer's summary) |
+|---|---|
+| M3 | The refusal score does not count an expected refusal that was edited instead |
+| M6 | The approval binds the diff text only (no runId, status or base commit; approval.json not re-read) |
+| M8 | The controlled failure repeats one canned answer; R5.4 check 4 is not exercised there |
+| M10 | The per-edit tsc check gives little signal when consumers precede the types file |
+| L3 | Remaining locations are computed by count subtraction, not set matching |
+| L5 | Per-edit error feedback is filtered to the location's lines, not the whole file |
+
+### Partly genuine (labeling only)
+
+| ID | Finding | Judgment |
+|---|---|---|
+| M1 | Failure-case count not supported | The failure cases are 09, 11, 13 (dev) and 10, 12, 14 (held-out), but they were not labeled anywhere. Action: label them. |
+
+### False positive
+
+| ID | Finding | Reason |
+|---|---|---|
+| L1 | README claims 129 tests; reviewer counted 127 | 129 tests did run (`bun test`); the reviewer had no shell |
+| L4 | Brief says no failing fix reaches the gate | A blocked run reaches the gate but can never be approved |
+| L7 | Exceptions to the build rules | These are disclosures, not weaknesses |
