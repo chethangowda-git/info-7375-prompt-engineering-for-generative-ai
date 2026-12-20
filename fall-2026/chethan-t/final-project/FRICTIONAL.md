@@ -54,8 +54,12 @@ Factual entries only. Drafted by Claude Code (entries 1–3 on 2026-12-19 and 20
 - **Record in this folder:** `docs/packet/brief.md`, dated 2026-12-19 (`537552be`): "Replaces
   the earlier vendor-API version of this project." The October and November versions are not
   in this folder.
-- **From Claude:** the repo does not record what Claude suggested about scope; the scope
-  choices were the owner's.
+- **From Claude (owner's account of the claude.ai chat, 2026-12-18 to 2026-12-20):**
+  - Rejected: switching to the owner's job-search agent because of the deadline.
+  - Rejected: writing the scanner in Rust (too slow, in the owner's judgment).
+  - Accepted: cutting scope; keeping a single agent; moving the gate after the fix, so the owner
+    approves the exact diff; adding a refuse path; adding dry-run and replay modes.
+  - Choosing the owner's own backend → frontend over vendor APIs was the owner's decision.
 
 ## 5. The first commits landed on the JS1 branch
 
@@ -70,6 +74,9 @@ Factual entries only. Drafted by Claude Code (entries 1–3 on 2026-12-19 and 20
   reset. That session ended at 23:51Z with no recorded result. The final project was started
   again in a new session from `final-project.zip` (unzipped 2026-12-20T00:24Z) and committed
   fresh as `537552be`.
+- **Where it stands (owner's account):** the two commits exist only in the old local repo in
+  `~/Documents` and were never pushed; `origin/js1-chethan-g` is unaffected. Whether the local
+  cleanup finished is unverified, and the owner is leaving it that way.
 - **From Claude:** rejected where Claude put the commits (the checked-out branch); accepted
   Claude's proposed worktree + mixed reset over `reset --hard`.
 
@@ -131,16 +138,18 @@ Factual entries only. Drafted by Claude Code (entries 1–3 on 2026-12-19 and 20
 
 ## 10. The decision changed from Ship to Narrow
 
-- **What happened (owner's account):** the owner's decision changed from Ship to Narrow after
-  weighing the evidence. The earlier Ship decision is not recorded in this folder. Narrow is
-  recorded in `docs/packet/transfer-reflection.md` (`c9c2054d`, 2026-12-20): ship only for
+- **What happened (owner's account of the claude.ai chat):** the owner's first decision was
+  Ship. Claude in chat pushed back because the evidence did not support it: one SYNTHETIC app, a
+  tie with grep on recall, and limited live runs. The owner agreed and chose Narrow. The earlier
+  Ship decision is not recorded in this folder. Narrow is recorded in `docs/packet/transfer-reflection.md` (`c9c2054d`, 2026-12-20): ship only for
   TypeScript frontends with hand-written types and specs that declare renames, and refuse
   everything else.
 - **What was done:** Claude Code wrote the decision down with three changes: "one live run per
   split" became "held-out once, dev twice with identical answers" (dev did run twice); a line
   was added to `evidence.md` so the scanner reason had evidence to cite; and a note says that
   turning away other frontends is a scope rule, not a check in the code.
-- **From Claude:** the owner has not yet said whether they accept those three changes.
+- **From Claude:** accepted the chat's pushback on Ship; accepted all three of Claude Code's
+  changes when writing up Narrow.
 
 ## 11. The premortem's recovery: SEEDED refusals accepted, no rerun
 
