@@ -1,0 +1,73 @@
+{
+  "runId": "09-rename-order-placedat",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "property-renamed:Order:placedAt->createdAt",
+      "kind": "property-renamed",
+      "class": "fix",
+      "oldName": "placedAt",
+      "newName": "createdAt",
+      "schema": "Order",
+      "target": "property",
+      "detail": "Order.placedAt renamed to createdAt (x-renamed-from)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "property-renamed:Order:placedAt->createdAt",
+      "file": "src/api/types.ts",
+      "line": 33,
+      "text": "  placedAt: string;"
+    },
+    {
+      "changeId": "property-renamed:Order:placedAt->createdAt",
+      "file": "src/lib/mappers.ts",
+      "line": 55,
+      "text": "    placedOn: order.placedAt.slice(0, 10),"
+    }
+  ],
+  "attempts": {
+    "src/api/types.ts:33:property-renamed:Order:placedAt->createdAt": 1,
+    "src/lib/mappers.ts:55:property-renamed:Order:placedAt->createdAt": 1
+  },
+  "outcomes": [
+    {
+      "changeId": "property-renamed:Order:placedAt->createdAt",
+      "file": "src/api/types.ts",
+      "line": 33,
+      "text": "  placedAt: string;",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "property-renamed:Order:placedAt->createdAt",
+      "file": "src/lib/mappers.ts",
+      "line": 55,
+      "text": "    placedOn: order.placedAt.slice(0, 10),",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    }
+  ],
+  "budgetUsed": {
+    "modelCalls": 2,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": true,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\n 9 pass\n 0 fail\n 23 expect() calls\nRan 9 tests across 1 file. [27.00ms]"
+    }
+  },
+  "status": "ready",
+  "diffSha256": "837e08dcbd78b4bb5911da6620297f8a796d54adb3a69afc0c640996cf96acbb",
+  "decision": "defer"
+}

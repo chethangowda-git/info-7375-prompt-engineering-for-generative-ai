@@ -1,0 +1,69 @@
+run 05-rename-item-unitprice
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/05-rename-item-unitprice.yaml
+model: injected
+spec diff: 1 change(s)
+  [fix] property-renamed:OrderItem:unitPriceCents->priceCents — OrderItem.unitPriceCents renamed to priceCents (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-05-rename-item-unitprice-x7LNLo
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 2 location(s)
+  src/api/types.ts:24 [property-renamed:OrderItem:unitPriceCents->priceCents] unitPriceCents: number;
+  src/lib/mappers.ts:63 [property-renamed:OrderItem:unitPriceCents->priceCents] unitPrice: formatMoney(item.unitPriceCents, order.currency),
+src/api/types.ts:24 [property-renamed:OrderItem:unitPriceCents->priceCents]: attempt 1: applied "  unitPriceCents: number;" -> "  priceCents: number;"
+src/api/types.ts:24 [property-renamed:OrderItem:unitPriceCents->priceCents]: tsc after edit: fail (0 error(s) on this location)
+src/lib/mappers.ts:63 [property-renamed:OrderItem:unitPriceCents->priceCents]: attempt 1: applied "    unitPrice: formatMoney(item.unitPriceCents, order.currency)," -> "    unitPrice: formatMoney(item.priceCents, order.currency),"
+src/lib/mappers.ts:63 [property-renamed:OrderItem:unitPriceCents->priceCents]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 05-rename-item-unitprice
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] property-renamed: OrderItem.unitPriceCents -> priceCents   id=property-renamed:OrderItem:unitPriceCents->priceCents
+         OrderItem.unitPriceCents renamed to priceCents (x-renamed-from)
+
+Locations (2):
+  src/api/types.ts:24  FIXED  attempts=1  change=property-renamed:OrderItem:unitPriceCents->priceCents
+      line: unitPriceCents: number;
+  src/lib/mappers.ts:63  FIXED  attempts=1  change=property-renamed:OrderItem:unitPriceCents->priceCents
+      line: unitPrice: formatMoney(item.unitPriceCents, order.currency),
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 cf3b43ffc1c0deada46b8c3bf696510c64abfb533c51f1a3502c6eea92d7656b):
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -21,7 +21,7 @@
+ export interface OrderItem {
+   sku: string;
+   quantity: number;
+-  unitPriceCents: number;
++  priceCents: number;
+ }
+ 
+ export interface Order {
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -60,7 +60,7 @@
+   return order.items.map((item) => ({
+     sku: item.sku,
+     quantity: item.quantity,
+-    unitPrice: formatMoney(item.unitPriceCents, order.currency),
++    unitPrice: formatMoney(item.priceCents, order.currency),
+   }));
+ }
+ 
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff cf3b43ffc1c0deada46b8c3bf696510c64abfb533c51f1a3502c6eea92d7656b in approval.json.
+gate: defer (diff SHA-256 cf3b43ffc1c0deada46b8c3bf696510c64abfb533c51f1a3502c6eea92d7656b)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

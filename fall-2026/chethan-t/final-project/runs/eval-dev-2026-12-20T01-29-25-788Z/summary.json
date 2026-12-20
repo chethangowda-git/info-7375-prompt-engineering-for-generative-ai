@@ -1,0 +1,394 @@
+{
+  "split": "dev",
+  "started": "2026-12-20T01:29:25.788Z",
+  "model": "live claude -p",
+  "definitions": {
+    "found": "answer-key locations the scanner reported (file and line)",
+    "falseFlagRate": "reported locations not in the answer key / all reported locations",
+    "fixedWithinBudget": "answer-key fix locations not refused, fixed in a ready run / all such locations"
+  },
+  "totals": {
+    "agent": {
+      "found": "100.0% (13/13)",
+      "falseFlags": "0.0% (0/13)",
+      "mustNotTouchHits": 0,
+      "refusals": {
+        "correct": 2,
+        "wrong": 0
+      },
+      "fixedWithinBudget": "100.0% (11/11)"
+    },
+    "grep": {
+      "found": "100.0% (13/13)",
+      "falseFlags": "50.0% (13/26)",
+      "mustNotTouchHits": 4
+    }
+  },
+  "cases": [
+    {
+      "case": "01-rename-user-fullname",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 2,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 9
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 35
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 9
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 35
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": []
+      }
+    },
+    {
+      "case": "03-rename-orders-path",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 1,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/client.ts",
+            "line": 56
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/client.ts",
+            "line": 56
+          }
+        ],
+        "missed": [],
+        "falseFlags": [
+          {
+            "file": "src/api/client.ts",
+            "line": 59
+          },
+          {
+            "file": "src/api/types.ts",
+            "line": 38
+          },
+          {
+            "file": "src/components/NewOrderForm.tsx",
+            "line": 3
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 10
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 14
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 29
+          },
+          {
+            "file": "src/components/OrdersTable.tsx",
+            "line": 42
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 67
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 68
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 69
+          }
+        ],
+        "mustNotTouchHits": [
+          "src/api/client.ts:59"
+        ]
+      }
+    },
+    {
+      "case": "05-rename-item-unitprice",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 2,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 24
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 63
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 24
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 63
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": []
+      }
+    },
+    {
+      "case": "08-rename-fullname-and-email",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 4,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 8
+          },
+          {
+            "file": "src/api/types.ts",
+            "line": 9
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 35
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 36
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 8
+          },
+          {
+            "file": "src/api/types.ts",
+            "line": 9
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 35
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 36
+          }
+        ],
+        "missed": [],
+        "falseFlags": [
+          {
+            "file": "src/components/UserCard.tsx",
+            "line": 9
+          },
+          {
+            "file": "src/components/UserList.tsx",
+            "line": 12
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 7
+          }
+        ],
+        "mustNotTouchHits": [
+          "src/lib/mappers.ts:7",
+          "src/components/UserCard.tsx:9",
+          "src/components/UserList.tsx:12"
+        ]
+      }
+    },
+    {
+      "case": "09-rename-order-placedat",
+      "expected": "fix",
+      "status": "ready",
+      "modelCalls": 2,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 33
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 55
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": 1
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 33
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 55
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": []
+      }
+    },
+    {
+      "case": "11-remove-user-role",
+      "expected": "refuse",
+      "status": "blocked",
+      "modelCalls": 0,
+      "checks": {
+        "tsc": true,
+        "tests": false
+      },
+      "agent": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 10
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 37
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 2,
+          "wrong": 0
+        },
+        "fixedWithinBudget": null
+      },
+      "grep": {
+        "found": [
+          {
+            "file": "src/api/types.ts",
+            "line": 10
+          },
+          {
+            "file": "src/lib/mappers.ts",
+            "line": 37
+          }
+        ],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": []
+      }
+    },
+    {
+      "case": "13-add-user-phone",
+      "expected": "no-change",
+      "status": "ready",
+      "modelCalls": 0,
+      "checks": {
+        "tsc": true,
+        "tests": true
+      },
+      "agent": {
+        "found": [],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": [],
+        "refusals": {
+          "correct": 0,
+          "wrong": 0
+        },
+        "fixedWithinBudget": null
+      },
+      "grep": {
+        "found": [],
+        "missed": [],
+        "falseFlags": [],
+        "mustNotTouchHits": []
+      }
+    }
+  ]
+}

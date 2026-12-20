@@ -1,0 +1,24 @@
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -30,7 +30,7 @@
+   status: OrderStatus;
+   totalCents: number;
+   currency: string;
+-  placedAt: string;
++  createdAt: string;
+   items: OrderItem[];
+ }
+ 
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -52,7 +52,7 @@
+     statusLabel: STATUS_LABELS[order.status],
+     total: formatMoney(order.totalCents, order.currency),
+     itemCount: order.items.reduce((sum, item) => sum + item.quantity, 0),
+-    placedOn: order.placedAt.slice(0, 10),
++    placedOn: order.createdAt.slice(0, 10),
+   };
+ }
+ 

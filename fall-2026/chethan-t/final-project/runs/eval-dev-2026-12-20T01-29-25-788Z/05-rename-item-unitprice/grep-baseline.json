@@ -1,0 +1,14 @@
+[
+  {
+    "changeId": "property-renamed:OrderItem:unitPriceCents->priceCents",
+    "file": "src/api/types.ts",
+    "line": 24,
+    "text": "  unitPriceCents: number;"
+  },
+  {
+    "changeId": "property-renamed:OrderItem:unitPriceCents->priceCents",
+    "file": "src/lib/mappers.ts",
+    "line": 63,
+    "text": "    unitPrice: formatMoney(item.unitPriceCents, order.currency),"
+  }
+]

@@ -1,0 +1,36 @@
+run 13-add-user-phone
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/13-add-user-phone.yaml
+model: injected
+spec diff: 1 change(s)
+  [ignore] property-added-optional:User:->phone — User.phone: optional property added
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-13-add-user-phone-7ehhq9
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 0 location(s)
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 13-add-user-phone
+Status: ready
+========================================================================
+
+Changes (1):
+  [ignore] property-added-optional: User.(none) -> phone   id=property-added-optional:User:->phone
+         User.phone: optional property added
+
+Locations (0):
+  (none)
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855):
+(empty: no file changed)
+--auto-defer: recording defer without asking.
+Recorded defer for diff e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 in approval.json.
+gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

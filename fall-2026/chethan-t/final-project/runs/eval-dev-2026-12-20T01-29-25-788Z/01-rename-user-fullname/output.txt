@@ -1,0 +1,69 @@
+run 01-rename-user-fullname
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/01-rename-user-fullname.yaml
+model: injected
+spec diff: 1 change(s)
+  [fix] property-renamed:User:fullName->name — User.fullName renamed to name (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-01-rename-user-fullname-HUUE29
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 2 location(s)
+  src/api/types.ts:9 [property-renamed:User:fullName->name] fullName: string;
+  src/lib/mappers.ts:35 [property-renamed:User:fullName->name] displayName: user.fullName,
+src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 1: applied "  fullName: string;" -> "  name: string;"
+src/api/types.ts:9 [property-renamed:User:fullName->name]: tsc after edit: fail (0 error(s) on this location)
+src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 1: applied "    displayName: user.fullName," -> "    displayName: user.name,"
+src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 01-rename-user-fullname
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] property-renamed: User.fullName -> name   id=property-renamed:User:fullName->name
+         User.fullName renamed to name (x-renamed-from)
+
+Locations (2):
+  src/api/types.ts:9  FIXED  attempts=1  change=property-renamed:User:fullName->name
+      line: fullName: string;
+  src/lib/mappers.ts:35  FIXED  attempts=1  change=property-renamed:User:fullName->name
+      line: displayName: user.fullName,
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 7f65b4879092c5dffe9ee8c08b418da14223560a027e10844df82ea2c70383ca):
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -6,7 +6,7 @@
+ export interface User {
+   id: string;
+   email: string;
+-  fullName: string;
++  name: string;
+   role: UserRole;
+   createdAt: string;
+ }
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -32,7 +32,7 @@
+ export function toUserSummary(user: User): UserSummary {
+   return {
+     id: user.id,
+-    displayName: user.fullName,
++    displayName: user.name,
+     email: user.email,
+     isAdmin: user.role === "admin",
+   };
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff 7f65b4879092c5dffe9ee8c08b418da14223560a027e10844df82ea2c70383ca in approval.json.
+gate: defer (diff SHA-256 7f65b4879092c5dffe9ee8c08b418da14223560a027e10844df82ea2c70383ca)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

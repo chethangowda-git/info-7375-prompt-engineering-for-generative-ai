@@ -1,0 +1,14 @@
+[
+  {
+    "changeId": "property-renamed:User:fullName->name",
+    "file": "src/api/types.ts",
+    "line": 9,
+    "text": "  fullName: string;"
+  },
+  {
+    "changeId": "property-renamed:User:fullName->name",
+    "file": "src/lib/mappers.ts",
+    "line": 35,
+    "text": "    displayName: user.fullName,"
+  }
+]

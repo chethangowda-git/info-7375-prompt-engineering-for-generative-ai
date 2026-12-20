@@ -1,0 +1,68 @@
+[
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/api/client.ts",
+    "line": 56,
+    "text": "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/api/client.ts",
+    "line": 59,
+    "text": "      return request<Order>(\"/orders\", {"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/api/types.ts",
+    "line": 38,
+    "text": "  orders: Order[];"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/components/NewOrderForm.tsx",
+    "line": 3,
+    "text": "import { buildNewOrder } from \"../lib/orders\";"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 10,
+    "text": "  const [orders, setOrders] = useState<Order[]>([]);"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 14,
+    "text": "    client.listUserOrders(userId, options).then((list) => setOrders(list.orders));"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 29,
+    "text": "          {orders.map((order) => {"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/components/OrdersTable.tsx",
+    "line": 42,
+    "text": "      <p>Spent: {formatMoney(totalSpentCents(orders), \"USD\")}</p>"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/lib/mappers.ts",
+    "line": 67,
+    "text": "/** Total spend across orders, excluding cancelled ones. Assumes one currency. */"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/lib/mappers.ts",
+    "line": 68,
+    "text": "export function totalSpentCents(orders: Order[]): number {"
+  },
+  {
+    "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+    "file": "src/lib/mappers.ts",
+    "line": 69,
+    "text": "  return orders"
+  }
+]
