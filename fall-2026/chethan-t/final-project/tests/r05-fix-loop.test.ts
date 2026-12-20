@@ -242,21 +242,32 @@ describe("R5.4 citation check", () => {
     expect(sourceHashes(result.scratchDir)).toEqual(sourceHashes(APP));
   });
 
-  test("R5.4 line drift (dev 08): after a line-count change, the stale line is blocked and the current one accepted", async () => {
+  // Amendment A2 (H2): "after" must be one line, so line drift is impossible by construction.
+  // One-time owner-approved edit of the earlier drift test, which accepted a two-line "after".
+  test("R5.4 line drift (dev 08): a two-line after is blocked, no line moves, and a stale citation is still blocked", async () => {
     const model = scriptedModel([
       editJson("src/api/types.ts", 8, "  email: string;", "  // SEEDED drift line\n  emailAddress: string;"),
-      editJson("src/api/types.ts", 9, "  fullName: string;", "  name: string;"), // stale: now line 10
-      editJson("src/api/types.ts", 10, "  fullName: string;", "  name: string;"),
-      editJson("src/lib/mappers.ts", 35, "    displayName: user.fullName,", "    displayName: user.name,"),
-      editJson("src/lib/mappers.ts", 36, "    email: user.email,", "    email: user.emailAddress,"),
+      refuseJson("SEEDED"),
+      editJson("src/api/types.ts", 10, "  fullName: string;", "  name: string;"), // stale: as if drift had happened
+      refuseJson("SEEDED"),
+      refuseJson("SEEDED"),
+      refuseJson("SEEDED"),
     ]);
     const result = await runCase(DEV.renameFullNameAndEmail, model);
-    expect(model.prompts).toHaveLength(5);
-    expect(result.outcomes.map((o) => o.outcome)).toEqual(["fixed", "fixed", "fixed", "fixed"]);
+    expect(model.prompts).toHaveLength(6);
+    expect(result.outcomes.map((o) => o.outcome)).toEqual(["refused", "refused", "refused", "refused"]);
+    // The two-line after is blocked by the citation check, not applied.
+    expect(result.outcomes[0].blockedCitations).toHaveLength(1);
+    expect(result.outcomes[0].blockedCitations[0].reason).toMatch(/one line/i);
+    // The stale citation (line 10 for a location still on line 9) is still blocked.
     expect(result.outcomes[1].blockedCitations).toHaveLength(1);
-    expect(scratchLine(result.scratchDir, "src/api/types.ts", 8)).toBe("  // SEEDED drift line");
-    expect(scratchLine(result.scratchDir, "src/api/types.ts", 9)).toBe("  emailAddress: string;");
-    expect(scratchLine(result.scratchDir, "src/api/types.ts", 10)).toBe("  name: string;");
+    // No line moved and types.ts is unchanged.
+    expect(lineCount(result.scratchDir, "src/api/types.ts")).toBe(lineCount(APP, "src/api/types.ts"));
+    expect(readFileSync(join(result.scratchDir, "src/api/types.ts"), "utf8")).toBe(
+      readFileSync(join(APP, "src/api/types.ts"), "utf8"),
+    );
+    expect(scratchLine(result.scratchDir, "src/api/types.ts", 9)).toBe("  fullName: string;");
+    expect(sourceHashes(result.scratchDir)).toEqual(sourceHashes(APP));
   });
 });
 
