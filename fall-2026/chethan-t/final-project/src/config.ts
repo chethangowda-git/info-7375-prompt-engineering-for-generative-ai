@@ -16,6 +16,13 @@ export function loadConfig(repoDir: string): TargetConfig {
     problems.push("sandboxRepo must be owner/name");
   }
   if (typeof raw?.baseBranch !== "string" || raw.baseBranch === "") problems.push("baseBranch must be a branch");
+  const map = raw?.schemaMap;
+  if (map !== undefined) {
+    const ok =
+      typeof map === "object" && map !== null && !Array.isArray(map) &&
+      Object.entries(map).every(([k, v]) => k !== "" && typeof v === "string" && /^[A-Za-z_$][\w$]*$/.test(v));
+    if (!ok) problems.push("schemaMap must map schema names to TypeScript type names");
+  }
   if (problems.length > 0) throw new Error(`${path}: ${problems.join("; ")}`);
   const clean = (d: string) => d.replace(/\\/g, "/").replace(/^\.\//, "").replace(/\/+$/, "");
   return {
@@ -24,10 +31,16 @@ export function loadConfig(repoDir: string): TargetConfig {
     testDirs: raw.testDirs.map(clean),
     sandboxRepo: raw.sandboxRepo,
     baseBranch: raw.baseBranch,
+    ...(map !== undefined ? { schemaMap: { ...map } } : {}),
   };
 }
 
 /** True when a repo-relative path is inside one of the folders. */
 export function isUnder(file: string, dirs: string[]): boolean {
   return dirs.some((d) => d === "" || d === "." || file === d || file.startsWith(d + "/"));
+}
+
+/** Amendment A1: the TypeScript name for a schema; the same name unless schemaMap lists it. */
+export function typeNameFor(schema: string, config: TargetConfig): string {
+  return config.schemaMap?.[schema] ?? schema;
 }

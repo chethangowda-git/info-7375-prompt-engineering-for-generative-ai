@@ -36,6 +36,8 @@ export interface TargetConfig {
   testDirs: string[];
   sandboxRepo: string;
   baseBranch: string;
+  /** Amendment A1: schema name -> interface or type alias name, when they differ. */
+  schemaMap?: Record<string, string>;
 }
 
 /** R4.2: a scanner-confirmed location. `file` is relative to the repo, with `/`. */

@@ -12,7 +12,7 @@ import {
   type TypeAliasDeclaration,
   type TypeChecker,
 } from "ts-morph";
-import { isUnder } from "./config";
+import { isUnder, typeNameFor } from "./config";
 import type { ChangeRecord, Location, TargetConfig } from "./types";
 
 /** R4.1: a ts-morph Project built from the target's own tsconfig.json. */
@@ -40,6 +40,7 @@ export function targetOf(change: ChangeRecord): ChangeRecord["target"] {
 }
 
 interface ScanContext {
+  config: TargetConfig;
   checker: TypeChecker;
   typesFile: SourceFile | undefined;
   files: Array<{ sf: SourceFile; rel: string; lines: string[] }>;
@@ -85,7 +86,7 @@ function coversEnum(t: Type | undefined, enumValues: Set<string>): boolean {
 
 function scanProperty(ctx: ScanContext, change: ChangeRecord, push: (hit: Hit) => void): void {
   const name = change.oldName;
-  const iface = change.schema ? ctx.typesFile?.getInterface(change.schema) : undefined;
+  const iface = change.schema ? ctx.typesFile?.getInterface(typeNameFor(change.schema, ctx.config)) : undefined;
   if (!name || !iface) return;
   const member = iface.getProperty(name);
 
@@ -152,7 +153,9 @@ function scanProperty(ctx: ScanContext, change: ChangeRecord, push: (hit: Hit) =
 
 function scanEnum(ctx: ScanContext, change: ChangeRecord, push: (hit: Hit) => void): void {
   const value = change.oldName;
-  const alias: TypeAliasDeclaration | undefined = change.schema ? ctx.typesFile?.getTypeAlias(change.schema) : undefined;
+  const alias: TypeAliasDeclaration | undefined = change.schema
+    ? ctx.typesFile?.getTypeAlias(typeNameFor(change.schema, ctx.config))
+    : undefined;
   if (value === null || !alias) return;
   const enumValues = stringLiterals(alias.getType());
   const inAlias = (node: Node) => node.getAncestors().some((a) => a.compilerNode === alias.compilerNode);
@@ -289,6 +292,7 @@ export function scan(opts: { repoDir: string; config: TargetConfig; changes: Cha
     .map(({ sf, rel }) => ({ sf, rel, lines: sf.getFullText().split("\n").map((l) => l.replace(/\r$/, "")) }));
 
   const ctx: ScanContext = {
+    config,
     checker: project.getTypeChecker(),
     typesFile: project.getSourceFile(join(repoDir, config.typesFile)),
     files,
