@@ -1,0 +1,4 @@
+# Only the tool's own tests. The SYNTHETIC app's tests in fixtures/app/tests run inside its
+# scratch copies, never from here.
+[test]
+root = "tests"

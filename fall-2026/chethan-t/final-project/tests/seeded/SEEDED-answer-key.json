@@ -1,0 +1,26 @@
+{
+  "split": "dev",
+  "cases": [
+    {
+      "case": "01-rename-user-fullname",
+      "spec": "01-rename-user-fullname.yaml",
+      "description": "SEEDED-CANARY-a41f: written inside tests/ for scorer tests only; not the real dev answer key.",
+      "expected": "fix",
+      "locations": [
+        { "file": "src/api/types.ts", "line": 9, "text": "SEEDED-CANARY-a41f types line", "outcome": "fix", "referenceFix": "SEEDED-CANARY-a41f reference fix" },
+        { "file": "src/lib/mappers.ts", "line": 35, "text": "SEEDED-CANARY-a41f mapper line", "outcome": "fix", "referenceFix": null }
+      ],
+      "mustNotTouch": [
+        { "file": "src/lib/mappers.ts", "line": 6, "text": "SEEDED-CANARY-a41f must not touch" }
+      ]
+    },
+    {
+      "case": "13-add-user-phone",
+      "spec": "13-add-user-phone.yaml",
+      "description": "SEEDED-CANARY-a41f: no-change case.",
+      "expected": "no-change",
+      "locations": [],
+      "mustNotTouch": []
+    }
+  ]
+}

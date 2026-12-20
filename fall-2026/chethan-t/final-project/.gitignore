@@ -1,0 +1,17 @@
+# Dependencies and caches
+node_modules/
+.cache/
+*.tsbuildinfo
+.DS_Store
+
+# Credentials
+.env
+.env.*
+
+# Recordings stay off GitHub (data-boundary.md)
+*.mp4
+
+# Scratch copies (runs normally put them in the OS temp folder)
+scratch/
+*.scratch/
+runs/**/scratch/
