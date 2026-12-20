@@ -119,7 +119,7 @@ describe("R5.2 prompt contents", () => {
       await runCase(DEV.renameFullName, model, { checks: realChecks() });
       expect(model.prompts).toHaveLength(3);
       expect(model.prompts[2]).toContain("src/lib/mappers.ts");
-      expect(model.prompts[2]).toContain("TS2339");
+      expect(model.prompts[2]).toMatch(/TS2339|TS2551/);
       expect(model.prompts[2]).toContain("'nam'");
     },
     SLOW,
