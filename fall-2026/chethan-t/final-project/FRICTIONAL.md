@@ -56,7 +56,8 @@ Factual entries only. Drafted by Claude Code (entries 1–3 on 2026-12-19 and 20
   in this folder.
 - **From Claude (owner's account of the claude.ai chat, 2026-12-18 to 2026-12-20):**
   - Rejected: switching to the owner's job-search agent because of the deadline.
-  - Rejected: writing the scanner in Rust (too slow, in the owner's judgment).
+  - Withdrawn by Claude: Claude suggested writing the scanner in Rust, then withdrew the
+    suggestion itself because of the deadline. The owner did not reject it.
   - Accepted: cutting scope; keeping a single agent; moving the gate after the fix, so the owner
     approves the exact diff; adding a refuse path; adding dry-run and replay modes.
   - Choosing the owner's own backend → frontend over vendor APIs was the owner's decision.
