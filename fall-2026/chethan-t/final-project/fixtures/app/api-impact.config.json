@@ -1,0 +1,7 @@
+{
+  "typesFile": "src/api/types.ts",
+  "sourceDirs": ["src"],
+  "testDirs": ["tests"],
+  "sandboxRepo": "chethangowda-git/api-impact-sandbox",
+  "baseBranch": "main"
+}

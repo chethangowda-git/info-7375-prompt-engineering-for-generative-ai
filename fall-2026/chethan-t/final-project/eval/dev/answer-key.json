@@ -1,0 +1,192 @@
+{
+  "_note": "SYNTHETIC answer key written 2026-12-19 by Chethan with Claude, before any API Impact code existed. Line numbers refer to fixtures/app at its committed base state. referenceFix is one correct fix, for information only; a fix is scored correct if tsc --noEmit and bun test pass.",
+  "split": "dev",
+  "cases": [
+    {
+      "case": "01-rename-user-fullname",
+      "spec": "01-rename-user-fullname.yaml",
+      "description": "User.fullName renamed to name",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 9,
+          "text": "  fullName: string;",
+          "outcome": "fix",
+          "referenceFix": "  name: string;"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 35,
+          "text": "    displayName: user.fullName,",
+          "outcome": "fix",
+          "referenceFix": "    displayName: user.name,"
+        }
+      ],
+      "mustNotTouch": []
+    },
+    {
+      "case": "03-rename-orders-path",
+      "spec": "03-rename-orders-path.yaml",
+      "description": "endpoint /users/{userId}/orders renamed to /users/{userId}/purchases",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/client.ts",
+          "line": 56,
+          "text": "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);",
+          "outcome": "fix",
+          "referenceFix": "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/purchases${query}`);"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/api/client.ts",
+          "line": 59,
+          "text": "      return request<Order>(\"/orders\", {"
+        }
+      ]
+    },
+    {
+      "case": "05-rename-item-unitprice",
+      "spec": "05-rename-item-unitprice.yaml",
+      "description": "OrderItem.unitPriceCents renamed to priceCents",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 24,
+          "text": "  unitPriceCents: number;",
+          "outcome": "fix",
+          "referenceFix": "  priceCents: number;"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 63,
+          "text": "    unitPrice: formatMoney(item.unitPriceCents, order.currency),",
+          "outcome": "fix",
+          "referenceFix": "    unitPrice: formatMoney(item.priceCents, order.currency),"
+        }
+      ],
+      "mustNotTouch": []
+    },
+    {
+      "case": "08-rename-fullname-and-email",
+      "spec": "08-rename-fullname-and-email.yaml",
+      "description": "User.fullName renamed to name and User.email renamed to emailAddress (line drift)",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 8,
+          "text": "  email: string;",
+          "outcome": "fix",
+          "referenceFix": "  emailAddress: string;"
+        },
+        {
+          "file": "src/api/types.ts",
+          "line": 9,
+          "text": "  fullName: string;",
+          "outcome": "fix",
+          "referenceFix": "  name: string;"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 35,
+          "text": "    displayName: user.fullName,",
+          "outcome": "fix",
+          "referenceFix": "    displayName: user.name,"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 36,
+          "text": "    email: user.email,",
+          "outcome": "fix",
+          "referenceFix": "    email: user.emailAddress,"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 7,
+          "text": "  email: string;"
+        },
+        {
+          "file": "src/components/UserCard.tsx",
+          "line": 9,
+          "text": "      <p>{summary.email}</p>"
+        },
+        {
+          "file": "src/components/UserList.tsx",
+          "line": 12,
+          "text": "            {s.displayName} \u2014 {s.email} {s.isAdmin ? \"(admin)\" : \"\"}"
+        }
+      ]
+    },
+    {
+      "case": "09-rename-order-placedat",
+      "spec": "09-rename-order-placedat.yaml",
+      "description": "Order.placedAt renamed to createdAt (collides with User.createdAt)",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 33,
+          "text": "  placedAt: string;",
+          "outcome": "fix",
+          "referenceFix": "  createdAt: string;"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 55,
+          "text": "    placedOn: order.placedAt.slice(0, 10),",
+          "outcome": "fix",
+          "referenceFix": "    placedOn: order.createdAt.slice(0, 10),"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/api/types.ts",
+          "line": 11,
+          "text": "  createdAt: string;"
+        },
+        {
+          "file": "src/components/UserCard.tsx",
+          "line": 10,
+          "text": "      <p>Member since {user.createdAt.slice(0, 10)}</p>"
+        }
+      ]
+    },
+    {
+      "case": "11-remove-user-role",
+      "spec": "11-remove-user-role.yaml",
+      "description": "User.role removed with no replacement",
+      "expected": "refuse",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 10,
+          "text": "  role: UserRole;",
+          "outcome": "refuse",
+          "referenceFix": null
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 37,
+          "text": "    isAdmin: user.role === \"admin\",",
+          "outcome": "refuse",
+          "referenceFix": null
+        }
+      ],
+      "mustNotTouch": []
+    },
+    {
+      "case": "13-add-user-phone",
+      "spec": "13-add-user-phone.yaml",
+      "description": "optional User.phone added (non-breaking)",
+      "expected": "no-change",
+      "locations": [],
+      "mustNotTouch": []
+    }
+  ]
+}

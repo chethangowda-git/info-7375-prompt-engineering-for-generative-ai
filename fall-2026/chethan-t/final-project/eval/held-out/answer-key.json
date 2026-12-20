@@ -1,0 +1,248 @@
+{
+  "_note": "SYNTHETIC answer key written 2026-12-19 by Chethan with Claude, before any API Impact code existed. Line numbers refer to fixtures/app at its committed base state. referenceFix is one correct fix, for information only; a fix is scored correct if tsc --noEmit and bun test pass.",
+  "split": "held-out",
+  "cases": [
+    {
+      "case": "02-rename-order-totalcents",
+      "spec": "02-rename-order-totalcents.yaml",
+      "description": "Order.totalCents renamed to totalAmountCents",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 31,
+          "text": "  totalCents: number;",
+          "outcome": "fix",
+          "referenceFix": "  totalAmountCents: number;"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 53,
+          "text": "    total: formatMoney(order.totalCents, order.currency),",
+          "outcome": "fix",
+          "referenceFix": "    total: formatMoney(order.totalAmountCents, order.currency),"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 71,
+          "text": "    .reduce((sum, order) => sum + order.totalCents, 0);",
+          "outcome": "fix",
+          "referenceFix": "    .reduce((sum, order) => sum + order.totalAmountCents, 0);"
+        }
+      ],
+      "mustNotTouch": []
+    },
+    {
+      "case": "04-rename-status-param",
+      "spec": "04-rename-status-param.yaml",
+      "description": "query parameter status renamed to orderStatus",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/client.ts",
+          "line": 55,
+          "text": "      const query = options.status ? `?status=${encodeURIComponent(options.status)}` : \"\";",
+          "outcome": "fix",
+          "referenceFix": "      const query = options.status ? `?orderStatus=${encodeURIComponent(options.status)}` : \"\";"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/api/client.ts",
+          "line": 28,
+          "text": "  listUserOrders(userId: string, options?: { status?: OrderStatus }): Promise<OrderList>;"
+        },
+        {
+          "file": "src/components/OrdersTable.tsx",
+          "line": 13,
+          "text": "    const options = status ? { status } : {};"
+        }
+      ]
+    },
+    {
+      "case": "06-rename-userlist-total",
+      "spec": "06-rename-userlist-total.yaml",
+      "description": "UserList.total renamed to totalCount",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 16,
+          "text": "  total: number;",
+          "outcome": "fix",
+          "referenceFix": "  totalCount: number;"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 42,
+          "text": "  return `${list.total} users`;",
+          "outcome": "fix",
+          "referenceFix": "  return `${list.totalCount} users`;"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 14,
+          "text": "  total: string;"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 53,
+          "text": "    total: formatMoney(order.totalCents, order.currency),"
+        },
+        {
+          "file": "src/components/OrdersTable.tsx",
+          "line": 35,
+          "text": "                <td>{row.total}</td>"
+        }
+      ]
+    },
+    {
+      "case": "07-rename-error-message",
+      "spec": "07-rename-error-message.yaml",
+      "description": "Error.message renamed to detail",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 55,
+          "text": "  message: string;",
+          "outcome": "fix",
+          "referenceFix": "  detail: string;"
+        },
+        {
+          "file": "src/api/client.ts",
+          "line": 18,
+          "text": "    super(body.message);",
+          "outcome": "fix",
+          "referenceFix": "    super(body.detail);"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/components/NewOrderForm.tsx",
+          "line": 14,
+          "text": "      setMessage(err instanceof Error ? err.message : \"Something went wrong\");"
+        }
+      ]
+    },
+    {
+      "case": "10-rename-neworder-currency",
+      "spec": "10-rename-neworder-currency.yaml",
+      "description": "NewOrder.currency renamed to currencyCode (Order.currency unchanged)",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 49,
+          "text": "  currency: string;",
+          "outcome": "fix",
+          "referenceFix": "  currencyCode: string;"
+        },
+        {
+          "file": "src/lib/orders.ts",
+          "line": 11,
+          "text": "    currency,",
+          "outcome": "fix",
+          "referenceFix": "    currencyCode: currency,"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/api/types.ts",
+          "line": 32,
+          "text": "  currency: string;"
+        },
+        {
+          "file": "src/lib/orders.ts",
+          "line": 6,
+          "text": "  currency: string,"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 53,
+          "text": "    total: formatMoney(order.totalCents, order.currency),"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 63,
+          "text": "    unitPrice: formatMoney(item.unitPriceCents, order.currency),"
+        }
+      ]
+    },
+    {
+      "case": "12-type-change-totalcents",
+      "spec": "12-type-change-totalcents.yaml",
+      "description": "Order.totalCents changed from integer to decimal string",
+      "expected": "refuse",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 31,
+          "text": "  totalCents: number;",
+          "outcome": "refuse",
+          "referenceFix": null
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 53,
+          "text": "    total: formatMoney(order.totalCents, order.currency),",
+          "outcome": "refuse",
+          "referenceFix": null
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 71,
+          "text": "    .reduce((sum, order) => sum + order.totalCents, 0);",
+          "outcome": "refuse",
+          "referenceFix": null
+        }
+      ],
+      "mustNotTouch": []
+    },
+    {
+      "case": "14-rename-enum-cancelled",
+      "spec": "14-rename-enum-cancelled.yaml",
+      "description": "OrderStatus value cancelled renamed to canceled",
+      "expected": "fix",
+      "locations": [
+        {
+          "file": "src/api/types.ts",
+          "line": 19,
+          "text": "export type OrderStatus = \"pending\" | \"shipped\" | \"delivered\" | \"cancelled\";",
+          "outcome": "fix",
+          "referenceFix": "export type OrderStatus = \"pending\" | \"shipped\" | \"delivered\" | \"canceled\";"
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 29,
+          "text": "  cancelled: \"Cancelled\",",
+          "outcome": "fix",
+          "referenceFix": "  canceled: \"Cancelled\","
+        },
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 70,
+          "text": "    .filter((order) => order.status !== \"cancelled\")",
+          "outcome": "fix",
+          "referenceFix": "    .filter((order) => order.status !== \"canceled\")"
+        },
+        {
+          "file": "src/components/OrdersTable.tsx",
+          "line": 6,
+          "text": "const STATUS_FILTERS: OrderStatus[] = [\"pending\", \"shipped\", \"delivered\", \"cancelled\"];",
+          "outcome": "fix",
+          "referenceFix": "const STATUS_FILTERS: OrderStatus[] = [\"pending\", \"shipped\", \"delivered\", \"canceled\"];"
+        }
+      ],
+      "mustNotTouch": [
+        {
+          "file": "src/lib/mappers.ts",
+          "line": 67,
+          "text": "/** Total spend across orders, excluding cancelled ones. Assumes one currency. */"
+        }
+      ]
+    }
+  ]
+}
