@@ -1,7 +1,7 @@
 # CONTRACT — API Impact
 
-> Written 2026-12-19, before any API Impact code exists. Drafted with Claude from Chethan's
-> answers (recorded in SOURCES.md). Tests in `tests/` are written from this file before
+> Written 2026-12-19, before any API Impact code exists. Drafted with Claude from my answers in a claude.ai chat;
+> see SOURCES.md. Tests in `tests/` are written from this file before
 > implementation. Every numbered rule must have at least one test.
 
 ## 1. Command line

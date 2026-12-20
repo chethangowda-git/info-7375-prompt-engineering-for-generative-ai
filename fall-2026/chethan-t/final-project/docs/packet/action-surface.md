@@ -1,7 +1,7 @@
 # Action-Surface Map — API Impact
 
-> Written 2026-12-19, before any code exists. Drafted with Claude from Chethan's answers
-> (recorded in SOURCES.md). Every rule marked **enforced** must have a test.
+> Written 2026-12-19, before any code exists. Drafted with Claude from my answers in a claude.ai chat;
+> see SOURCES.md. Every rule marked **enforced** must have a test.
 
 ## Who holds authority
 

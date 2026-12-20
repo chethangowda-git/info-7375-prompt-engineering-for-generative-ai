@@ -1,7 +1,7 @@
 # Data Boundary — API Impact
 
-> Written 2026-12-19, before any code exists. Drafted with Claude from Chethan's answers
-> (recorded in SOURCES.md).
+> Written 2026-12-19, before any code exists. Drafted with Claude from my answers in a claude.ai chat;
+> see SOURCES.md.
 
 Labels: **public**, **synthetic**, **internal**, **personal**, **unknown**.
 Rule: only public and synthetic content is ever sent to the model or committed.

@@ -1,7 +1,7 @@
 # Brief — API Impact
 
-> Written 2026-12-19, before any code exists. Drafted with Claude from Chethan's answers
-> (recorded in SOURCES.md). Replaces the earlier vendor-API version of this project.
+> Written 2026-12-19, before any code exists. Drafted with Claude from my answers in a claude.ai chat;
+> see SOURCES.md. Replaces the earlier vendor-API version of this project.
 
 ## The need
 

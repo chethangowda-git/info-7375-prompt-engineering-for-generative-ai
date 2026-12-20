@@ -1,7 +1,7 @@
 # Premortem — API Impact
 
-> Written 2026-12-19, before any code exists. Drafted with Claude from Chethan's answers
-> (recorded in SOURCES.md). This prediction must be committed before implementation starts.
+> Written 2026-12-19, before any code exists. Drafted with Claude from my answers in a claude.ai chat;
+> see SOURCES.md. This prediction must be committed before implementation starts.
 
 ## The failure I predict
 

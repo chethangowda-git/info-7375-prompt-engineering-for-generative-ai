@@ -4,8 +4,9 @@
 > metadata. The owner has not yet reviewed this draft. The packet files
 > ([`brief.md`](docs/packet/brief.md), [`action-surface.md`](docs/packet/action-surface.md),
 > [`data-boundary.md`](docs/packet/data-boundary.md), [`premortem.md`](docs/packet/premortem.md))
-> and [`CONTRACT.md`](CONTRACT.md) say they were "drafted with Claude from Chethan's answers
-> (recorded in SOURCES.md)": this file is that record.
+> and [`CONTRACT.md`](CONTRACT.md) say they were "drafted with Claude from my answers in a
+> claude.ai chat; see SOURCES.md": this file says who wrote what. The chat answers themselves
+> are not in the repo.
 
 ## Who wrote what
 
@@ -19,7 +20,8 @@ and Claude Code working in this folder.
 - The design of the 14 SYNTHETIC cases (7 dev, 7 held-out) and the choice of failure cases:
   09, 11, 13 (dev) and 10, 12, 14 (held-out).
 - Every decision recorded in the repo: the one-time exceptions (r05 line 122, amendment A1,
-  creating `docs/packet/audit-note.md`, amendment A2, the drift-test edit), approval of the live
+  creating `docs/packet/audit-note.md`, amendment A2, the drift-test edit, the wording of the
+  "drafted with Claude" line in five owner files), approval of the live
   `claude -p` command and the reviewer command, the instruction to run held-out once, and the
   pushes.
 - The four predictions and the judgment of all 25 review findings in
