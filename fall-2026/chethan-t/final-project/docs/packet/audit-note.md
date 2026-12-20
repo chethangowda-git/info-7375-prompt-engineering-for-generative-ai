@@ -79,3 +79,19 @@ Drafted 2026-12-20 by Claude Code from the run folders only; not yet reviewed by
 | dev 09, dev 13, held-out 10, held-out 14 | 09: 2 locations fixed on attempt 1, `ready`. 13: optional field added, change ignored, 0 locations, `ready`. 10: 2 fixed on attempt 1 (`currency,` → `currencyCode: currency,`), `ready`. 14: 4 fixed on attempt 1, `ready`. | Nothing failed in the runs. |
 | found-breaks criterion (both splits) | API Impact and grep both found every planted break: 13/13 (dev), 17/17 (held-out), 15/15 (held-out without 07). | The criterion "beats a grep baseline on found breaks" was **not met** (tie). |
 | SEEDED controlled failure (`runs/SEEDED-controlled-*`) | All 8 SEEDED citations blocked by the citation check; no file changed; diff empty; `blocked`. | The seeded citations failed, as designed; the check blocked every one. |
+
+## Gap Account
+
+Written 2026-12-20 from the owner's answer in chat. What the independent reviewer
+(`runs/review/review-2026-12-20T09-21-52Z.md`: read-only `claude -p` with Read, Grep and Glob, no
+shell) could never have found:
+
+- **Runtime behavior.** It could not run `bun test`, `tsc` or the model, so it saw nothing of
+  how the tool behaves when run, or how the model's answers vary. It said so itself ("I had no
+  shell"), and that is why it counted 127 tests where 129 ran (L1).
+- **Anything outside the repo.** It could not see the sandbox pull request on GitHub, the
+  claude.ai chat where the packet, cases and answer keys were written, or the owner at the gate.
+- **Its own blind spots.** It is the same model family as the builder (Claude), so it may share
+  the builder's blind spots.
+- **Whether the app is representative.** It cannot judge whether a SYNTHETIC app stands for real
+  codebases.

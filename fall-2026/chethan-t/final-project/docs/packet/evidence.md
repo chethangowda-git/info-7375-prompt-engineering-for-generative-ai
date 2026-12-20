@@ -29,6 +29,7 @@ Evidence is split by where it came from:
 | 09:29:07 | owner's judgments of the 25 findings | `87d250e5` |
 | after 09:29 | amendment A2: failing tests, then implementation | `80fae31b`, `2c38cad0`, `0b5d2159` |
 | 09:38:58–09:39:35 | live dev evaluation (after A2) | `b66f7824` |
+| 10:07 | owner's review of the SEEDED controlled-failure runs (§4) | recorded in this file |
 
 The held-out evaluation and the PR run both predate amendment A2.
 
@@ -149,6 +150,9 @@ For the SEEDED controlled failure, Claude Code hashed `fixtures/app` (excluding
 
 - The refusal score does not count an expected refusal that was edited instead (M3).
 - Remaining fix locations are counted by subtraction, not matched one by one (L3).
+- The scanner has code for destructured bindings and element access (`src/scanner.ts:123`,
+  `src/scanner.ts:141`), but no test and no eval case destructures a changed API field or reads
+  one by dynamic access. The fixture app destructures only component props.
 - Per-edit `tsc` feedback is filtered to the location's lines (L5); when the types file is
   edited before its consumers, per-edit `tsc` reports `fail (0 error(s) on this location)`,
   which says little (M10). The PR run shows it three times.
@@ -321,8 +325,8 @@ What the owner did, as recorded in the repo or in chat:
   and the judgment of every finding (09:29:07Z, before any fix). Claude Code wrote them down
   from the owner's chat messages.
 - **Approved in chat**: the live `claude -p` command, the reviewer command, the one-time
-  exceptions (r05 line 122, A1, A2, the drift-test edit, creating `audit-note.md`), and the
-  branch pushes.
+  exceptions (r05 line 122, A1, A2, the drift-test edit, creating `audit-note.md`, the wording
+  of the "drafted with Claude" line in five owner files), and the branch pushes.
 - **sandbox-init**: the owner saw the printed `gh` commands and typed `yes` as a chat message;
   Claude Code then ran `echo yes | bun run sandbox-init`. The sandbox repo
   `chethangowda-git/api-impact-sandbox` was created private, with `main` and initial commit
@@ -333,12 +337,14 @@ What the owner did, as recorded in the repo or in chat:
   approved hash, `diff.patch` and the PR's changed lines matched (see [`gates.md`](gates.md)).
   Draft PR: <https://github.com/chethangowda-git/api-impact-sandbox/pull/1>.
 - **Held-out**: the owner instructed Claude Code to run it once and not to rerun it.
+- **Controlled-failure review** (premortem "reviewed recovery"), 2026-12-20T10:07Z: the owner
+  reviewed `runs/SEEDED-controlled-line-past-end/` and `runs/SEEDED-controlled-before-mismatch/`
+  and reported, in chat, that every edit was blocked, no file changed, and the diff is empty. The
+  exact commands and output are in §2 ("Controlled failure (SEEDED)"). Both logs record
+  `gate: defer` and have no `publish:` line, so no pull request was opened.
 
 Not recorded, and not claimed:
 
-- The premortem's "reviewed recovery" (the owner reading the blocked-edit log of the controlled
-  failure and confirming no file changed) is not recorded anywhere. The SEEDED runs' outputs are
-  in `runs/`, but no record of the owner reviewing them exists.
 - The stranger run was not done. `STRANGER-RUN.md` does not exist.
 - No record shows a human reading the six `ready` held-out diffs or the dev diffs; the PR run's
   diff is the only one the owner approved.
