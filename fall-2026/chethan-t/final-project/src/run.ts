@@ -52,7 +52,8 @@ export async function runApiImpact(opts: RunOptions): Promise<RunResult> {
   rec.log(`repo: ${repo} (never modified; all work is in a scratch copy)`);
   rec.log(`old spec: ${resolve(opts.oldSpec)}`);
   rec.log(`new spec: ${resolve(opts.newSpec)}`);
-  rec.log(`model: ${opts.replay ? `replay from ${resolve(opts.replay)}` : opts.model ? "injected" : "live claude -p"}`);
+  // Amendment A2 (M11): name the model source; a live model passed in (as the evaluation does) says live.
+  rec.log(`model: ${opts.replay ? `replay from ${resolve(opts.replay)}` : opts.model ? (opts.model.label ?? "injected") : "live claude -p"}`);
 
   let scratchDir = "";
   let scratchRemoved = false;
@@ -104,7 +105,6 @@ export async function runApiImpact(opts: RunOptions): Promise<RunResult> {
       locations,
       model,
       checks,
-      rescan: () => scan({ repoDir: scratchDir, config, changes }),
       log: (l) => rec.log(l),
       saveExchange: (p, r) => rec.saveExchange(p, r),
     });
@@ -112,7 +112,10 @@ export async function runApiImpact(opts: RunOptions): Promise<RunResult> {
     // §6: stop condition (code).
     const fixIds = new Set(changes.filter((c) => c.class === "fix").map((c) => c.id));
     const rescan = scan({ repoDir: scratchDir, config, changes }).filter((l) => fixIds.has(l.changeId));
-    const refused = loop.outcomes.filter((o) => o.outcome === "refused").length;
+    // Amendment A2 (H3): every refuse-class change counts, even one with no scanned location.
+    const refusedChanges = changes.filter((c) => c.class === "refuse");
+    const unlocatedRefusals = refusedChanges.filter((c) => !locations.some((l) => l.changeId === c.id)).length;
+    const refused = loop.outcomes.filter((o) => o.outcome === "refused").length + unlocatedRefusals;
     const refusedFix = loop.outcomes.filter((o) => o.outcome === "refused" && fixIds.has(o.changeId)).length;
     const remainingFixLocations = Math.max(0, rescan.length - refusedFix);
     const status = decideStatus({
@@ -133,6 +136,7 @@ export async function runApiImpact(opts: RunOptions): Promise<RunResult> {
       locations,
       attempts: Object.fromEntries(loop.outcomes.map((o) => [`${o.file}:${o.line}:${o.changeId}`, o.attempts])),
       outcomes: loop.outcomes,
+      refusedChanges: refusedChanges.map((c) => c.id),
       budgetUsed: {
         modelCalls: loop.modelCalls,
         maxModelCalls: MAX_MODEL_CALLS_PER_RUN,
@@ -152,6 +156,8 @@ export async function runApiImpact(opts: RunOptions): Promise<RunResult> {
       summary: { runId, status, changes, outcomes: loop.outcomes, checks: loop.checks, diff },
       runDir,
       ask: opts.ask ?? (askOnStdin as Ask),
+      // Amendment A2 (M5): answers read from the real stdin can approve only at an interactive terminal.
+      requireInteractive: opts.ask === undefined,
       autoDefer: opts.autoDefer,
       out,
     });

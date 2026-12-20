@@ -59,6 +59,8 @@ export interface LocationOutcome extends Location {
   reason?: string;
   attempts: number;
   blockedCitations: BlockedCitation[];
+  /** Amendment A2 (H5): a refusal given on a retry after this location was already fixed. */
+  refusalAfterFix?: string;
 }
 
 export interface CheckResult {
@@ -75,6 +77,8 @@ export interface CheckRunner {
 /** The fix agent's only channel: text in, text out. */
 export interface ModelClient {
   complete(prompt: string): Promise<string>;
+  /** Amendment A2 (M11): where answers come from, for the run log ("live claude -p", "replay ..."). */
+  label?: string;
 }
 
 export interface ExecResult {

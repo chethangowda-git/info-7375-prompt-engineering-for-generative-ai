@@ -72,6 +72,10 @@ const toPosix = (p: string) => p.split(sep).join("/");
 
 /** R5.4: code checks a citation before any edit. */
 export function checkCitation(edit: EditAction, ctx: CitationContext): CitationResult {
+  // Amendment A2 (H2): one cited line is replaced by exactly one line, so line counts never change.
+  if (/[\r\n]/.test(edit.after)) {
+    return { ok: false, reason: `"after" must be one line (amendment A2); it contains a line break` };
+  }
   // 1. Inside the scratch copy, an existing file, not under testDirs (or node_modules).
   if (isAbsolute(edit.file)) return { ok: false, reason: `file ${edit.file} is an absolute path, outside the scratch copy` };
   const scratch = realpathSync(ctx.scratchDir);
@@ -151,13 +155,14 @@ interface LocationState {
   change: ChangeRecord;
   /** Current line number in the scratch copy. */
   line: number;
-  /** How many lines the location spans now (an edit may have split it). */
+  /** Lines the location spans: always 1, since edits are one line (amendment A2). */
   span: number;
   outcome: "pending" | "fixed" | "refused";
   reason?: string;
   attempts: number;
   blocked: BlockedCitation[];
   feedback?: string;
+  refusalAfterFix?: string;
 }
 
 export interface FixLoopOptions {
@@ -167,8 +172,6 @@ export interface FixLoopOptions {
   locations: Location[];
   model: ModelClient;
   checks: CheckRunner;
-  /** Reruns the scanner on the scratch copy (R5.4, after a line-count change). */
-  rescan: () => Location[];
   log: (line: string) => void;
   saveExchange: (prompt: string, response: string) => void;
 }
@@ -235,20 +238,6 @@ export async function runFixLoop(opts: FixLoopOptions): Promise<FixLoopResult> {
   let modelCalls = 0;
   const label = (st: LocationState) => `${st.location.file}:${st.line} [${st.change.id}]`;
 
-  /** Keeps every later location in the same file on its current line after an edit changed the count. */
-  function shiftAfter(st: LocationState, delta: number) {
-    for (const other of states) {
-      if (other !== st && other.location.file === st.location.file && other.line > st.line) other.line += delta;
-    }
-    const rescanned = opts.rescan();
-    log(`line count of ${st.location.file} changed by ${delta}; scanner rerun found ${rescanned.length} location(s)`);
-    for (const other of states) {
-      if (other.outcome !== "pending" || other.location.file !== st.location.file) continue;
-      const confirmed = rescanned.some((l) => l.changeId === other.change.id && l.file === other.location.file && l.line === other.line);
-      log(`  ${label(other)}: ${confirmed ? "confirmed by the rescan" : "WARNING: not confirmed by the rescan"}`);
-    }
-  }
-
   async function attempt(st: LocationState): Promise<void> {
     while (st.attempts < MAX_ATTEMPTS_PER_LOCATION) {
       if (modelCalls >= MAX_MODEL_CALLS_PER_RUN) {
@@ -272,6 +261,10 @@ export async function runFixLoop(opts: FixLoopOptions): Promise<FixLoopResult> {
         if (st.outcome === "pending") {
           st.outcome = "refused";
           st.reason = `model refused: ${parsed.value.reason}`;
+        } else {
+          // Amendment A2 (H5): the earlier edit stays in the file; the refusal is kept and shown.
+          st.refusalAfterFix = parsed.value.reason;
+          log(`${label(st)}: refusal recorded after the location was fixed; the earlier edit stays and is shown at the gate`);
         }
         return;
       }
@@ -288,21 +281,16 @@ export async function runFixLoop(opts: FixLoopOptions): Promise<FixLoopResult> {
         continue;
       }
 
-      // Apply: one cited line replaced by the answer's text.
+      // Apply: the cited line is replaced by the one-line answer (A2), so no line moves.
       const path = join(scratchDir, st.location.file);
       const text = readFileSync(path, "utf8");
       const lines = fileLines(text);
-      const replacement = edit.after.split("\n");
-      lines.splice(edit.line - 1, 1, ...replacement);
+      lines[edit.line - 1] = edit.after;
       writeFileSync(path, lines.join("\n") + (text.endsWith("\n") ? "\n" : ""));
       editedFiles.add(st.location.file);
-      // If the location had spanned several lines after an earlier split, only the cited line changed.
-      const delta = replacement.length - 1;
-      st.span = Math.max(1, st.span + delta);
       st.outcome = "fixed";
       st.reason = undefined;
       log(`${label(st)}: attempt ${st.attempts}: applied ${JSON.stringify(edit.before)} -> ${JSON.stringify(edit.after)}`);
-      if (delta !== 0) shiftAfter(st, delta);
 
       // R5.5: tsc after each applied edit; errors on this location's lines go back to the model.
       const tsc = await checks.tsc(scratchDir);
@@ -382,6 +370,7 @@ export async function runFixLoop(opts: FixLoopOptions): Promise<FixLoopResult> {
       blockedCitations: st.blocked,
     };
     if (st.outcome !== "fixed") o.reason = st.reason ?? "not attempted";
+    if (st.refusalAfterFix !== undefined) o.refusalAfterFix = st.refusalAfterFix;
     return o;
   });
   return { outcomes, modelCalls, editedFiles: [...editedFiles].sort(), checks: final };

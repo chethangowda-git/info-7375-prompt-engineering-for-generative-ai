@@ -26,11 +26,23 @@ export function renderGate(summary: GateSummary): string {
     out.push(`  ${o.file}:${o.line}  ${what}  attempts=${o.attempts}  change=${o.changeId}`);
     out.push(`      line: ${o.text.trim()}`);
     if (o.reason) out.push(`      refused: ${o.reason}`);
+    if (o.refusalAfterFix) out.push(`      refused after fix (the earlier edit stays): ${o.refusalAfterFix}`);
     for (const b of o.blockedCitations) {
       out.push(`      blocked citation${b.file ? ` ${b.file}:${b.line}` : ""}: ${b.reason}`);
     }
   }
   if (summary.outcomes.length === 0) out.push("  (none)");
+  for (const o of summary.outcomes) {
+    if (o.refusalAfterFix) out.push(`  NOTE ${o.file}:${o.line}: refused after fix: ${o.refusalAfterFix}`);
+  }
+  // Amendment A2 (H3): refuse-class changes the scanner found no location for are still shown.
+  const unlocated = summary.changes.filter(
+    (c) => c.class === "refuse" && !summary.outcomes.some((o) => o.changeId === c.id),
+  );
+  if (unlocated.length > 0) {
+    out.push("", `Refused changes with no location (${unlocated.length}); each keeps the run at best partial:`);
+    for (const c of unlocated) out.push(`  ${c.id}${c.detail ? ` — ${c.detail}` : ""}`);
+  }
   out.push("", "Checks:");
   out.push(`  tsc --noEmit: ${summary.checks.tsc.ok ? "pass" : "FAIL"}`);
   if (!summary.checks.tsc.ok) out.push(tail(summary.checks.tsc.output));
@@ -57,6 +69,9 @@ export async function runGate(opts: {
   runDir: string;
   ask?: Ask;
   autoDefer?: boolean;
+  /** Amendment A2 (M5): when true, approve is offered only if `isInteractive()` holds. */
+  requireInteractive?: boolean;
+  isInteractive?: () => boolean;
   out?: (text: string) => void;
   now?: () => Date;
 }): Promise<ApprovalRecord> {
@@ -65,7 +80,12 @@ export async function runGate(opts: {
   const hash = diffSha256(opts.summary.diff);
   out(renderGate(opts.summary));
 
-  const options = gateOptions(opts.summary.status);
+  let options = gateOptions(opts.summary.status);
+  const interactive = !opts.requireInteractive || (opts.isInteractive ?? (() => !!process.stdin.isTTY))();
+  if (!interactive && !opts.autoDefer) {
+    options = options.filter((o) => o !== "approve");
+    out("stdin is not an interactive terminal: approve is not offered (amendment A2); refuse or defer only.\n");
+  }
   let decision: Decision = "defer";
   if (opts.autoDefer) {
     out("--auto-defer: recording defer without asking.\n");
@@ -74,7 +94,7 @@ export async function runGate(opts: {
     const question = `Decision for run ${opts.summary.runId} (diff SHA-256 ${hash}) [${options.join("/")}]: `;
     let answer = (await opts.ask(question, options)).trim().toLowerCase();
     // An answer outside the offered choices is never recorded as given (approve on a blocked run).
-    for (let tries = 1; !options.includes(answer as Decision) && tries < 3; tries++) {
+    for (let tries = 1; !options.includes(answer as Decision) && tries < (interactive ? 3 : 1); tries++) {
       out(`"${answer}" is not one of: ${options.join(", ")}\n`);
       answer = (await opts.ask(question, options)).trim().toLowerCase();
     }

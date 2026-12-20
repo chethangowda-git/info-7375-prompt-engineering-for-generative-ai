@@ -35,6 +35,7 @@ export function createLiveModel(opts: {
   // An empty working folder, so no project file (CLAUDE.md or other) is picked up as context.
   let cwd: string | undefined;
   return {
+    label: "live claude -p",
     async complete(prompt: string) {
       const argv = claudeCommand();
       if (!confirmed) {
@@ -57,6 +58,7 @@ export function createLiveModel(opts: {
 export function createReplayModel(dir: string): ModelClient {
   let n = 0;
   return {
+    label: `replay from ${dir}`,
     async complete() {
       n++;
       const path = join(dir, "model", `${n}.json`);
