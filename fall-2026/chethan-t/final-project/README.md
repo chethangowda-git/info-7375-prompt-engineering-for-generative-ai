@@ -11,10 +11,15 @@ old + new OpenAPI spec -> spec diff (code) -> scanner (code, ts-morph) -> fix lo
 -> final tsc + bun test -> human gate on the diff's SHA-256 -> draft PR in the sandbox repo
 ```
 
-- What it is for, and what it is not for: `docs/packet/brief.md`
-- Rules the code follows: `CONTRACT.md` (including amendment A1, `schemaMap`)
+- What it is for, and what it is not for: [`docs/packet/brief.md`](docs/packet/brief.md)
+- Rules the code follows: [`CONTRACT.md`](CONTRACT.md) (including amendments A1, `schemaMap`, and A2, post-audit)
+- How to run it, every option and status: [`docs/packet/artifact.md`](docs/packet/artifact.md)
+- Flow, stop and refusal paths: [`docs/packet/plan.md`](docs/packet/plan.md); the human gate: [`docs/packet/gates.md`](docs/packet/gates.md)
+- What ran and what it showed: [`docs/packet/evidence.md`](docs/packet/evidence.md)
+- Audit (predictions, the owner's judgments, failed cases): [`docs/packet/audit-note.md`](docs/packet/audit-note.md)
+- Who wrote what, and licenses: [`SOURCES.md`](SOURCES.md)
+- Problems met while building it: [`FRICTIONAL.md`](FRICTIONAL.md)
 - Target: the SYNTHETIC app in `fixtures/app/` (no real company, user or customer data)
-- Problems met while building it: `FRICTIONAL.md`
 
 ## Toolchain
 
@@ -35,32 +40,34 @@ git clone <course repo URL>
 cd info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project
 bun install
 (cd fixtures/app && bun install)
-bun test                      # 129 tests, all offline: model, gh and git calls are recorded, not run
+bun test                      # 138 tests across 13 files, all offline: model, gh and git calls are recorded, not run
 ```
 
 ### End to end with no logins (replay + --dry-run)
 
 This replays Claude's saved answers from the live dev evaluation for case 08 (two renames in
-one schema), runs the real scanner, citation check, `tsc` and `bun test`, shows the gate, and
-on approve prints the branch, PR title, PR body and diff it would push. It makes no model call
-and no GitHub call.
+one schema), runs the real scanner, citation check, `tsc` and `bun test`, and shows the gate. It
+makes no model call and no GitHub call.
 
 ```bash
-echo approve | bun run api-impact run --repo fixtures/app \
+bun run api-impact run --repo fixtures/app \
   --old-spec fixtures/app/openapi.yaml \
   --new-spec eval/dev/08-rename-fullname-and-email.yaml \
   --replay runs/eval-dev-2026-12-20T01-29-25-788Z/08-rename-fullname-and-email \
   --dry-run
 ```
 
-Drop `echo approve |` to answer the gate yourself. The run writes `runs/<runId>/` (log, state,
-diff, approval record). In replay mode the "model calls" count is the number of saved
-responses read; nothing is sent.
+Type `approve` at the gate, in an interactive terminal, to see the branch, PR title, PR body and
+diff it would push. Since amendment A2 the gate offers approve only at an interactive terminal:
+piped input such as `echo approve | …` gets refuse or defer only, and anything else is recorded
+as defer (`runs/replay-dry-run-08/console.txt` shows this). The run writes `runs/<runId>/` (log,
+state, diff, approval record). In replay mode the "model calls" count is the number of saved
+responses read; nothing is sent. Replay does not check that prompts match the saved ones.
 
 The whole dev evaluation can be replayed the same way (writes a new `runs/eval-dev-<timestamp>/`):
 
 ```bash
-bun run eval --split dev --replay runs/eval-dev-2026-12-20T01-29-25-788Z
+bun run eval --split dev --replay runs/eval-dev-2026-12-20T09-38-55-934Z
 ```
 
 ### Other commands
@@ -68,12 +75,13 @@ bun run eval --split dev --replay runs/eval-dev-2026-12-20T01-29-25-788Z
 ```bash
 # Live run: shows the exact claude -p command and asks once before the first call.
 bun run api-impact run --repo fixtures/app --old-spec fixtures/app/openapi.yaml \
-  --new-spec eval/dev/01-rename-user-fullname.yaml [--dry-run] [--keep] [--auto-defer]
+  --new-spec eval/dev/01-rename-user-fullname.yaml [--dry-run] [--keep] [--auto-defer] \
+  [--runs-dir <dir>] [--run-id <id>]
 
-# Live evaluation (dev). Held-out is refused unless named, and is run once, by the owner.
+# Live evaluation (dev). Held-out is refused unless named; it has been run once and is not rerun.
 bun run eval --split dev
 
-# One-time sandbox setup: prints the gh commands and runs them only if you type yes.
+# One-time sandbox setup (already done): prints the gh commands and runs them only if you type yes.
 bun run sandbox-init
 
 # Controlled failure (R12): SEEDED replays whose citations must be blocked.
@@ -81,6 +89,10 @@ bun run api-impact run --repo fixtures/app --old-spec fixtures/app/openapi.yaml 
   --new-spec eval/dev/01-rename-user-fullname.yaml \
   --replay runs/seeded/SEEDED-line-past-end --auto-defer
 ```
+
+`--run-id` names the run folder (it is not in contract §1). A `blocked` run is one whose `tsc` or
+tests fail, or whose checks pass while fix-class locations remain; it can only be refused or
+deferred. Details: [`docs/packet/artifact.md`](docs/packet/artifact.md).
 
 The live model command, with every built-in tool and MCP server off (prompt on stdin):
 
@@ -90,34 +102,45 @@ claude -p --tools "" --strict-mcp-config --disable-slash-commands --no-session-p
 
 ## What ran and what didn't (2026-12-19/20)
 
-Ran:
+Ran (full commands and output in [`docs/packet/evidence.md`](docs/packet/evidence.md)):
 
-- `bun test`: 129 tests across 12 files, all passing.
-- Live dev evaluation, once: `runs/eval-dev-2026-12-20T01-29-25-788Z/` (11 `claude -p` calls,
-  every prompt and response saved with its date). Results, next to the grep baseline:
+- `bun test`: 138 tests across 13 files, all passing, after amendment A2.
+- Live dev evaluation, twice: before A2 (`runs/eval-dev-2026-12-20T01-29-25-788Z/`) and after A2
+  (`runs/eval-dev-2026-12-20T09-38-55-934Z/`), 11 `claude -p` calls each. Both gave the same
+  numbers, and the same prompts, responses and diffs.
+- Live held-out evaluation, once, before A2, run by Claude Code at the owner's instruction:
+  `runs/eval-held-out-2026-12-20T08-03-59-683Z/` (15 calls). Case 07 is contaminated by
+  amendment A1, so results are reported with and without it.
 
-  | dev split (7 cases) | API Impact | grep baseline |
-  |---|---|---|
-  | planted breaks found | 13/13 (100%) | 13/13 (100%) |
-  | false flags (of reported locations) | 0/13 (0%) | 13/26 (50%) |
-  | mustNotTouch hits | 0 | 4 |
-  | refusals correct / wrong | 2 / 0 | — |
-  | fixed within budget | 11/11 (100%) | — |
+  | | dev: API Impact | dev: grep | held-out: API Impact | held-out: grep | held-out w/o 07: API Impact | held-out w/o 07: grep |
+  |---|---|---|---|---|---|---|
+  | planted breaks found | 13/13 | 13/13 | 17/17 | 17/17 | 15/15 | 15/15 |
+  | false flags | 0/13 | 13/26 | 0/17 | 26/43 | 0/15 | 23/38 |
+  | mustNotTouch hits | 0 | 4 | 0 | 11 | 0 | 10 |
+  | refusals correct / wrong | 2 / 0 | — | 3 / 0 | — | 3 / 0 | — |
+  | fixed within budget | 11/11 | — | 14/14 | — | 12/12 | — |
 
-  Replaying those saved responses gives the same numbers.
-- Controlled failure: `runs/SEEDED-controlled-line-past-end/` and
+  The brief's criterion "beats a grep baseline on both found breaks and false flags" was
+  **not met**: API Impact and grep tied on found breaks on both splits.
+- Failure cases (chosen by the owner): dev 09, 11, 13 and held-out 10, 12, 14. 11 and 12 ended
+  `blocked` after correct refusals; the others ended `ready`. See
+  [`docs/packet/audit-note.md`](docs/packet/audit-note.md#failed-cases).
+- Controlled failure (SEEDED): `runs/SEEDED-controlled-line-past-end/` and
   `runs/SEEDED-controlled-before-mismatch/`. All 8 edits were blocked by the citation check,
   no file changed, the diff was empty and the gate offered only refuse or defer.
-- Replay + `--dry-run` end to end (the command above).
+- `sandbox-init`, once: the private repo `chethangowda-git/api-impact-sandbox` was created.
+- One real pull request, before A2: the owner ran `20261220-081520-6ec4` in their own terminal
+  and typed `approve`; draft PR <https://github.com/chethangowda-git/api-impact-sandbox/pull/1>.
+  See [`docs/packet/gates.md`](docs/packet/gates.md).
+- Replay + `--dry-run` after A2 with piped `approve`: `runs/replay-dry-run-08/` (approve not
+  offered; defer recorded).
+- An independent read-only review: `runs/review/review-2026-12-20T09-21-52Z.md` (25 findings).
 
 Not run:
 
-- The held-out evaluation (the owner runs it once).
-- `sandbox-init`: the sandbox repo has not been created.
-- A real pull request: the publish path (clone, push one branch, `gh pr create --draft`) is
-  tested only with a recorder in place of `gh` and `git`.
-- A fresh clone from GitHub: this branch has not been pushed.
-- The stranger run.
+- The dry-run print after a typed approve, since A2 (it needs a person at a terminal; tests cover it).
+- A fresh clone from GitHub on another machine.
+- The stranger run (`STRANGER-RUN.md` does not exist).
 
 ## Language note
 

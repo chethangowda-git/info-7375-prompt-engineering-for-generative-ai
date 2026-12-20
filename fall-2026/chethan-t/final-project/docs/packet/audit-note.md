@@ -64,3 +64,18 @@ Judgments and actions are the owner's. Finding IDs are the reviewer's.
 | L1 | README claims 129 tests; reviewer counted 127 | 129 tests did run (`bun test`); the reviewer had no shell |
 | L4 | Brief says no failing fix reaches the gate | A blocked run reaches the gate but can never be approved |
 | L7 | Exceptions to the build rules | These are disclosures, not weaknesses |
+
+## Failed cases
+
+Drafted 2026-12-20 by Claude Code from the run folders only; not yet reviewed by the owner.
+"Failure cases" are the cases the owner chose to stress the tool: 09, 11, 13 (dev) and 10, 12,
+14 (held-out). This section lists what failed in the runs, in those cases and elsewhere.
+
+| Case / run | What happened (from the run folder) | What failed |
+|---|---|---|
+| held-out 07-rename-error-message (`runs/eval-held-out-2026-12-20T08-03-59-683Z/07-rename-error-message/`) | `src/api/client.ts:18` was fixed on attempt 1 (`body.message` → `body.detail`); `tsc` then reported 1 error on that location. On attempt 2 the model refused, saying the error came from `ApiErrorBody` still declaring `message` and the fix belonged there. `src/api/types.ts:55` was then fixed and the run ended `ready`. | The attempt-2 refusal was dropped from the outcome and never shown at the gate (H5, fixed in A2 after this run). The case also depends on amendment A1, which came from its file name (H4): its result is contaminated. |
+| dev 11-remove-user-role (both dev runs) | `User.role` removed with no marker: both locations refused by rule (R5.1), no model call; `tsc` pass, `bun test` FAIL; status `blocked`. | No approvable change: the refusals were correct (2/0), but the frontend's tests still fail against the new spec. The run ends `blocked`, not `partial`; a person must make the product decision. |
+| held-out 12-type-change-totalcents | `Order.totalCents` changed from integer to string/decimal: 3 locations refused by rule, no model call; `tsc` pass, `bun test` FAIL; status `blocked`. | Same as dev 11 (3 correct refusals, nothing approvable). |
+| dev 09, dev 13, held-out 10, held-out 14 | 09: 2 locations fixed on attempt 1, `ready`. 13: optional field added, change ignored, 0 locations, `ready`. 10: 2 fixed on attempt 1 (`currency,` → `currencyCode: currency,`), `ready`. 14: 4 fixed on attempt 1, `ready`. | Nothing failed in the runs. |
+| found-breaks criterion (both splits) | API Impact and grep both found every planted break: 13/13 (dev), 17/17 (held-out), 15/15 (held-out without 07). | The criterion "beats a grep baseline on found breaks" was **not met** (tie). |
+| SEEDED controlled failure (`runs/SEEDED-controlled-*`) | All 8 SEEDED citations blocked by the citation check; no file changed; diff empty; `blocked`. | The seeded citations failed, as designed; the check blocked every one. |
