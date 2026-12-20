@@ -24,6 +24,38 @@ old + new OpenAPI spec -> spec diff (code) -> scanner (code, ts-morph) -> fix lo
 - Problems met while building it: [`FRICTIONAL.md`](FRICTIONAL.md)
 - Target: the SYNTHETIC app in `fixtures/app/` (no real company, user or customer data)
 
+## How the project changed
+
+- **October:** I pitched a tool that shows which frontend code breaks when a backend OpenAPI
+  spec changes. Detection only.
+- **November:** I moved to third-party vendor API changes (OpenAI functions → tools).
+- **Final project:** I returned to my own backend → frontend, and added the fix agent, the human
+  gate and a draft pull request. [`docs/packet/brief.md`](docs/packet/brief.md) (2026-12-19)
+  replaces the vendor-API version; [`FRICTIONAL.md`](FRICTIONAL.md) records the change.
+
+## Where the agentic parts live
+
+Line numbers are as of the commit that added this table; each one was checked against the file.
+The model has no tools of its own: every action below is taken by code.
+
+| Part | Where |
+|---|---|
+| One run, start to end | `src/run.ts:42` (`runApiImpact`) |
+| The loop | `src/agent.ts:224` (`runFixLoop`): first pass over locations `:317`; attempts at one location `:242`; final-check feedback loop `:335` |
+| Loop exits, per location | edit applied and no `tsc` error on its line `src/agent.ts:305`; model refused `:269`; refuse-class change, refused without a model call `:318`–`:320`; attempts or run budget used, marked refused `:307`–`:312`. Retries: malformed answer `:257`, blocked citation `:281`, `tsc` error on the edited line `:303` |
+| Loop exits, feedback loop | checks pass or budget used `src/agent.ts:335`; no location to feed errors back to `:355`; budget used `:357` |
+| Budget | `src/agent.ts:21` (2 attempts per location), `:22` (20 model calls per run); enforced at `:242`, `:243`–`:245`, `:335`, `:357` |
+| Tool: model call | `src/model.ts:13` (`claudeCommand`, every tool off), `:28` (live), `:58` (replay); called at `src/agent.ts:248` |
+| Tool: spec diff | `src/spec-diff.ts:390` (`diffSpecs`) |
+| Tool: scanner | `src/scanner.ts:277` (`scan`) |
+| Tool: one-line file edit | `src/agent.ts:288`–`:289` |
+| Tool: `tsc` and `bun test` | fixed commands `src/checks.ts:5`–`:6`; per edit `src/agent.ts:296`; final `:329`–`:330` |
+| Tool: publish (`gh`, `git`) | `src/gate.ts:173`–`:180` (clone, branch, apply, commit, push, `gh pr create --draft`) |
+| Permission policy checks | answer format `src/agent.ts:32`; citation check `:74`–`:110`: one-line `after` `:76`–`:77`, inside the scratch copy and not `node_modules` `:80`–`:90`, not under `testDirs` `:92`, line exists `:97`, `before` matches `:101`, the location asked about `:109`–`:110`; live call confirmed once `src/model.ts:44`; blocked runs cannot be approved `src/gate.ts:62`–`:63`; approve only at an interactive terminal `:84`–`:86`; before publishing: hash recomputed `:143`, empty diff `:147`, base branch `:152`, dry run `:154`; `sandbox-init`: repo must not exist `src/sandbox-init.ts:24`–`:26`, exact `yes` `:49`–`:50` |
+| State | `src/state.ts:16` (`RunRecorder`: log `:30`, model exchanges `:37`, JSON `:44`); `state.json` `src/run.ts:151` and `:186`; `diff.patch` `:152`; `approval.json` `src/gate.ts:106` |
+| Stop condition | `src/run.ts:112`–`:128` (rescan `:114`, `decideStatus` `:121`, logged `:128`); `src/status.ts:8`–`:17` |
+| Gate | `src/gate.ts:67` (`runGate`), `:12` (`renderGate`), `:57` (`diffSha256`); called at `src/run.ts:155`; on approve, diff recomputed `:168` and `publish` `src/gate.ts:129` |
+
 ## Toolchain
 
 | Tool | Version used | Needed for |

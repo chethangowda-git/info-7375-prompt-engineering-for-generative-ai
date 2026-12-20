@@ -342,6 +342,7 @@ What the owner did, as recorded in the repo or in chat:
   and reported, in chat, that every edit was blocked, no file changed, and the diff is empty. The
   exact commands and output are in §2 ("Controlled failure (SEEDED)"). Both logs record
   `gate: defer` and have no `publish:` line, so no pull request was opened.
+  The owner accepted the refusals and did not rerun (stated in chat on 2026-12-20).
 
 Not recorded, and not claimed:
 
