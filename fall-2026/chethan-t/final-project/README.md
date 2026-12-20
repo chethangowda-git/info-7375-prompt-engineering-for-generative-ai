@@ -11,6 +11,27 @@ old + new OpenAPI spec -> spec diff (code) -> scanner (code, ts-morph) -> fix lo
 -> final tsc + bun test -> human gate on the diff's SHA-256 -> draft PR in the sandbox repo
 ```
 
+## Quick start (fresh clone)
+
+No Claude or GitHub login is needed for this path. Install [Bun](https://bun.sh) first, then
+**open a new terminal after installing Bun** so that `bun` is on your PATH.
+
+```bash
+git clone -b api-impact-chethan-t https://github.com/chethangowda-git/info-7375-prompt-engineering-for-generative-ai.git
+cd info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project
+bun install
+(cd fixtures/app && bun install)
+bun test
+bun run api-impact run --repo fixtures/app --old-spec fixtures/app/openapi.yaml \
+  --new-spec eval/dev/08-rename-fullname-and-email.yaml \
+  --replay runs/eval-dev-2026-12-20T01-29-25-788Z/08-rename-fullname-and-email \
+  --dry-run
+```
+
+The project exists only on branch `api-impact-chethan-t`, so `-b api-impact-chethan-t` is
+needed. The last command replays saved model answers and shows the gate. Type `approve` there
+to see the branch, PR title, body and diff it would push; with `--dry-run` nothing is pushed.
+
 - What it is for, and what it is not for: [`docs/packet/brief.md`](docs/packet/brief.md)
 - Rules the code follows: [`CONTRACT.md`](CONTRACT.md) (including amendments A1, `schemaMap`, and A2, post-audit)
 - How to run it, every option and status: [`docs/packet/artifact.md`](docs/packet/artifact.md)
@@ -18,7 +39,8 @@ old + new OpenAPI spec -> spec diff (code) -> scanner (code, ts-morph) -> fix lo
 - What ran and what it showed: [`docs/packet/evidence.md`](docs/packet/evidence.md)
 - Audit (predictions, the owner's judgments, failed cases, gap account): [`docs/packet/audit-note.md`](docs/packet/audit-note.md)
 - What I'd hand to an agent, what I'll keep practicing, and the NARROW decision: [`docs/packet/transfer-reflection.md`](docs/packet/transfer-reflection.md)
-- Sign-off (status: WITHHELD until the stranger run): [`SIGN-OFF.md`](SIGN-OFF.md)
+- Sign-off (status: SIGNED; the stranger run covered replay + dry-run only): [`SIGN-OFF.md`](SIGN-OFF.md)
+- Stranger run (replay + dry-run on a fresh clone, by a tester working alone): [`STRANGER-RUN.md`](STRANGER-RUN.md)
 - What Claude did and what stayed mine: [`DRIVERS-SEAT.md`](DRIVERS-SEAT.md)
 - Who wrote what, and licenses: [`SOURCES.md`](SOURCES.md)
 - Problems met while building it: [`FRICTIONAL.md`](FRICTIONAL.md)
@@ -71,7 +93,7 @@ Replay mode and `--dry-run` need neither a Claude nor a GitHub login.
 ## From a fresh clone
 
 ```bash
-git clone <course repo URL>
+git clone -b api-impact-chethan-t https://github.com/chethangowda-git/info-7375-prompt-engineering-for-generative-ai.git
 cd info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project
 bun install
 (cd fixtures/app && bun install)
@@ -169,13 +191,15 @@ Ran (full commands and output in [`docs/packet/evidence.md`](docs/packet/evidenc
   See [`docs/packet/gates.md`](docs/packet/gates.md).
 - Replay + `--dry-run` after A2 with piped `approve`: `runs/replay-dry-run-08/` (approve not
   offered; defer recorded).
+- The stranger run, 2026-12-20: a tester working alone cloned the branch on their own Mac
+  and ran install, `bun test` and replay + `--dry-run` with a typed `approve` (status `ready`,
+  `not published (dry-run)`); this is the only typed approve in dry-run since A2. Their
+  output was not saved. See [`STRANGER-RUN.md`](STRANGER-RUN.md).
 - An independent read-only review: `runs/review/review-2026-12-20T09-21-52Z.md` (25 findings).
 
 Not run:
 
-- The dry-run print after a typed approve, since A2 (it needs a person at a terminal; tests cover it).
-- A fresh clone from GitHub on another machine.
-- The stranger run (`STRANGER-RUN.md` does not exist).
+- A live run, `sandbox-init` or a real pull request from another machine.
 
 ## Language note
 

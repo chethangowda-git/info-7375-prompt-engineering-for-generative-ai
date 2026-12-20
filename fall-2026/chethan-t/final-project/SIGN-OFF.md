@@ -3,7 +3,11 @@
 > Owner: Chethan Gowda GT. Written 2026-12-20 from the owner's answers in chat; Claude Code
 > wrote them down and added the evidence links.
 
-## Status: WITHHELD until the stranger run
+## Status: SIGNED
+
+Signed by the owner on 2026-12-20, after the stranger run. The stranger run covered replay +
+dry-run only, on a fresh clone ([`STRANGER-RUN.md`](STRANGER-RUN.md)); it did not cover a live
+run or a real pull request. The sign-off is for the narrow scope only.
 
 ## Checked by me
 
@@ -18,8 +22,8 @@
 
 ## Not checked
 
-- The stranger run (`STRANGER-RUN.md` comes after it).
-- A fresh clone on another machine.
+- A live run, `sandbox-init` or a real pull request from another machine. The stranger run
+  covered a fresh clone with replay + dry-run only, and its test output was not saved.
 - Model variation.
 - The scanner on patterns it has not seen.
 - Real codebases.

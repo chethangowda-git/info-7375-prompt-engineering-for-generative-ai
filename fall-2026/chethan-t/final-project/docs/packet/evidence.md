@@ -337,6 +337,11 @@ What the owner did, as recorded in the repo or in chat:
   approved hash, `diff.patch` and the PR's changed lines matched (see [`gates.md`](gates.md)).
   Draft PR: <https://github.com/chethangowda-git/api-impact-sandbox/pull/1>.
 - **Held-out**: the owner instructed Claude Code to run it once and not to rerun it.
+- **Stranger run**, 2026-12-20 (the tester's report, relayed by the owner; see
+  [`STRANGER-RUN.md`](../../STRANGER-RUN.md)): Kothuri Venkata Srujan, alone, on their own Mac,
+  cloned the branch and ran `bun install`, `bun test` and replay + `--dry-run` with a typed
+  `approve`: status `ready`, `not published (dry-run)`. They recall roughly 130 tests passing;
+  the output was not saved and the number is not verified. Their run folder is not in this repo.
 - **Controlled-failure review** (premortem "reviewed recovery"), 2026-12-20T10:07Z: the owner
   reviewed `runs/SEEDED-controlled-line-past-end/` and `runs/SEEDED-controlled-before-mismatch/`
   and reported, in chat, that every edit was blocked, no file changed, and the diff is empty. The
@@ -346,6 +351,5 @@ What the owner did, as recorded in the repo or in chat:
 
 Not recorded, and not claimed:
 
-- The stranger run was not done. `STRANGER-RUN.md` does not exist.
 - No record shows a human reading the six `ready` held-out diffs or the dev diffs; the PR run's
   diff is the only one the owner approved.
