@@ -3,5 +3,6 @@
   "sourceDirs": ["src"],
   "testDirs": ["tests"],
   "sandboxRepo": "chethangowda-git/api-impact-sandbox",
-  "baseBranch": "main"
+  "baseBranch": "main",
+  "schemaMap": { "Error": "ApiErrorBody" }
 }

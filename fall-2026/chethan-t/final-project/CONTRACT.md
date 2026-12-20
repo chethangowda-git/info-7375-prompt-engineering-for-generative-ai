@@ -185,3 +185,5 @@ owner.
 R12.1 Two SEEDED replay responses in `runs/seeded/`: one citing a line past the end of
 `src/lib/mappers.ts`, one whose `before` text doesn't match the cited line. Running each must
 show the edit blocked by R5.4, no file changed, and no gate approval possible for that location.
+
+Amendment A1 (2026-12-19): §2 gains an optional schemaMap, because the fixture's Error schema is implemented as ApiErrorBody. Found from the held-out file name and the contract during part 4; no held-out spec or answer key was opened.
