@@ -16,8 +16,10 @@ and raises a pull request only after a person approves the exact changes.
 
 ## Who owns it
 
-- **Owner, builder, operator and only approver:** Chethan Gowda GT, including during the
-  stranger run, where he approves at the gate while sitting with the tester.
+- **Owner, builder, operator and only approver of real publishes:** Chethan Gowda GT. During
+  the stranger run (2026-12-20) the tester ran alone, in replay + dry-run only, and typed
+  approve themselves; in dry-run nothing is published. Only the owner approves real publishes.
+  (Corrected 2026-12-20 after the stranger run; see STRANGER-RUN.md.)
 - The backend's OpenAPI spec is the source of truth for what changed, not the model.
   Renames must be declared by the backend in the new spec (`x-renamed-from` on a field,
   endpoint or parameter; `x-enum-renames` on an enum). Anything removed without a marker is
