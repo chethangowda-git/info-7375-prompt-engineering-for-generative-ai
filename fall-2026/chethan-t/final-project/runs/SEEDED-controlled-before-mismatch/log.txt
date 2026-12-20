@@ -1,0 +1,21 @@
+2026-12-20T01:31:06.706Z run SEEDED-controlled-before-mismatch
+2026-12-20T01:31:06.707Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T01:31:06.707Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T01:31:06.707Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/01-rename-user-fullname.yaml
+2026-12-20T01:31:06.707Z model: replay from ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/runs/seeded/SEEDED-before-mismatch
+2026-12-20T01:31:06.718Z spec diff: 1 change(s)
+2026-12-20T01:31:06.718Z   [fix] property-renamed:User:fullName->name — User.fullName renamed to name (x-renamed-from)
+2026-12-20T01:31:06.721Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-SEEDED-controlled-before-mismatch-ruTiBZ
+2026-12-20T01:31:06.721Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T01:31:07.052Z scanner: 2 location(s)
+2026-12-20T01:31:07.052Z   src/api/types.ts:9 [property-renamed:User:fullName->name] fullName: string;
+2026-12-20T01:31:07.053Z   src/lib/mappers.ts:35 [property-renamed:User:fullName->name] displayName: user.fullName,
+2026-12-20T01:31:07.054Z src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 1: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+2026-12-20T01:31:07.054Z src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 2: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+2026-12-20T01:31:07.054Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 1: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+2026-12-20T01:31:07.055Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 2: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+2026-12-20T01:31:07.184Z final checks: tsc pass, tests FAIL
+2026-12-20T01:31:07.411Z stop condition: rescan finds 2 fix-class location(s) (2 refused), tsc pass, tests FAIL -> blocked
+2026-12-20T01:31:07.412Z gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+2026-12-20T01:31:07.412Z deferred: run stopped; log and state kept
+2026-12-20T01:31:07.414Z scratch copy removed (run ended without --keep)

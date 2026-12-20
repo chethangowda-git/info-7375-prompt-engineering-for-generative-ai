@@ -1,0 +1,110 @@
+{
+  "runId": "SEEDED-controlled-line-past-end",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "property-renamed:User:fullName->name",
+      "kind": "property-renamed",
+      "class": "fix",
+      "oldName": "fullName",
+      "newName": "name",
+      "schema": "User",
+      "target": "property",
+      "detail": "User.fullName renamed to name (x-renamed-from)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/api/types.ts",
+      "line": 9,
+      "text": "  fullName: string;"
+    },
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/lib/mappers.ts",
+      "line": 35,
+      "text": "    displayName: user.fullName,"
+    }
+  ],
+  "attempts": {
+    "src/api/types.ts:9:property-renamed:User:fullName->name": 2,
+    "src/lib/mappers.ts:35:property-renamed:User:fullName->name": 2
+  },
+  "outcomes": [
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/api/types.ts",
+      "line": 9,
+      "text": "  fullName: string;",
+      "outcome": "refused",
+      "attempts": 2,
+      "blockedCitations": [
+        {
+          "reason": "line 73 does not exist in src/lib/mappers.ts (it has 72 lines)",
+          "file": "src/lib/mappers.ts",
+          "line": 73
+        },
+        {
+          "reason": "line 73 does not exist in src/lib/mappers.ts (it has 72 lines)",
+          "file": "src/lib/mappers.ts",
+          "line": 73
+        }
+      ],
+      "reason": "no accepted edit within 2 attempts"
+    },
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/lib/mappers.ts",
+      "line": 35,
+      "text": "    displayName: user.fullName,",
+      "outcome": "refused",
+      "attempts": 2,
+      "blockedCitations": [
+        {
+          "reason": "line 73 does not exist in src/lib/mappers.ts (it has 72 lines)",
+          "file": "src/lib/mappers.ts",
+          "line": 73
+        },
+        {
+          "reason": "line 73 does not exist in src/lib/mappers.ts (it has 72 lines)",
+          "file": "src/lib/mappers.ts",
+          "line": 73
+        }
+      ],
+      "reason": "no accepted edit within 2 attempts"
+    }
+  ],
+  "budgetUsed": {
+    "modelCalls": 4,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/api/types.ts",
+      "line": 9,
+      "text": "  fullName: string;"
+    },
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/lib/mappers.ts",
+      "line": 35,
+      "text": "    displayName: user.fullName,"
+    }
+  ],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": false,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\ntests/client.test.ts:\n16 | \n17 | describe(\"users\", () => {\n18 |   test(\"listUsers maps to summaries\", async () => {\n19 |     const list = await client.listUsers();\n20 |     const first = toUserSummary(list.users[0]);\n21 |     expect(first.displayName).toBe(\"Ada Example\");\n                                   ^\nerror: expect(received).toBe(expected)\n\nExpected: \"Ada Example\"\nReceived: undefined\n\n      at <anonymous> (/private/var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-SEEDED-controlled-line-past-end-tRVl4M/tests/client.test.ts:21:31)\n(fail) users > listUsers maps to summaries [0.41ms]\n28 |     expect(userCountLabel(await client.listUsers())).toBe(\"2 users\");\n29 |   });\n30 | \n31 |   test(\"getUser maps to a summary\", async () => {\n32 |     const summary = toUserSummary(await client.getUser(\"usr_001\"));\n33 |     expect(summary.displayName).toBe(\"Ada Example\");\n                                     ^\nerror: expect(received).toBe(expected)\n\nExpected: \"Ada Example\"\nReceived: undefined\n\n      at <anonymous> (/private/var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-SEEDED-controlled-line-past-end-tRVl4M/tests/client.test.ts:33:33)\n(fail) users > getUser maps to a summary [0.08ms]\n\n 7 pass\n 2 fail\n 19 expect() calls\nRan 9 tests across 1 file. [26.00ms]"
+    }
+  },
+  "status": "blocked",
+  "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "decision": "defer"
+}

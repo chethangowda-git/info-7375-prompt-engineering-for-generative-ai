@@ -1,0 +1,21 @@
+2026-12-20T01:31:05.936Z run SEEDED-controlled-line-past-end
+2026-12-20T01:31:05.937Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T01:31:05.937Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T01:31:05.937Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/01-rename-user-fullname.yaml
+2026-12-20T01:31:05.937Z model: replay from ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/runs/seeded/SEEDED-line-past-end
+2026-12-20T01:31:05.947Z spec diff: 1 change(s)
+2026-12-20T01:31:05.947Z   [fix] property-renamed:User:fullName->name — User.fullName renamed to name (x-renamed-from)
+2026-12-20T01:31:05.951Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-SEEDED-controlled-line-past-end-tRVl4M
+2026-12-20T01:31:05.951Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T01:31:06.262Z scanner: 2 location(s)
+2026-12-20T01:31:06.263Z   src/api/types.ts:9 [property-renamed:User:fullName->name] fullName: string;
+2026-12-20T01:31:06.263Z   src/lib/mappers.ts:35 [property-renamed:User:fullName->name] displayName: user.fullName,
+2026-12-20T01:31:06.268Z src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 1: BLOCKED citation src/lib/mappers.ts:73: line 73 does not exist in src/lib/mappers.ts (it has 72 lines); no file changed
+2026-12-20T01:31:06.272Z src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 2: BLOCKED citation src/lib/mappers.ts:73: line 73 does not exist in src/lib/mappers.ts (it has 72 lines); no file changed
+2026-12-20T01:31:06.272Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 1: BLOCKED citation src/lib/mappers.ts:73: line 73 does not exist in src/lib/mappers.ts (it has 72 lines); no file changed
+2026-12-20T01:31:06.272Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 2: BLOCKED citation src/lib/mappers.ts:73: line 73 does not exist in src/lib/mappers.ts (it has 72 lines); no file changed
+2026-12-20T01:31:06.391Z final checks: tsc pass, tests FAIL
+2026-12-20T01:31:06.582Z stop condition: rescan finds 2 fix-class location(s) (2 refused), tsc pass, tests FAIL -> blocked
+2026-12-20T01:31:06.584Z gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+2026-12-20T01:31:06.584Z deferred: run stopped; log and state kept
+2026-12-20T01:31:06.585Z scratch copy removed (run ended without --keep)

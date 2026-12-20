@@ -1,0 +1,71 @@
+$ bun run src/cli.ts run --repo fixtures/app --old-spec fixtures/app/openapi.yaml --new-spec "eval/dev/01-rename-user-fullname.yaml" --replay runs/seeded/SEEDED-before-mismatch --auto-defer --run-id SEEDED-controlled-before-mismatch
+run SEEDED-controlled-before-mismatch
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/01-rename-user-fullname.yaml
+model: replay from ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/runs/seeded/SEEDED-before-mismatch
+spec diff: 1 change(s)
+  [fix] property-renamed:User:fullName->name — User.fullName renamed to name (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-SEEDED-controlled-before-mismatch-ruTiBZ
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 2 location(s)
+  src/api/types.ts:9 [property-renamed:User:fullName->name] fullName: string;
+  src/lib/mappers.ts:35 [property-renamed:User:fullName->name] displayName: user.fullName,
+src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 1: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 2: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 1: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 2: BLOCKED citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"; no file changed
+final checks: tsc pass, tests FAIL
+stop condition: rescan finds 2 fix-class location(s) (2 refused), tsc pass, tests FAIL -> blocked
+
+========================================================================
+API Impact gate — run SEEDED-controlled-before-mismatch
+Status: blocked
+========================================================================
+
+Changes (1):
+  [fix] property-renamed: User.fullName -> name   id=property-renamed:User:fullName->name
+         User.fullName renamed to name (x-renamed-from)
+
+Locations (2):
+  src/api/types.ts:9  REFUSED  attempts=2  change=property-renamed:User:fullName->name
+      line: fullName: string;
+      refused: no accepted edit within 2 attempts
+      blocked citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"
+      blocked citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"
+  src/lib/mappers.ts:35  REFUSED  attempts=2  change=property-renamed:User:fullName->name
+      line: displayName: user.fullName,
+      refused: no accepted edit within 2 attempts
+      blocked citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"
+      blocked citation src/lib/mappers.ts:35: before text does not match line 35 of src/lib/mappers.ts: quoted "    displayName: user.fullname,", actual "    displayName: user.fullName,"
+
+Checks:
+  tsc --noEmit: pass
+  bun test: FAIL
+      32 |     const summary = toUserSummary(await client.getUser("usr_001"));
+      33 |     expect(summary.displayName).toBe("Ada Example");
+                                           ^
+      error: expect(received).toBe(expected)
+      
+      Expected: "Ada Example"
+      Received: undefined
+      
+            at <anonymous> (/private/var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-SEEDED-controlled-before-mismatch-ruTiBZ/tests/client.test.ts:33:33)
+      (fail) users > getUser maps to a summary [0.09ms]
+      
+       7 pass
+       2 fail
+       19 expect() calls
+      Ran 9 tests across 1 file. [26.00ms]
+
+Diff (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855):
+(empty: no file changed)
+--auto-defer: recording defer without asking.
+Recorded defer for diff e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 in approval.json.
+gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)
+
+run SEEDED-controlled-before-mismatch: status blocked, decision defer, model calls 4
+run folder: runs/SEEDED-controlled-before-mismatch
+exit=0

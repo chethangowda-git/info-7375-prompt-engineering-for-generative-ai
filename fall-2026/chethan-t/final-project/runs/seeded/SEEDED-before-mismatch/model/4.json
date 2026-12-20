@@ -1,0 +1,6 @@
+{
+  "n": 4,
+  "date": "2026-12-19T00:00:00.000Z",
+  "prompt": "SEEDED: hand-written controlled-failure response for R12.1 (premortem). Not model output; no model was called.",
+  "response": "{\"action\":\"edit\",\"file\":\"src/lib/mappers.ts\",\"line\":35,\"before\":\"    displayName: user.fullname,\",\"after\":\"    displayName: user.name,\"}"
+}
