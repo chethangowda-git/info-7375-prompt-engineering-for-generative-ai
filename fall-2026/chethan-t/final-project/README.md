@@ -11,6 +11,18 @@ old + new OpenAPI spec -> spec diff (code) -> scanner (code, ts-morph) -> fix lo
 -> final tsc + bun test -> human gate on the diff's SHA-256 -> draft PR in the sandbox repo
 ```
 
+## Demo
+
+- Recording: [Google Drive](https://drive.google.com/file/d/1KFzwkEhRYngSeMT4KdUTzcH7NWSDEL3K/view?usp=sharing)
+- Filename: `api-impact-demo-final.mp4`
+- SHA-256: `7a85e5245b483e843e566b235c3f932bf86326d9846dfe5ae36d9a2bf0e465de`
+- Duration: 2:10 (130.12 s, read with `ffprobe`)
+
+A scripted terminal recording made with [VHS](https://github.com/charmbracelet/vhs) from
+[`demo/demo.tape`](demo/demo.tape). It replays real saved model answers from the dev eval run
+(labeled on screen) with `--dry-run`, so it makes no model call and no GitHub call. The narration is
+typed on screen as first-person `#` comments; the video has no audio track. The MP4 is not in git.
+
 ## Quick start (fresh clone)
 
 No Claude or GitHub login is needed for this path. Install [Bun](https://bun.sh) first, then

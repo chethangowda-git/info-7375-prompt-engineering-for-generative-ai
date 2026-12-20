@@ -101,8 +101,18 @@ Transitive dependencies were not listed or checked. `node_modules` is not commit
 | Bun | 1.4.5 | runtime and test runner |
 | Claude Code (`claude`) | 2.1.353 | live model calls (`claude -p`), under the owner's Claude account and Anthropic's terms |
 | GitHub CLI (`gh`) | 2.101.0 | creating the sandbox repo and opening the draft PR, under the owner's GitHub login |
+| VHS ([charmbracelet/vhs](https://github.com/charmbracelet/vhs)) | 2.0.1 | recording the demo video from [`demo/demo.tape`](demo/demo.tape); MIT license, read from its installed `LICENSE` file on 2026-12-20 |
+| FFmpeg (`ffmpeg`, `ffprobe`) | 9.1 | encoding the demo video (used by VHS) and reading its duration |
 
-The licenses of these three tools were not checked for this draft.
+The licenses of Bun, Claude Code, `gh` and FFmpeg were not checked.
+
+### Demo recording
+
+`api-impact-demo-final.mp4` (linked from [`README.md`](README.md#demo); the MP4 is not in git)
+is a scripted terminal recording made with VHS. Claude Code wrote `demo/demo.tape`, including its
+first-person narration lines, from the owner's list of steps. The narration is typed on screen as
+`#` comments; the video has no audio track. Step 3 replays real saved model answers from the dev
+eval run (`runs/eval-dev-2026-12-20T01-29-25-788Z/`), labeled on screen, with `--dry-run`.
 
 ## Course repository
 
