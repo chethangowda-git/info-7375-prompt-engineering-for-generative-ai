@@ -1,0 +1,28 @@
+2026-12-20T08:15:20.495Z run 20261220-081520-6ec4
+2026-12-20T08:15:20.496Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T08:15:20.496Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T08:15:20.496Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/08-rename-fullname-and-email.yaml
+2026-12-20T08:15:20.496Z model: live claude -p
+2026-12-20T08:15:20.507Z spec diff: 2 change(s)
+2026-12-20T08:15:20.507Z   [fix] property-renamed:User:email->emailAddress — User.email renamed to emailAddress (x-renamed-from)
+2026-12-20T08:15:20.507Z   [fix] property-renamed:User:fullName->name — User.fullName renamed to name (x-renamed-from)
+2026-12-20T08:15:20.512Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-20261220-081520-6ec4-XbzoMl
+2026-12-20T08:15:20.512Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T08:15:20.906Z scanner: 4 location(s)
+2026-12-20T08:15:20.906Z   src/api/types.ts:8 [property-renamed:User:email->emailAddress] email: string;
+2026-12-20T08:15:20.906Z   src/api/types.ts:9 [property-renamed:User:fullName->name] fullName: string;
+2026-12-20T08:15:20.907Z   src/lib/mappers.ts:35 [property-renamed:User:fullName->name] displayName: user.fullName,
+2026-12-20T08:15:20.907Z   src/lib/mappers.ts:36 [property-renamed:User:email->emailAddress] email: user.email,
+2026-12-20T08:15:27.858Z src/api/types.ts:8 [property-renamed:User:email->emailAddress]: attempt 1: applied "  email: string;" -> "  emailAddress: string;"
+2026-12-20T08:15:28.043Z src/api/types.ts:8 [property-renamed:User:email->emailAddress]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T08:15:30.819Z src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 1: applied "  fullName: string;" -> "  name: string;"
+2026-12-20T08:15:30.939Z src/api/types.ts:9 [property-renamed:User:fullName->name]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T08:15:33.819Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 1: applied "    displayName: user.fullName," -> "    displayName: user.name,"
+2026-12-20T08:15:33.944Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T08:15:37.228Z src/lib/mappers.ts:36 [property-renamed:User:email->emailAddress]: attempt 1: applied "    email: user.email," -> "    email: user.emailAddress,"
+2026-12-20T08:15:37.355Z src/lib/mappers.ts:36 [property-renamed:User:email->emailAddress]: tsc after edit: pass
+2026-12-20T08:15:37.491Z final checks: tsc pass, tests pass
+2026-12-20T08:15:37.725Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T08:21:12.384Z gate: approve (diff SHA-256 939a22efbbbb40fcade401b9bac84d02e2b2e5eb2795cd75c98f7b45d8054573)
+2026-12-20T08:21:16.517Z publish: draft PR opened
+2026-12-20T08:21:16.521Z scratch copy removed (run ended without --keep)

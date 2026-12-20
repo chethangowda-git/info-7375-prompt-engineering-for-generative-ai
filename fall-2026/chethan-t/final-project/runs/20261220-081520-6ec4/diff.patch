@@ -1,0 +1,28 @@
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -5,8 +5,8 @@
+ 
+ export interface User {
+   id: string;
+-  email: string;
+-  fullName: string;
++  emailAddress: string;
++  name: string;
+   role: UserRole;
+   createdAt: string;
+ }
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -32,8 +32,8 @@
+ export function toUserSummary(user: User): UserSummary {
+   return {
+     id: user.id,
+-    displayName: user.fullName,
+-    email: user.email,
++    displayName: user.name,
++    email: user.emailAddress,
+     isAdmin: user.role === "admin",
+   };
+ }
