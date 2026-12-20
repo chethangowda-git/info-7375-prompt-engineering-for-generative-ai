@@ -1,0 +1,21 @@
+2026-12-20T09:38:55.934Z run 01-rename-user-fullname
+2026-12-20T09:38:55.934Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T09:38:55.934Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T09:38:55.934Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/01-rename-user-fullname.yaml
+2026-12-20T09:38:55.934Z model: live claude -p
+2026-12-20T09:38:55.944Z spec diff: 1 change(s)
+2026-12-20T09:38:55.944Z   [fix] property-renamed:User:fullName->name — User.fullName renamed to name (x-renamed-from)
+2026-12-20T09:38:55.947Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-01-rename-user-fullname-SEnrFA
+2026-12-20T09:38:55.947Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T09:38:56.253Z scanner: 2 location(s)
+2026-12-20T09:38:56.253Z   src/api/types.ts:9 [property-renamed:User:fullName->name] fullName: string;
+2026-12-20T09:38:56.253Z   src/lib/mappers.ts:35 [property-renamed:User:fullName->name] displayName: user.fullName,
+2026-12-20T09:38:58.924Z src/api/types.ts:9 [property-renamed:User:fullName->name]: attempt 1: applied "  fullName: string;" -> "  name: string;"
+2026-12-20T09:38:59.038Z src/api/types.ts:9 [property-renamed:User:fullName->name]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T09:39:02.729Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: attempt 1: applied "    displayName: user.fullName," -> "    displayName: user.name,"
+2026-12-20T09:39:02.843Z src/lib/mappers.ts:35 [property-renamed:User:fullName->name]: tsc after edit: pass
+2026-12-20T09:39:02.958Z final checks: tsc pass, tests pass
+2026-12-20T09:39:03.129Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T09:39:03.130Z gate: defer (diff SHA-256 7f65b4879092c5dffe9ee8c08b418da14223560a027e10844df82ea2c70383ca)
+2026-12-20T09:39:03.130Z deferred: run stopped; log and state kept
+2026-12-20T09:39:03.131Z scratch copy removed (run ended without --keep)

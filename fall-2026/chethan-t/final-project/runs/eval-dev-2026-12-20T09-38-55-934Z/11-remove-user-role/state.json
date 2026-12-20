@@ -1,0 +1,78 @@
+{
+  "runId": "11-remove-user-role",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "property-removed:User:role->",
+      "kind": "property-removed",
+      "class": "refuse",
+      "oldName": "role",
+      "newName": null,
+      "schema": "User",
+      "target": "property",
+      "detail": "User.role removed with no x-renamed-from marker"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "property-removed:User:role->",
+      "file": "src/api/types.ts",
+      "line": 10,
+      "text": "  role: UserRole;"
+    },
+    {
+      "changeId": "property-removed:User:role->",
+      "file": "src/lib/mappers.ts",
+      "line": 37,
+      "text": "    isAdmin: user.role === \"admin\","
+    }
+  ],
+  "attempts": {
+    "src/api/types.ts:10:property-removed:User:role->": 0,
+    "src/lib/mappers.ts:37:property-removed:User:role->": 0
+  },
+  "outcomes": [
+    {
+      "changeId": "property-removed:User:role->",
+      "file": "src/api/types.ts",
+      "line": 10,
+      "text": "  role: UserRole;",
+      "outcome": "refused",
+      "attempts": 0,
+      "blockedCitations": [],
+      "reason": "refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision"
+    },
+    {
+      "changeId": "property-removed:User:role->",
+      "file": "src/lib/mappers.ts",
+      "line": 37,
+      "text": "    isAdmin: user.role === \"admin\",",
+      "outcome": "refused",
+      "attempts": 0,
+      "blockedCitations": [],
+      "reason": "refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision"
+    }
+  ],
+  "refusedChanges": [
+    "property-removed:User:role->"
+  ],
+  "budgetUsed": {
+    "modelCalls": 0,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": false,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\ntests/client.test.ts:\n18 |   test(\"listUsers maps to summaries\", async () => {\n19 |     const list = await client.listUsers();\n20 |     const first = toUserSummary(list.users[0]);\n21 |     expect(first.displayName).toBe(\"Ada Example\");\n22 |     expect(first.email).toBe(\"ada@example.test\");\n23 |     expect(first.isAdmin).toBe(true);\n                               ^\nerror: expect(received).toBe(expected)\n\nExpected: true\nReceived: false\n\n      at <anonymous> (/private/var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-11-remove-user-role-Jjp3QO/tests/client.test.ts:23:27)\n(fail) users > listUsers maps to summaries [0.41ms]\n\n 8 pass\n 1 fail\n 22 expect() calls\nRan 9 tests across 1 file. [24.00ms]"
+    }
+  },
+  "status": "blocked",
+  "diffSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "decision": "defer"
+}

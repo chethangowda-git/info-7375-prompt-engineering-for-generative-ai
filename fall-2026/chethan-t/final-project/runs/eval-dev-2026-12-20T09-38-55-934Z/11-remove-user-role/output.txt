@@ -1,0 +1,60 @@
+run 11-remove-user-role
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/11-remove-user-role.yaml
+model: live claude -p
+spec diff: 1 change(s)
+  [refuse] property-removed:User:role-> — User.role removed with no x-renamed-from marker
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-11-remove-user-role-Jjp3QO
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 2 location(s)
+  src/api/types.ts:10 [property-removed:User:role->] role: UserRole;
+  src/lib/mappers.ts:37 [property-removed:User:role->] isAdmin: user.role === "admin",
+src/api/types.ts:10 [property-removed:User:role->]: refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision
+src/lib/mappers.ts:37 [property-removed:User:role->]: refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision
+final checks: tsc pass, tests FAIL
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests FAIL -> blocked
+
+========================================================================
+API Impact gate — run 11-remove-user-role
+Status: blocked
+========================================================================
+
+Changes (1):
+  [refuse] property-removed: User.role -> (none)   id=property-removed:User:role->
+         User.role removed with no x-renamed-from marker
+
+Locations (2):
+  src/api/types.ts:10  REFUSED  attempts=0  change=property-removed:User:role->
+      line: role: UserRole;
+      refused: refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision
+  src/lib/mappers.ts:37  REFUSED  attempts=0  change=property-removed:User:role->
+      line: isAdmin: user.role === "admin",
+      refused: refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision
+
+Checks:
+  tsc --noEmit: pass
+  bun test: FAIL
+      22 |     expect(first.email).toBe("ada@example.test");
+      23 |     expect(first.isAdmin).toBe(true);
+                                     ^
+      error: expect(received).toBe(expected)
+      
+      Expected: true
+      Received: false
+      
+            at <anonymous> (/private/var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-11-remove-user-role-Jjp3QO/tests/client.test.ts:23:27)
+      (fail) users > listUsers maps to summaries [0.41ms]
+      
+       8 pass
+       1 fail
+       22 expect() calls
+      Ran 9 tests across 1 file. [24.00ms]
+
+Diff (SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855):
+(empty: no file changed)
+--auto-defer: recording defer without asking.
+Recorded defer for diff e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 in approval.json.
+gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

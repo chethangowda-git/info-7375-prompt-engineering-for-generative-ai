@@ -1,0 +1,69 @@
+run 09-rename-order-placedat
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/09-rename-order-placedat.yaml
+model: live claude -p
+spec diff: 1 change(s)
+  [fix] property-renamed:Order:placedAt->createdAt — Order.placedAt renamed to createdAt (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-09-rename-order-placedat-OvJmNu
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 2 location(s)
+  src/api/types.ts:33 [property-renamed:Order:placedAt->createdAt] placedAt: string;
+  src/lib/mappers.ts:55 [property-renamed:Order:placedAt->createdAt] placedOn: order.placedAt.slice(0, 10),
+src/api/types.ts:33 [property-renamed:Order:placedAt->createdAt]: attempt 1: applied "  placedAt: string;" -> "  createdAt: string;"
+src/api/types.ts:33 [property-renamed:Order:placedAt->createdAt]: tsc after edit: fail (0 error(s) on this location)
+src/lib/mappers.ts:55 [property-renamed:Order:placedAt->createdAt]: attempt 1: applied "    placedOn: order.placedAt.slice(0, 10)," -> "    placedOn: order.createdAt.slice(0, 10),"
+src/lib/mappers.ts:55 [property-renamed:Order:placedAt->createdAt]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 09-rename-order-placedat
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] property-renamed: Order.placedAt -> createdAt   id=property-renamed:Order:placedAt->createdAt
+         Order.placedAt renamed to createdAt (x-renamed-from)
+
+Locations (2):
+  src/api/types.ts:33  FIXED  attempts=1  change=property-renamed:Order:placedAt->createdAt
+      line: placedAt: string;
+  src/lib/mappers.ts:55  FIXED  attempts=1  change=property-renamed:Order:placedAt->createdAt
+      line: placedOn: order.placedAt.slice(0, 10),
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 837e08dcbd78b4bb5911da6620297f8a796d54adb3a69afc0c640996cf96acbb):
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -30,7 +30,7 @@
+   status: OrderStatus;
+   totalCents: number;
+   currency: string;
+-  placedAt: string;
++  createdAt: string;
+   items: OrderItem[];
+ }
+ 
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -52,7 +52,7 @@
+     statusLabel: STATUS_LABELS[order.status],
+     total: formatMoney(order.totalCents, order.currency),
+     itemCount: order.items.reduce((sum, item) => sum + item.quantity, 0),
+-    placedOn: order.placedAt.slice(0, 10),
++    placedOn: order.createdAt.slice(0, 10),
+   };
+ }
+ 
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff 837e08dcbd78b4bb5911da6620297f8a796d54adb3a69afc0c640996cf96acbb in approval.json.
+gate: defer (diff SHA-256 837e08dcbd78b4bb5911da6620297f8a796d54adb3a69afc0c640996cf96acbb)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

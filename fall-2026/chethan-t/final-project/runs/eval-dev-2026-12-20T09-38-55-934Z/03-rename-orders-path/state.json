@@ -1,0 +1,57 @@
+{
+  "runId": "03-rename-orders-path",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+      "kind": "path-renamed",
+      "class": "fix",
+      "oldName": "/users/{userId}/orders",
+      "newName": "/users/{userId}/purchases",
+      "target": "path",
+      "detail": "path /users/{userId}/orders renamed to /users/{userId}/purchases (x-renamed-from)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+      "file": "src/api/client.ts",
+      "line": 56,
+      "text": "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);"
+    }
+  ],
+  "attempts": {
+    "src/api/client.ts:56:path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases": 1
+  },
+  "outcomes": [
+    {
+      "changeId": "path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases",
+      "file": "src/api/client.ts",
+      "line": 56,
+      "text": "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    }
+  ],
+  "refusedChanges": [],
+  "budgetUsed": {
+    "modelCalls": 1,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": true,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\n 9 pass\n 0 fail\n 23 expect() calls\nRan 9 tests across 1 file. [24.00ms]"
+    }
+  },
+  "status": "ready",
+  "diffSha256": "843c8f17e1c3e7191a40298b09ec13f23c5e16f1f6795785df4c38655259548a",
+  "decision": "defer"
+}

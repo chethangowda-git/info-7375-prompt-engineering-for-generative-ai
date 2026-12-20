@@ -1,0 +1,14 @@
+[
+  {
+    "changeId": "property-renamed:Order:placedAt->createdAt",
+    "file": "src/api/types.ts",
+    "line": 33,
+    "text": "  placedAt: string;"
+  },
+  {
+    "changeId": "property-renamed:Order:placedAt->createdAt",
+    "file": "src/lib/mappers.ts",
+    "line": 55,
+    "text": "    placedOn: order.placedAt.slice(0, 10),"
+  }
+]

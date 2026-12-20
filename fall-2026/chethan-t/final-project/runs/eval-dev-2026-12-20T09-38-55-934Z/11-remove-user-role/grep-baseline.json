@@ -1,0 +1,14 @@
+[
+  {
+    "changeId": "property-removed:User:role->",
+    "file": "src/api/types.ts",
+    "line": 10,
+    "text": "  role: UserRole;"
+  },
+  {
+    "changeId": "property-removed:User:role->",
+    "file": "src/lib/mappers.ts",
+    "line": 37,
+    "text": "    isAdmin: user.role === \"admin\","
+  }
+]

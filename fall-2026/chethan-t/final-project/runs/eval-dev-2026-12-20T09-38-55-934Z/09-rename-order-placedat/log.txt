@@ -1,0 +1,21 @@
+2026-12-20T09:39:28.443Z run 09-rename-order-placedat
+2026-12-20T09:39:28.443Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T09:39:28.443Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T09:39:28.443Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/09-rename-order-placedat.yaml
+2026-12-20T09:39:28.443Z model: live claude -p
+2026-12-20T09:39:28.446Z spec diff: 1 change(s)
+2026-12-20T09:39:28.446Z   [fix] property-renamed:Order:placedAt->createdAt — Order.placedAt renamed to createdAt (x-renamed-from)
+2026-12-20T09:39:28.449Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-09-rename-order-placedat-OvJmNu
+2026-12-20T09:39:28.449Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T09:39:28.636Z scanner: 2 location(s)
+2026-12-20T09:39:28.636Z   src/api/types.ts:33 [property-renamed:Order:placedAt->createdAt] placedAt: string;
+2026-12-20T09:39:28.636Z   src/lib/mappers.ts:55 [property-renamed:Order:placedAt->createdAt] placedOn: order.placedAt.slice(0, 10),
+2026-12-20T09:39:31.670Z src/api/types.ts:33 [property-renamed:Order:placedAt->createdAt]: attempt 1: applied "  placedAt: string;" -> "  createdAt: string;"
+2026-12-20T09:39:31.787Z src/api/types.ts:33 [property-renamed:Order:placedAt->createdAt]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T09:39:35.490Z src/lib/mappers.ts:55 [property-renamed:Order:placedAt->createdAt]: attempt 1: applied "    placedOn: order.placedAt.slice(0, 10)," -> "    placedOn: order.createdAt.slice(0, 10),"
+2026-12-20T09:39:35.609Z src/lib/mappers.ts:55 [property-renamed:Order:placedAt->createdAt]: tsc after edit: pass
+2026-12-20T09:39:35.723Z final checks: tsc pass, tests pass
+2026-12-20T09:39:35.859Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T09:39:35.860Z gate: defer (diff SHA-256 837e08dcbd78b4bb5911da6620297f8a796d54adb3a69afc0c640996cf96acbb)
+2026-12-20T09:39:35.860Z deferred: run stopped; log and state kept
+2026-12-20T09:39:35.861Z scratch copy removed (run ended without --keep)

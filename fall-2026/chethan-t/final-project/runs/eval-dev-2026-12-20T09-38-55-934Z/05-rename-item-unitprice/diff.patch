@@ -1,0 +1,24 @@
+diff --git a/src/api/types.ts b/src/api/types.ts
+--- a/src/api/types.ts
++++ b/src/api/types.ts
+@@ -21,7 +21,7 @@
+ export interface OrderItem {
+   sku: string;
+   quantity: number;
+-  unitPriceCents: number;
++  priceCents: number;
+ }
+ 
+ export interface Order {
+diff --git a/src/lib/mappers.ts b/src/lib/mappers.ts
+--- a/src/lib/mappers.ts
++++ b/src/lib/mappers.ts
+@@ -60,7 +60,7 @@
+   return order.items.map((item) => ({
+     sku: item.sku,
+     quantity: item.quantity,
+-    unitPrice: formatMoney(item.unitPriceCents, order.currency),
++    unitPrice: formatMoney(item.priceCents, order.currency),
+   }));
+ }
+ 

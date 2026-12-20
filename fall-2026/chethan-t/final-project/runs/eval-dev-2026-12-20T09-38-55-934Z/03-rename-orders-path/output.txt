@@ -1,0 +1,52 @@
+run 03-rename-orders-path
+repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/03-rename-orders-path.yaml
+model: live claude -p
+spec diff: 1 change(s)
+  [fix] path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases — path /users/{userId}/orders renamed to /users/{userId}/purchases (x-renamed-from)
+scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-03-rename-orders-path-D0w7zQ
+new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+scanner: 1 location(s)
+  src/api/client.ts:56 [path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases] return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);
+src/api/client.ts:56 [path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases]: attempt 1: applied "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);" -> "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/purchases${query}`);"
+src/api/client.ts:56 [path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases]: tsc after edit: pass
+final checks: tsc pass, tests pass
+stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+
+========================================================================
+API Impact gate — run 03-rename-orders-path
+Status: ready
+========================================================================
+
+Changes (1):
+  [fix] path-renamed: /users/{userId}/orders -> /users/{userId}/purchases   id=path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases
+         path /users/{userId}/orders renamed to /users/{userId}/purchases (x-renamed-from)
+
+Locations (1):
+  src/api/client.ts:56  FIXED  attempts=1  change=path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases
+      line: return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);
+
+Checks:
+  tsc --noEmit: pass
+  bun test: pass
+
+Diff (SHA-256 843c8f17e1c3e7191a40298b09ec13f23c5e16f1f6795785df4c38655259548a):
+diff --git a/src/api/client.ts b/src/api/client.ts
+--- a/src/api/client.ts
++++ b/src/api/client.ts
+@@ -53,7 +53,7 @@
+     },
+     listUserOrders(userId, options = {}) {
+       const query = options.status ? `?status=${encodeURIComponent(options.status)}` : "";
+-      return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);
++      return request<OrderList>(`/users/${encodeURIComponent(userId)}/purchases${query}`);
+     },
+     createOrder(order) {
+       return request<Order>("/orders", {
+
+--auto-defer: recording defer without asking.
+Recorded defer for diff 843c8f17e1c3e7191a40298b09ec13f23c5e16f1f6795785df4c38655259548a in approval.json.
+gate: defer (diff SHA-256 843c8f17e1c3e7191a40298b09ec13f23c5e16f1f6795785df4c38655259548a)
+deferred: run stopped; log and state kept
+scratch copy removed (run ended without --keep)

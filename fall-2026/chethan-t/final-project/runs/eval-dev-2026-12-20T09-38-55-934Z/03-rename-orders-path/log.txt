@@ -1,0 +1,18 @@
+2026-12-20T09:39:03.134Z run 03-rename-orders-path
+2026-12-20T09:39:03.134Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T09:39:03.134Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T09:39:03.134Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/03-rename-orders-path.yaml
+2026-12-20T09:39:03.134Z model: live claude -p
+2026-12-20T09:39:03.139Z spec diff: 1 change(s)
+2026-12-20T09:39:03.139Z   [fix] path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases — path /users/{userId}/orders renamed to /users/{userId}/purchases (x-renamed-from)
+2026-12-20T09:39:03.142Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-03-rename-orders-path-D0w7zQ
+2026-12-20T09:39:03.142Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T09:39:03.293Z scanner: 1 location(s)
+2026-12-20T09:39:03.293Z   src/api/client.ts:56 [path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases] return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);
+2026-12-20T09:39:07.130Z src/api/client.ts:56 [path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases]: attempt 1: applied "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/orders${query}`);" -> "      return request<OrderList>(`/users/${encodeURIComponent(userId)}/purchases${query}`);"
+2026-12-20T09:39:07.249Z src/api/client.ts:56 [path-renamed:paths:/users/{userId}/orders->/users/{userId}/purchases]: tsc after edit: pass
+2026-12-20T09:39:07.361Z final checks: tsc pass, tests pass
+2026-12-20T09:39:07.513Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T09:39:07.515Z gate: defer (diff SHA-256 843c8f17e1c3e7191a40298b09ec13f23c5e16f1f6795785df4c38655259548a)
+2026-12-20T09:39:07.515Z deferred: run stopped; log and state kept
+2026-12-20T09:39:07.516Z scratch copy removed (run ended without --keep)

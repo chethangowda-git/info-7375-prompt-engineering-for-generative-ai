@@ -1,0 +1,21 @@
+2026-12-20T09:39:07.519Z run 05-rename-item-unitprice
+2026-12-20T09:39:07.519Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T09:39:07.519Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T09:39:07.519Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/05-rename-item-unitprice.yaml
+2026-12-20T09:39:07.519Z model: live claude -p
+2026-12-20T09:39:07.522Z spec diff: 1 change(s)
+2026-12-20T09:39:07.522Z   [fix] property-renamed:OrderItem:unitPriceCents->priceCents — OrderItem.unitPriceCents renamed to priceCents (x-renamed-from)
+2026-12-20T09:39:07.525Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-05-rename-item-unitprice-eO8QGr
+2026-12-20T09:39:07.525Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T09:39:07.720Z scanner: 2 location(s)
+2026-12-20T09:39:07.721Z   src/api/types.ts:24 [property-renamed:OrderItem:unitPriceCents->priceCents] unitPriceCents: number;
+2026-12-20T09:39:07.721Z   src/lib/mappers.ts:63 [property-renamed:OrderItem:unitPriceCents->priceCents] unitPrice: formatMoney(item.unitPriceCents, order.currency),
+2026-12-20T09:39:11.409Z src/api/types.ts:24 [property-renamed:OrderItem:unitPriceCents->priceCents]: attempt 1: applied "  unitPriceCents: number;" -> "  priceCents: number;"
+2026-12-20T09:39:11.523Z src/api/types.ts:24 [property-renamed:OrderItem:unitPriceCents->priceCents]: tsc after edit: fail (0 error(s) on this location)
+2026-12-20T09:39:14.496Z src/lib/mappers.ts:63 [property-renamed:OrderItem:unitPriceCents->priceCents]: attempt 1: applied "    unitPrice: formatMoney(item.unitPriceCents, order.currency)," -> "    unitPrice: formatMoney(item.priceCents, order.currency),"
+2026-12-20T09:39:14.613Z src/lib/mappers.ts:63 [property-renamed:OrderItem:unitPriceCents->priceCents]: tsc after edit: pass
+2026-12-20T09:39:14.734Z final checks: tsc pass, tests pass
+2026-12-20T09:39:14.886Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests pass -> ready
+2026-12-20T09:39:14.886Z gate: defer (diff SHA-256 cf3b43ffc1c0deada46b8c3bf696510c64abfb533c51f1a3502c6eea92d7656b)
+2026-12-20T09:39:14.886Z deferred: run stopped; log and state kept
+2026-12-20T09:39:14.888Z scratch copy removed (run ended without --keep)

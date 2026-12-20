@@ -1,0 +1,19 @@
+2026-12-20T09:39:35.863Z run 11-remove-user-role
+2026-12-20T09:39:35.863Z repo: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app (never modified; all work is in a scratch copy)
+2026-12-20T09:39:35.863Z old spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app/openapi.yaml
+2026-12-20T09:39:35.863Z new spec: ~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/eval/dev/11-remove-user-role.yaml
+2026-12-20T09:39:35.863Z model: live claude -p
+2026-12-20T09:39:35.866Z spec diff: 1 change(s)
+2026-12-20T09:39:35.866Z   [refuse] property-removed:User:role-> — User.role removed with no x-renamed-from marker
+2026-12-20T09:39:35.868Z scratch copy: /var/folders/c5/h7xljt4n61qf193dvr2zkd9h0000gn/T/api-impact-scratch-11-remove-user-role-Jjp3QO
+2026-12-20T09:39:35.868Z new spec placed at openapi.yaml in the scratch copy (input for the checks; not part of the diff)
+2026-12-20T09:39:36.038Z scanner: 2 location(s)
+2026-12-20T09:39:36.039Z   src/api/types.ts:10 [property-removed:User:role->] role: UserRole;
+2026-12-20T09:39:36.039Z   src/lib/mappers.ts:37 [property-removed:User:role->] isAdmin: user.role === "admin",
+2026-12-20T09:39:36.039Z src/api/types.ts:10 [property-removed:User:role->]: refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision
+2026-12-20T09:39:36.039Z src/lib/mappers.ts:37 [property-removed:User:role->]: refused by rule (R5.1): property-removed — User.role removed with no x-renamed-from marker; needs a product decision
+2026-12-20T09:39:36.162Z final checks: tsc pass, tests FAIL
+2026-12-20T09:39:36.335Z stop condition: rescan finds 0 fix-class location(s) (0 refused), tsc pass, tests FAIL -> blocked
+2026-12-20T09:39:36.335Z gate: defer (diff SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+2026-12-20T09:39:36.335Z deferred: run stopped; log and state kept
+2026-12-20T09:39:36.337Z scratch copy removed (run ended without --keep)

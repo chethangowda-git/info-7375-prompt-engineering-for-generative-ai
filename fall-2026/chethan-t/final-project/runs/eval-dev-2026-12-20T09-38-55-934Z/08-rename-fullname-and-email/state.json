@@ -1,0 +1,116 @@
+{
+  "runId": "08-rename-fullname-and-email",
+  "repo": "~/code/info-7375-prompt-engineering-for-generative-ai/fall-2026/chethan-t/final-project/fixtures/app",
+  "changes": [
+    {
+      "id": "property-renamed:User:email->emailAddress",
+      "kind": "property-renamed",
+      "class": "fix",
+      "oldName": "email",
+      "newName": "emailAddress",
+      "schema": "User",
+      "target": "property",
+      "detail": "User.email renamed to emailAddress (x-renamed-from)"
+    },
+    {
+      "id": "property-renamed:User:fullName->name",
+      "kind": "property-renamed",
+      "class": "fix",
+      "oldName": "fullName",
+      "newName": "name",
+      "schema": "User",
+      "target": "property",
+      "detail": "User.fullName renamed to name (x-renamed-from)"
+    }
+  ],
+  "locations": [
+    {
+      "changeId": "property-renamed:User:email->emailAddress",
+      "file": "src/api/types.ts",
+      "line": 8,
+      "text": "  email: string;"
+    },
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/api/types.ts",
+      "line": 9,
+      "text": "  fullName: string;"
+    },
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/lib/mappers.ts",
+      "line": 35,
+      "text": "    displayName: user.fullName,"
+    },
+    {
+      "changeId": "property-renamed:User:email->emailAddress",
+      "file": "src/lib/mappers.ts",
+      "line": 36,
+      "text": "    email: user.email,"
+    }
+  ],
+  "attempts": {
+    "src/api/types.ts:8:property-renamed:User:email->emailAddress": 1,
+    "src/api/types.ts:9:property-renamed:User:fullName->name": 1,
+    "src/lib/mappers.ts:35:property-renamed:User:fullName->name": 1,
+    "src/lib/mappers.ts:36:property-renamed:User:email->emailAddress": 1
+  },
+  "outcomes": [
+    {
+      "changeId": "property-renamed:User:email->emailAddress",
+      "file": "src/api/types.ts",
+      "line": 8,
+      "text": "  email: string;",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/api/types.ts",
+      "line": 9,
+      "text": "  fullName: string;",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "property-renamed:User:fullName->name",
+      "file": "src/lib/mappers.ts",
+      "line": 35,
+      "text": "    displayName: user.fullName,",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    },
+    {
+      "changeId": "property-renamed:User:email->emailAddress",
+      "file": "src/lib/mappers.ts",
+      "line": 36,
+      "text": "    email: user.email,",
+      "outcome": "fixed",
+      "attempts": 1,
+      "blockedCitations": []
+    }
+  ],
+  "refusedChanges": [],
+  "budgetUsed": {
+    "modelCalls": 4,
+    "maxModelCalls": 20,
+    "maxAttemptsPerLocation": 2
+  },
+  "rescanRemaining": [],
+  "checks": {
+    "tsc": {
+      "ok": true,
+      "output": ""
+    },
+    "tests": {
+      "ok": true,
+      "output": "bun test v1.4.5 (a7733435c)\n\n\n 9 pass\n 0 fail\n 23 expect() calls\nRan 9 tests across 1 file. [24.00ms]"
+    }
+  },
+  "status": "ready",
+  "diffSha256": "939a22efbbbb40fcade401b9bac84d02e2b2e5eb2795cd75c98f7b45d8054573",
+  "decision": "defer"
+}
