@@ -23,6 +23,10 @@ export interface ChangeRecord {
   oldName: string | null;
   /** New name; null when removed. */
   newName: string | null;
+  /** What the scanner looks for: a schema property, a path template, a query parameter or an enum value. */
+  target?: "property" | "path" | "parameter" | "enum";
+  /** Human-readable note on what changed, for the gate and logs. */
+  detail?: string;
 }
 
 /** §2: `api-impact.config.json` at the target's root. */
