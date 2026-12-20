@@ -27,7 +27,7 @@ function ops(a: string[], b: string[]): Op[] {
     if (i < n && j < m && a[i] === b[j]) {
       out.push({ kind: " ", text: a[i++] });
       j++;
-    } else if (j < m && (i >= n || lcs[i][j + 1] >= lcs[i + 1][j])) {
+    } else if (j < m && (i >= n || lcs[i][j + 1] > lcs[i + 1][j])) {
       out.push({ kind: "+", text: b[j++] });
     } else {
       out.push({ kind: "-", text: a[i++] });
