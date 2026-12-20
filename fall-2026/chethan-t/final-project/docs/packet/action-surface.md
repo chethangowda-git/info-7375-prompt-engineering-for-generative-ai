@@ -6,8 +6,10 @@
 ## Who holds authority
 
 - **Owner (Chethan Gowda GT):** runs the tool and is the only approver at the gate.
-- **Stranger-run tester:** added as a collaborator on the sandbox repo only. Runs the tool from
-  the README; the owner approves at the gate while sitting with them.
+- **Stranger-run tester:** ran the tool alone from the README on 2026-12-20, replay + dry-run
+  only. Not added as a collaborator on the sandbox repo; no pull request. The tester typed
+  approve at the gate themselves; in dry-run that makes no GitHub call. (Updated 2026-12-20
+  after the stranger run; see STRANGER-RUN.md.)
 - **Fix agent (Claude via `claude -p`):** may only return text (a proposed fix or a refusal).
   It runs with its own tools disabled, so it cannot read, write or run anything itself. All
   actions below are taken by the tool's code, never by the model.
@@ -41,7 +43,7 @@
 | What | Authority | Rule |
 |---|---|---|
 | Prompt to Claude via `claude -p` | owner's Claude Code login | Live mode only. Never includes the answer key or credentials (**enforced**). Replay mode sends nothing. |
-| New branch + draft pull request | the runner's GitHub login (owner, or the stranger-run tester added as a sandbox collaborator), **after the owner's approval** | Only to the configured sandbox repo, never to the default branch, and only if the approval's diff hash matches the diff shown (**enforced**). |
+| New branch + draft pull request | the owner's GitHub login, **after the owner's approval** (the stranger run used dry-run only and sent nothing) | Only to the configured sandbox repo, never to the default branch, and only if the approval's diff hash matches the diff shown (**enforced**). |
 
 ## Dry-run mode (`--dry-run`)
 

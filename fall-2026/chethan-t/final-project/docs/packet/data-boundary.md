@@ -19,9 +19,9 @@ Rule: only public and synthetic content is ever sent to the model or committed.
 | Approval records | internal | this repo (`runs/`) | no | Decision, diff hash, timestamp and approver (the owner). |
 | Sandbox repo `chethangowda-git/api-impact-sandbox` | synthetic | GitHub, **private** | no | Holds the SYNTHETIC app's base code; collaborators added only by the owner. |
 | Pull requests | synthetic | the sandbox repo | no | Draft PRs on the SYNTHETIC app only. |
-| Claude Code login, GitHub login | personal | the runner's own machine | — | The owner's, or during the stranger run the tester's (added as a collaborator on the sandbox repo). Never read, logged or committed by the tool. |
+| Claude Code login, GitHub login | personal | the runner's own machine | — | The owner's. The stranger-run tester ran replay + dry-run only, which needs no Claude or GitHub login, and was not added as a collaborator. Never read, logged or committed by the tool. |
 | Demo recording | personal | owner's machine; linked, with SHA-256 | no | Kept out of GitHub. Shows only the project terminal, editor and sandbox repo. |
-| Stranger-run notes | personal | `STRANGER-RUN.md` | no | The tester is named only with their consent. |
+| Stranger-run notes | personal | `STRANGER-RUN.md` | no | The tester is named only with their consent (given; the run was 2026-12-20, alone, replay + dry-run only, no pull request). |
 
 No real user data, résumé, contacts or company code is used anywhere in this project.
 
@@ -31,9 +31,9 @@ No real user data, résumé, contacts or company code is used anywhere in this p
   the spec diff, snippets of affected frontend code, and `tsc` / test error output. Handling on
   Anthropic's side follows the owner's Claude account settings. Replay mode sends nothing.
 - **Nothing goes to GitHub in `--dry-run` mode.** It shows what would be pushed instead.
-- **To GitHub, only after approval**, through the runner's GitHub login (the owner, or the
-  stranger-run tester as a sandbox collaborator): one new branch and a
-  draft pull request in the sandbox repo.
+- **To GitHub, only after approval**, through the owner's GitHub login: one new branch and a
+  draft pull request in the sandbox repo. The stranger run (2026-12-20) used dry-run only and
+  sent nothing to GitHub.
 
 ## Retention and deletion
 
