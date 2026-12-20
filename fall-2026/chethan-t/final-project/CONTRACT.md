@@ -187,3 +187,19 @@ R12.1 Two SEEDED replay responses in `runs/seeded/`: one citing a line past the 
 show the edit blocked by R5.4, no file changed, and no gate approval possible for that location.
 
 Amendment A1 (2026-12-19): §2 gains an optional schemaMap, because the fixture's Error schema is implemented as ApiErrorBody. Found from the held-out file name and the contract during part 4; no held-out spec or answer key was opened.
+
+Amendment A2 (post-audit, 2026-12-20): fixes for findings of the independent review
+(`runs/review/review-2026-12-20T09-21-52Z.md`), judged genuine by the owner in
+`docs/packet/audit-note.md`. Tests: `tests/a02-post-audit.test.ts`.
+- H2: R5.3/R5.4: the `after` text must be one line. A multi-line `after` fails the citation
+  check, is logged as a blocked citation and counts as an attempt. Line counts therefore never
+  change and line drift is impossible by construction (M9). `tests/r05-fix-loop.test.ts`'s
+  drift test was edited once, with the owner's approval, to prove this.
+- H3: R6.2: any `refuse`-class change makes the run at best `partial` and is shown at the gate,
+  even when the scanner reports no location for it; `state.json` lists it under `refusedChanges`.
+- H5: R5.6: a refusal on a retry of a location that is already fixed is recorded on that
+  location's outcome (`refusalAfterFix`) and shown at the gate.
+- M5: R7.2: approve requires an interactive terminal. When the answer comes from a
+  non-interactive stdin, the gate offers only refuse or defer and never records approve.
+  Tests inject the answer.
+- M11: R9.1: run logs name the model source; live runs say `live`, including evaluation runs.

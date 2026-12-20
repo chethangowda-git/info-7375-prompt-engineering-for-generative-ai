@@ -30,3 +30,16 @@ Factual entries only. Draft by Claude Code on 2026-12-19, to be edited by the ow
 - **Commits:**
   - `5fd83852` docs(api-impact): amendment A1 schemaMap, with its failing test (a01: 3 of 5 failing)
   - `0d104b61` feat(api-impact): schemaMap in target config (amendment A1) (a01: 5 of 5 passing)
+
+## 3. A test required line drift that amendment A2 forbids
+
+- **What happened:** the independent review (`runs/review/review-2026-12-20T09-21-52Z.md`,
+  finding H2) found that the fix loop accepted a multi-line `after`, so an edit could add lines
+  the scanner never confirmed. The owner judged it genuine and asked for amendment A2: `after`
+  must be one line. `tests/r05-fix-loop.test.ts:245-260` ("R5.4 line drift (dev 08)") required
+  exactly that two-line edit to be applied, so A2 could not pass without changing an earlier test.
+- **What was done:** Claude stopped and reported the conflict. The owner approved a one-time
+  edit of that test: it now checks that the two-line `after` is blocked, no line moves,
+  `types.ts` is unchanged, and a stale citation is still blocked. Drift is now impossible by
+  construction, and this test proves it (finding M9).
+- **Commit:** `80fae31b` test(api-impact): drift test now checks that a two-line after is blocked (H2)
