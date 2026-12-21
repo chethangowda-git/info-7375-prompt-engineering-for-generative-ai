@@ -56,6 +56,9 @@ record who wrote it.
 - `README.md`, `FRICTIONAL.md`, and the text of `docs/packet/audit-note.md` (content from the
   owner).
 - These drafts: `docs/packet/plan.md`, `gates.md`, `evidence.md`, `artifact.md` and this file.
+- `frictional-run.json`, the test path fix in `tests/helpers.ts`, `tests/r07-gate.test.ts` and
+  `tests/r10-sandbox-init.test.ts` (`db9d4643`), the restructuring of `FRICTIONAL.md` under the
+  five rubric rows, and `LICENSE` (MIT; the owner named the copyright holder).
 - The evaluation runs, the SEEDED runs, the replay run and the independent review run, as
   described in [`docs/packet/evidence.md`](docs/packet/evidence.md).
 
@@ -103,8 +106,10 @@ Transitive dependencies were not listed or checked. `node_modules` is not commit
 | GitHub CLI (`gh`) | 2.101.0 | creating the sandbox repo and opening the draft PR, under the owner's GitHub login |
 | VHS ([charmbracelet/vhs](https://github.com/charmbracelet/vhs)) | 2.0.1 | recording the demo video from [`demo/demo.tape`](demo/demo.tape); MIT license, read from its installed `LICENSE` file on 2026-12-20 |
 | FFmpeg (`ffmpeg`, `ffprobe`) | 9.1 | encoding the demo video (used by VHS) and reading its duration |
+| Frictional ([nikbearbrown/frictional](https://github.com/nikbearbrown/frictional)) | commit `ad1df6f` | self-audit before submission, and the clean-container run of [`frictional-run.json`](frictional-run.json); no license file in that repo at `ad1df6f` |
+| Docker Desktop, image `oven/bun:1.4.5` | 28.3.3 | the container Frictional ran the README's commands in |
 
-The licenses of Bun, Claude Code, `gh` and FFmpeg were not checked.
+The licenses of Bun, Claude Code, `gh`, FFmpeg and Docker Desktop were not checked.
 
 ### Demo recording
 

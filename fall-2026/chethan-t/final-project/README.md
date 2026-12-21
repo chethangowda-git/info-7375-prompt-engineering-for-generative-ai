@@ -23,7 +23,7 @@ A scripted terminal recording made with [VHS](https://github.com/charmbracelet/v
 (labeled on screen) with `--dry-run`, so it makes no model call and no GitHub call. The narration is
 typed on screen as first-person `#` comments; the video has no audio track. The MP4 is not in git.
 
-## Quick start (fresh clone)
+## Install and quick start (fresh clone)
 
 No Claude or GitHub login is needed for this path. Install [Bun](https://bun.sh) first, then
 **open a new terminal after installing Bun** so that `bun` is on your PATH.
@@ -208,6 +208,16 @@ Ran (full commands and output in [`docs/packet/evidence.md`](docs/packet/evidenc
   `not published (dry-run)`); this is the only typed approve in dry-run since A2. Their
   output was not saved. See [`STRANGER-RUN.md`](STRANGER-RUN.md).
 - An independent read-only review: `runs/review/review-2026-12-20T09-21-52Z.md` (25 findings).
+- A [Frictional](https://github.com/nikbearbrown/frictional) self-audit with `--run`
+  (2026-12-20 EST; 2026-12-21 00:36–00:40 UTC), using [`frictional-run.json`](frictional-run.json) in a clean
+  `oven/bun:1.4.5` container. With the committed spec, which turns the network off after
+  setup, setup passed and Frictional stopped before the run and the tests: it could not
+  confirm the network was off, because Docker Desktop shows extra tunnel interfaces even with no
+  network (a Docker Desktop limit). With a copy of the spec that left the network on, setup,
+  the replay + `--dry-run` run (status `ready`, `defer` recorded) and `bun test` (138/138)
+  passed, after the test path fix in `db9d4643`; before that fix, 2 of 138 tests failed there.
+  See [`docs/packet/evidence.md`](docs/packet/evidence.md#frictional-container-run-no-model-call)
+  and [`FRICTIONAL.md`](FRICTIONAL.md) entry 12.
 
 Not run:
 

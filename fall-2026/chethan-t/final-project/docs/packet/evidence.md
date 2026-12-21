@@ -30,6 +30,7 @@ Evidence is split by where it came from:
 | after 09:29 | amendment A2: failing tests, then implementation | `80fae31b`, `2c38cad0`, `0b5d2159` |
 | 09:38:58–09:39:35 | live dev evaluation (after A2) | `b66f7824` |
 | 10:07 | owner's review of the SEEDED controlled-failure runs (§4) | recorded in this file |
+| 2026-12-21 00:36–00:40 | Frictional container runs and the test path fix (§2) | `db9d4643` |
 
 The held-out evaluation and the PR run both predate amendment A2.
 
@@ -226,6 +227,44 @@ and `defer` recorded. The folder was copied into `runs/` afterwards.
 
 Replay's limit (M7): replay returns saved responses in order and does not check that the
 prompts match the ones originally sent.
+
+### Frictional container run (no model call)
+
+Run by Claude Code on 2026-12-21 (UTC) at the owner's request, with
+[Frictional](https://github.com/nikbearbrown/frictional) at `ad1df6f`, Docker Desktop 28.3.3
+and image `oven/bun:1.4.5` (`sha256:3aa040e5…2ee18`). [`frictional-run.json`](../../frictional-run.json)
+holds the README's own commands: `bun install` at the root and in `fixtures/app`, `bun test`,
+and the replay + `--dry-run` command for dev case 08 with `approve` piped on stdin.
+
+```bash
+./frictional audit <this folder> --out ~/frictional-report-1 --deadline 2026-12-20T23:59:00-05:00 --run
+```
+
+The second and third runs added `--run-spec <scratch copy of frictional-run.json>` and wrote to
+their own `--out` folders (`~/frictional-report-1b-network-all`, `~/frictional-report-2-network-all`).
+
+| Run (UTC) | Spec | Setup | Replay run | `bun test` |
+|---|---|---|---|---|
+| 00:36:54–00:37:07 | committed (`"network": "setup"`) | passed | not run | not run |
+| 00:37:40–00:38:05 | scratch copy, `"network": "all"` | passed | passed | failed, 136/138 |
+| 00:39:17–00:39:41 | scratch copy, `"network": "all"`, after the test path fix | passed | passed | passed, 138/138 |
+
+- **Committed spec:** Frictional stopped after setup with `network-not-off`. It accepts only `lo`
+  in `/sys/class/net` once the network is cut, and Docker Desktop's kernel also shows `ip6tnl0`,
+  `ip_vti0`, `sit0` and `tunl0`, even in a `docker run --network none` container. This is a
+  limit of Docker Desktop on this Mac, not a project failure. The committed spec still turns
+  the network off after setup.
+- **Network on, before the fix:** R10.1 (`tests/r10-sandbox-init.test.ts:73`) and R7.4
+  (`tests/r07-gate.test.ts:259`) failed. `tests/helpers.ts` set
+  `COURSE_REPO = resolve(ROOT, "../../..")`; in the container the folder is at `/work`, so
+  `COURSE_REPO` was `/` and every temp folder "started with" it.
+- **Network on, after the fix:** `insideCourseRepo()` compares whole path segments. The
+  replay run ended `status ready, decision defer, model calls 4`, diff SHA-256 `939a22ef…4573`
+  (as in the PR run), and `bun test` passed 138/138. This run used the working tree that was
+  committed as `db9d4643` 14 seconds later.
+
+The reports are outside the repo and not committed. Not shown by these runs: a live run,
+`sandbox-init` or a pull request from another machine.
 
 ---
 
