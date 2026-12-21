@@ -2,7 +2,7 @@
 
 > Drafted 2026-12-20 by Claude Code from the repo's own files, commits and run folders, after the
 > code was built. It describes the flow as implemented in `src/` at commit `61f1bce2` plus
-> amendment A2, not a plan written before the build. The owner has not yet reviewed this draft.
+> amendment A2, not a plan written before the build. Reviewed by the owner 2026-12-20.
 > Rules are in [`CONTRACT.md`](../../CONTRACT.md); evidence is in [`evidence.md`](evidence.md).
 
 ## Steps and dependencies

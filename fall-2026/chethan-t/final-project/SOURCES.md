@@ -1,7 +1,7 @@
 # Sources — API Impact
 
 > Drafted 2026-12-20 by Claude Code from the commit history, file headers and installed package
-> metadata. The owner has not yet reviewed this draft. The packet files
+> metadata. Reviewed by the owner 2026-12-20. The packet files
 > ([`brief.md`](docs/packet/brief.md), [`action-surface.md`](docs/packet/action-surface.md),
 > [`data-boundary.md`](docs/packet/data-boundary.md), [`premortem.md`](docs/packet/premortem.md))
 > and [`CONTRACT.md`](CONTRACT.md) say they were "drafted with Claude from my answers in a

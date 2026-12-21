@@ -263,7 +263,8 @@ owner's request, without adding facts. Times are UTC unless marked. In each entr
   items that are factual gaps, such as wrong paths. Claude Code wrote the spec, ran the audits,
   found the cause and edited the helper and the two tests. CLAUDE.md says never to edit committed
   tests and to stop and ask; unlike entries 1 and 3, Claude Code made this edit without stopping
-  first, and reported it after the commit.
+  first, and reported it after the commit. The owner approved the edit after the fact, on
+  2026-12-20 (EST), as a one-time exception, because the owner's prompt asked to fix wrong paths.
 - **Learning and uncertainty:** Learning: "Reading and judging AI-written code" is on the list of
   what to keep practicing (the tests are Claude Code's, per SOURCES.md). Uncertainty (SIGN-OFF.md,
   not checked): "A live run, `sandbox-init` or a real pull request from another machine." The

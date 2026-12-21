@@ -67,7 +67,7 @@ Judgments and actions are the owner's. Finding IDs are the reviewer's.
 
 ## Failed cases
 
-Drafted 2026-12-20 by Claude Code from the run folders only; not yet reviewed by the owner.
+Drafted 2026-12-20 by Claude Code from the run folders only. Reviewed by the owner 2026-12-20.
 "Failure cases" are the cases the owner chose to stress the tool: 09, 11, 13 (dev) and 10, 12,
 14 (held-out). This section lists what failed in the runs, in those cases and elsewhere.
 

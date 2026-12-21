@@ -1,8 +1,7 @@
 # Artifact — API Impact
 
 > Drafted 2026-12-20 by Claude Code from `package.json`, `src/cli.ts`, [`CONTRACT.md`](../../CONTRACT.md)
-> and the commands that ran (see [`evidence.md`](evidence.md)). The owner has not yet reviewed
-> this draft.
+> and the commands that ran (see [`evidence.md`](evidence.md)). Reviewed by the owner 2026-12-20.
 
 ## What it is
 

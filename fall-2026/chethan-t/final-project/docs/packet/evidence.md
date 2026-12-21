@@ -1,7 +1,6 @@
 # Evidence — API Impact
 
-> Drafted 2026-12-20 by Claude Code from the repo's files, commits and run folders. The owner
-> has not yet reviewed this draft. Every number below comes from a file in `runs/`, a commit, or
+> Drafted 2026-12-20 by Claude Code from the repo's files, commits and run folders. Reviewed by the owner 2026-12-20. Every number below comes from a file in `runs/`, a commit, or
 > a command whose output is quoted. The target app and all eval cases are SYNTHETIC; the
 > controlled-failure responses are SEEDED (hand-written, not model output).
 > Plan: [`plan.md`](plan.md). Gate: [`gates.md`](gates.md). Rules: [`CONTRACT.md`](../../CONTRACT.md).

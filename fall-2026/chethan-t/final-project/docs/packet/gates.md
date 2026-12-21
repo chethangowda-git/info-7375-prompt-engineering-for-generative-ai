@@ -1,8 +1,7 @@
 # Gates — API Impact
 
 > Drafted 2026-12-20 by Claude Code from `src/gate.ts`, `src/run.ts`, [`CONTRACT.md`](../../CONTRACT.md)
-> §7 and amendment A2, and the run folder `runs/20261220-081520-6ec4/`. The owner has not yet
-> reviewed this draft.
+> §7 and amendment A2, and the run folder `runs/20261220-081520-6ec4/`. Reviewed by the owner 2026-12-20.
 
 ## The one human gate
 
