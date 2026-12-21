@@ -11,12 +11,16 @@ import {
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
-import { join, relative, resolve } from "node:path";
+import { join, relative, resolve, sep } from "node:path";
 import { parse, stringify } from "yaml";
 import type { CheckResult, CheckRunner, Exec, ExecResult, ModelClient } from "../src/types";
 
 export const ROOT = resolve(import.meta.dir, "..");
 export const COURSE_REPO = resolve(ROOT, "../../..");
+// True if p is COURSE_REPO or inside it, compared by whole path segments. A plain
+// startsWith is wrong when the project is copied out of the course repo (e.g. to /work in a
+// container): COURSE_REPO is then "/" and every absolute path would "start with" it.
+export const insideCourseRepo = (p: string) => p === COURSE_REPO || p.startsWith(COURSE_REPO + sep);
 export const APP = join(ROOT, "fixtures/app");
 export const BASE_SPEC = join(APP, "openapi.yaml");
 export const devSpec = (name: string) => join(ROOT, "eval/dev", `${name}.yaml`);

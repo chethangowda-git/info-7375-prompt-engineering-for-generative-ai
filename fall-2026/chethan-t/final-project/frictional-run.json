@@ -1,0 +1,15 @@
+{
+  "image": "oven/bun:1.4.5",
+  "setup": [
+    {"cmd": "bun install", "source": "README.md:110"},
+    {"cmd": "cd fixtures/app && bun install", "source": "README.md:111"}
+  ],
+  "run": [
+    {"cmd": "echo approve | bun run api-impact run --repo fixtures/app --old-spec fixtures/app/openapi.yaml --new-spec eval/dev/08-rename-fullname-and-email.yaml --replay runs/eval-dev-2026-12-20T01-29-25-788Z/08-rename-fullname-and-email --dry-run", "source": "README.md:122"}
+  ],
+  "test": [
+    {"cmd": "bun test", "source": "README.md:112"}
+  ],
+  "timeout_seconds": 600,
+  "network": "setup"
+}

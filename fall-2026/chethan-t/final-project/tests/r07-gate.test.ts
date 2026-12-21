@@ -10,7 +10,7 @@ import type { ApprovalRecord, GateSummary } from "../src/types";
 import {
   APP,
   BASE_SPEC,
-  COURSE_REPO,
+  insideCourseRepo,
   DEV,
   fakeChecks,
   recordingExec,
@@ -256,7 +256,7 @@ describe("R7.4 after approval", () => {
     expect(joined.some((j) => /\bmerge\b/.test(j))).toBe(false);
     expect(joined.some((j) => j.includes("repo create") || j.includes("--public"))).toBe(false);
     for (const c of exec.calls) {
-      if (c.cwd) expect(c.cwd.startsWith(COURSE_REPO)).toBe(false);
+      if (c.cwd) expect(insideCourseRepo(c.cwd)).toBe(false);
     }
   });
 });

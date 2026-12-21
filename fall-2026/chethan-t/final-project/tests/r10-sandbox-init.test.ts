@@ -2,7 +2,7 @@
 import { describe, expect, test } from "bun:test";
 import { loadConfig } from "../src/config";
 import { sandboxInit } from "../src/sandbox-init";
-import { APP, COURSE_REPO, recordingExec, SANDBOX_REPO } from "./helpers";
+import { APP, insideCourseRepo, recordingExec, SANDBOX_REPO } from "./helpers";
 
 const isReadOnly = (argv: string[]) =>
   (argv[0] === "gh" && argv[1] === "repo" && argv[2] === "view") ||
@@ -70,7 +70,7 @@ describe("R10.1 sandbox-init", () => {
       for (const arg of c.argv) {
         if (arg.includes("chethangowda-git/") || arg.includes("github.com")) expect(arg).toContain("api-impact-sandbox");
       }
-      if (c.cwd) expect(c.cwd.startsWith(COURSE_REPO)).toBe(false);
+      if (c.cwd) expect(insideCourseRepo(c.cwd)).toBe(false);
     }
   });
 
